@@ -4,7 +4,7 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 
 const GENRES = ["Action & adventure", "Comedy", "Drama", "Sci-fi & fantasy", "Thriller & mystery", "Romance",
   "Family", "Animation", "Horror", "Musical", "Classic", "Western"];
-const DECADES = [1940, 1950, 1960, 1970, 1980, 1990, 2000, 2010];
+const DECADES = [1940, 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020];
 const RATINGS = ["G", "PG", "PG-13", "R"]; // limit options; "any" = no limit
 const RANK = { G: 0, PG: 1, "PG-13": 2, R: 3, NR: 3, "NC-17": 4 };
 const BECH = ["Don't mind", "2 women", "They talk", "Full pass"];
@@ -62,7 +62,7 @@ function limits() {
 function checks(L) {
   return {
     critics: (m) => (m.critics ?? 0) >= L.critics.v,
-    audience: (m) => (m.audience ?? 0) >= L.audience.v,
+    audience: (m) => m.audience == null || m.audience >= L.audience.v, // films since late 2020 have no audience score: let them through
     runtime: (m) => L.runtime.v >= RUN_ANY || m.runtime <= L.runtime.v,
     rating: (m) => !L.rating || RANK[m.rating] <= RANK[L.rating.v],
     genres: (m) => !m.genres.some((g) => L.vetoes[g]),
@@ -85,11 +85,17 @@ function personScore(p, m) {
   const q = Math.max(0, ((m.critics ?? 0) - p.minCritics) / Math.max(1, 100 - p.minCritics));
   let s = 0.45 * g + 0.3 * d + 0.1 * pop + 0.15 * q, note = "";
   // Bechdel is a strong preference, not a filter: each step short of this
-  // person's bar cuts their score by a quarter (no result counts as step 0).
+  // person's bar cuts their score by a quarter. A film not rated yet (most films
+  // after early 2021) counts as halfway, step 1.5: a mild penalty, still pickable.
   if (p.bechdel) {
-    const got = m.bechdel ?? 0, short = Math.max(0, p.bechdel - got);
-    if (short) { s *= 1 - 0.25 * short; note = m.bechdel == null ? "No Bechdel result, below their bar" : `Below their Bechdel bar (step ${got} of ${p.bechdel})`; }
-    else why.push("their Bechdel bar");
+    if (m.bechdel == null) {
+      s *= 1 - 0.25 * Math.max(0, p.bechdel - 1.5);
+      note = "Bechdel not rated yet";
+    } else {
+      const short = Math.max(0, p.bechdel - m.bechdel);
+      if (short) { s *= 1 - 0.25 * short; note = `Below their Bechdel bar (step ${m.bechdel} of ${p.bechdel})`; }
+      else why.push("their Bechdel bar");
+    }
   }
   return { s, why, note, miss: loves.length && !hit.length };
 }
@@ -186,12 +192,12 @@ function renderShow(anim) {
             ${[["Critics", m.critics], ["Audience", m.audience]].map(([k, v]) => `<div class="score"><span class="kicker">${k}</span>
               <span class="n">${v == null ? "n/a" : v + "%"}</span><span class="bar"><i style="width:${v ?? 0}%"></i></span></div>`).join("")}
           </div>
-          <div><span class="kicker">Bechdel test${b < 0 ? ": no result" : ""}</span>
+          <div><span class="kicker">Bechdel test${b < 0 ? ": not rated yet" : ""}</span>
             <div class="bech">${["Two named women", "Who talk to each other", "About something besides a man"].map((t, i) => `<div class="${b > i ? "ok" : ""}">${t}</div>`).join("")}</div></div>
           <div class="links">
             <a href="https://www.justwatch.com/us/search?q=${encodeURIComponent(m.title)}" target="_blank" rel="noopener">Where to stream</a>
-            <a href="https://www.rottentomatoes.com/m/${encodeURIComponent(m.id)}" target="_blank" rel="noopener">Rotten Tomatoes</a>
-            ${m.bechdelId ? `<a href="https://bechdeltest.com/view/${m.bechdelId}/" target="_blank" rel="noopener">Bechdel details</a>` : ""}
+            <a href="${m.id.startsWith("tt") ? "https://www.rottentomatoes.com/search?search=" + encodeURIComponent(m.title) : "https://www.rottentomatoes.com/m/" + encodeURIComponent(m.id)}" target="_blank" rel="noopener">Rotten Tomatoes</a>
+            ${m.bechdelId ? `<a href="https://bechdeltest.com/view/${m.bechdelId}/" target="_blank" rel="noopener">Bechdel details</a>` : `<a href="https://bechdeltest.com/" target="_blank" rel="noopener">Look it up on bechdeltest.com</a>`}
           </div>
         </div>
         <div class="stub"><div><span class="big">${pct}</span><small>group match</small></div><div><small>Drawn from ${nClose} close match${nClose === 1 ? "" : "es"}</small></div></div>

@@ -14,21 +14,22 @@
      runtime:     number   minutes
      rating:      "G" | "PG" | "PG-13" | "R" | "NC-17" | "NR"
      critics:     number|null  Rotten Tomatoes Tomatometer, 0-100
-     audience:    number|null  Rotten Tomatoes audience score, 0-100
+     audience:    number|null  Rotten Tomatoes audience score, 0-100 (null = unknown, passes the filter)
      certified:   boolean  RT "Certified Fresh"
      director:    string
      cast:        string[] top-billed, up to 3
-     bechdel:     0-3|null bechdeltest.com: 1 = two named women, 2 = who talk
+     bechdel:     0-3|null (null = not rated yet) bechdeltest.com: 1 = two named women, 2 = who talk
                            to each other, 3 = about something besides a man
      bechdelId:   number|null  bechdeltest.com id, for the details link
      desc:        string   one- or two-sentence premise, spoiler-light
      popularity:  number   0-1, percentile within the film's own decade
+     imdb:        string   IMDb id (tt...)
    }
    ========================================================================= */
 (function () {
-  /* Curated catalog: 2,000 films in movies.json, built by tools/build_catalog.py */
+  /* Curated catalog: 2,550 films (3,000 once the 2021-2026 step runs) in movies.json, built by tools/build_catalog.py */
   const catalog = {
-    label: "Curated catalog of 2,000 films",
+    label: "Curated catalog",
     async load(onProgress) {
       const res = await fetch("movies.json");
       if (!res.ok) throw new Error("Couldn't load movies.json (" + res.status + ")");
@@ -48,7 +49,11 @@
     },
   };
 
-  /* Live source: an UNTESTED sketch of the swap.
+  /* NOTE (Dec 2026): bechdeltest.com has retired the API this sketch calls, and
+     new films now come in at build time instead (tools/fetch_wikidata_recent.py +
+     tools/fetch_tmdb_recent.py -> movies.json). Kept as an example of a source.
+
+     Live source: an UNTESTED sketch of the swap.
      TMDB (discover + details) -> OMDb (Rotten Tomatoes critics score)
      -> bechdeltest.com. Needs your own TMDB and OMDb keys, and must run on a
      host you control: the claude.ai artifact sandbox blocks calls to other
