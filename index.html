@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Movie night picker</title>
+<meta name="claude:search" content="A movie night picker for groups: each person sets favorite and ruled-out genres, decades, minimum Rotten Tomatoes scores, a Bechdel test preference, runtime, age rating and a crowd-pleaser or hidden-gem lean, and the app picks one film from a 2,000-film catalog that the whole group can agree on. Results show as a cinema ticket on a red curtain, with a short description and each person's match. Like a movie roulette or what-to-watch decider.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#170709);--ink:light-dark(#1d0a0e,#f6ece9);--mute:light-dark(#6b5257,#b9a2a6);
+  --line:light-dark(#ecdfe0,#3a1d23);--panel:light-dark(#fbf5f5,#22100f);
+  --curtain:light-dark(#8e1527,#4d0a15);--curtain2:light-dark(#6f0e1d,#3a0710);
+  --paper:light-dark(#fffaf2,#2a1416);--gold:#ffbf1f;--goldink:#3b2500;
+  --love:light-dark(#b3122e,#ff6b84);--never:light-dark(#4a4a4a,#9a9a9a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.title{font-family:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(30px,3.6vw,40px)}
+h3{font-size:22px}
+p{margin:0}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+
+/* ---------- curtain band ---------- */
+.stage{color:#fff;background:
+  repeating-linear-gradient(90deg,rgba(0,0,0,.22) 0 6px,rgba(255,255,255,.04) 26px,rgba(0,0,0,.18) 52px,rgba(0,0,0,.28) 64px),
+  linear-gradient(180deg,var(--curtain),var(--curtain2));position:relative;padding-top:0}
+.bulbs{height:22px;margin:0 calc(-1*max(5vw,16px));background:radial-gradient(circle at 11px 11px,#fff6c9 0 4px,var(--gold) 5px,transparent 7px) 0 0/28px 22px,#2a0309;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 32px;padding:clamp(22px,3vw,40px) 0 clamp(18px,2.4vw,28px)}
+.head p{max-width:52ch;color:#f6d9dd}
+.show{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(18px,2.5vw,32px);align-items:start}
+@media(max-width:900px){.show{grid-template-columns:minmax(0,1fr)}}
+
+/* ticket */
+.ticket{display:grid;grid-template-columns:minmax(0,1fr) 150px;background:var(--paper);color:var(--ink);border-radius:14px;
+  box-shadow:0 22px 40px -18px rgba(0,0,0,.6),0 2px 0 rgba(255,255,255,.35) inset;
+  -webkit-mask:radial-gradient(circle at calc(100% - 150px) 0,#0000 13px,#000 14px) top/100% 51% no-repeat,radial-gradient(circle at calc(100% - 150px) 100%,#0000 13px,#000 14px) bottom/100% 51% no-repeat;
+          mask:radial-gradient(circle at calc(100% - 150px) 0,#0000 13px,#000 14px) top/100% 51% no-repeat,radial-gradient(circle at calc(100% - 150px) 100%,#0000 13px,#000 14px) bottom/100% 51% no-repeat}
+.tmain{padding:clamp(18px,2.6vw,30px);display:grid;gap:14px;align-content:start}
+.stub{border-left:3px dashed light-dark(#e2cfc9,#4a2a2c);padding:22px 14px;display:grid;align-content:space-between;gap:16px;text-align:center;background:var(--gold);color:var(--goldink)}
+.stub .big{font:900 54px/0.9 "Big Shoulders Display",Impact,sans-serif}
+.stub small{display:block;font-size:13px;font-weight:600;line-height:1.3}
+@media(max-width:560px){.ticket{grid-template-columns:minmax(0,1fr);-webkit-mask:none;mask:none}.stub{border-left:0;border-top:3px dashed rgba(0,0,0,.25);grid-auto-flow:column;align-items:center;text-align:start}.stub .big{font-size:40px}}
+.kicker{font-size:14px;font-weight:600;color:var(--mute)}
+.title{font-size:clamp(38px,5.4vw,64px);font-weight:900;overflow-wrap:break-word}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--mute);font-size:15px}
+.meta b{color:var(--ink);font-weight:600}
+.desc{font-size:17px;line-height:1.5;max-width:62ch}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:light-dark(#f3e4e4,#3a1d20)}
+.scores{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.score{display:grid;gap:4px}
+.score .n{font:800 30px/1 "Big Shoulders Display",Impact,sans-serif}
+.score .bar,.mbar{height:8px;border-radius:9px;background:light-dark(#efe2e2,#3a1d20);overflow:hidden}
+.score .bar i,.mbar i{display:block;height:100%;border-radius:9px;background:var(--curtain)}
+:root[data-theme=dark] .score .bar i,:root[data-theme=dark] .mbar i{background:var(--love)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .score .bar i,:root:not([data-theme=light]) .mbar i{background:var(--love)}}
+.bech{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.bech div{font-size:13px;line-height:1.3;padding:8px 10px;border-radius:8px;border:1.5px solid var(--line);color:var(--mute)}
+.bech div.ok{border-color:transparent;background:light-dark(#fde9b0,#4a3a10);color:var(--ink)}
+.bech div::before{content:"✕ ";font-weight:700}
+.bech div.ok::before{content:"✓ "}
+.links{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;font-weight:600}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{min-height:44px;padding:10px 20px;border-radius:99px;border:2px solid transparent;font-weight:700;background:var(--gold);color:var(--goldink)}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.btn.plain{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn:hover{filter:brightness(1.06)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+
+/* why panel */
+.why{background:rgba(20,0,4,.34);border-radius:14px;padding:clamp(16px,2vw,24px);display:grid;gap:18px}
+.why h3{color:#fff}
+.who{display:grid;gap:6px}
+.who .row{display:flex;justify-content:space-between;gap:10px;font-weight:600}
+.who .mbar{background:rgba(255,255,255,.16)}
+.who .mbar i{background:var(--gold)!important}
+.who .r{font-size:14px;color:#f3cdd3}
+.empty{padding:28px;display:grid;gap:12px}
+
+/* ---------- people ---------- */
+.sechead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px;margin-bottom:18px}
+.pool{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:14px 18px;border-radius:12px;background:var(--panel);margin-bottom:22px}
+.pool .n{font:900 34px/1 "Big Shoulders Display",Impact,sans-serif;color:var(--curtain)}
+:root[data-theme=dark] .pool .n{color:var(--gold)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .pool .n{color:var(--gold)}}
+.rules{display:flex;flex-wrap:wrap;gap:6px}
+.hint{font-size:14px;color:var(--mute);width:100%}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
+.person{border:1.5px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:16px;align-content:start;background:var(--bg)}
+.ph{display:flex;gap:8px;align-items:center}
+.ph input{flex:1;font:800 26px/1.1 "Big Shoulders Display",Impact,sans-serif;border:0;border-bottom:2px solid var(--line);background:transparent;padding:4px 2px;min-height:44px}
+.x{min-width:44px;min-height:44px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--mute);font-size:14px}
+fieldset{border:0;margin:0;padding:0;display:grid;gap:8px}
+legend,.lab{font-size:14px;font-weight:700;padding:0;margin-bottom:6px}
+.lab{display:flex;justify-content:space-between;gap:10px;margin:0}
+.lab output{font-weight:600;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{min-height:36px;padding:6px 12px;border-radius:99px;border:1.5px solid var(--line);background:transparent;font-size:14px;font-weight:600}
+.chip[data-s="1"]{background:var(--love);border-color:var(--love);color:#fff}
+.chip[data-s="-1"]{border-style:dashed;color:var(--never);text-decoration:line-through}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.chip[data-s="1"]::before{content:"+ "}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);border:1.5px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{min-height:44px;border:0;background:transparent;font-size:14px;font-weight:600;padding:6px 4px;line-height:1.2}
+.seg button+button{border-left:1.5px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+input[type=range]{width:100%;accent-color:var(--curtain);min-height:32px}
+select{min-height:44px;font-size:16px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);padding:6px 10px;width:100%}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.small{font-size:13px;color:var(--mute)}
+.addp{border:2px dashed var(--line);border-radius:14px;min-height:140px;background:transparent;font-weight:700;font-size:17px;color:var(--mute)}
+.seen{margin-top:20px;font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.seen button{border:1px solid var(--line);background:transparent;border-radius:99px;padding:4px 10px;min-height:32px;font-size:13px;color:var(--mute)}
+
+/* ---------- how ---------- */
+.how{background:var(--panel)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:22px}
+.step{background:var(--bg);border-radius:14px;padding:20px;display:grid;gap:10px;align-content:start}
+.step .k{font:900 20px/1 "Big Shoulders Display",Impact,sans-serif;color:var(--curtain)}
+:root[data-theme=dark] .step .k{color:var(--gold)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .step .k{color:var(--gold)}}
+.mix{display:flex;height:14px;border-radius:8px;overflow:hidden;font-size:13px;font-weight:700;color:#fff}
+.mix span{display:flex;align-items:center;padding:0 8px;white-space:nowrap;overflow:hidden}
+.src{margin-top:28px;display:grid;gap:8px;font-size:15px;color:var(--mute);max-width:80ch}
+.src b{color:var(--ink)}
+.load{padding:40px 0;color:#f6d9dd;font-size:18px}
+@media (prefers-reduced-motion:no-preference){.ticket.pop{animation:pop .35s ease-out}@keyframes pop{from{transform:translateY(10px) rotate(-.6deg);opacity:.4}}}
+</style>
+</head>
+<body>
+<header class="band stage">
+  <div class="wrap">
+    <div class="bulbs" aria-hidden="true"></div>
+    <div class="head">
+      <h1>Movie night picker</h1>
+      <p>Everyone sets their own tastes and dealbreakers. The picker finds a film the whole couch can live with.</p>
+    </div>
+    <div id="show" class="show"><p class="load" id="load">Loading the catalog…</p></div>
+  </div>
+</header>
+
+<main>
+  <section class="band" id="watching">
+    <div class="wrap">
+      <div class="sechead">
+        <h2>Who's watching</h2>
+        <p class="small" id="sample"></p>
+      </div>
+      <div class="pool" id="pool" aria-live="polite"></div>
+      <div class="people" id="people"></div>
+      <div class="seen" id="seen"></div>
+    </div>
+  </section>
+
+  <section class="band how" id="how">
+    <div class="wrap">
+      <h2>How the pick works</h2>
+      <div class="steps">
+        <div class="step"><span class="k">Dealbreakers: strictest wins</span>
+          <p>Minimum scores, runtime, age rating and ruled-out genres are hard limits. The group gets the toughest setting anyone chose, so nobody sits through something they said no to.</p></div>
+        <div class="step"><span class="k">Tastes: blended, with a fairness floor</span>
+          <p>Each person scores every surviving film on what they love: genre, decade, crowd-pleaser or hidden gem, and how far it clears their score bar.</p>
+          <div class="mix" aria-hidden="true"><span style="width:45%;background:#8e1527"></span><span style="width:30%;background:#c0392b"></span><span style="width:15%;background:#d9822b"></span><span style="width:10%;background:#b8860b"></span></div>
+          <p class="small">Genre 45% · decade 30% · quality 15% · lean 10%</p>
+          <p>The Bechdel setting is a strong preference: each step a film falls short of someone's bar cuts their score by a quarter. Films that miss still appear, but only when little else fits.</p>
+          <p>The group score is half the average and half the least-happy person's score. Pure averaging lets two enthusiasts outvote one miserable viewer; the floor stops that.</p></div>
+        <div class="step"><span class="k">Draw from the close matches</span>
+          <p>The picker gathers every film within 20 points of the best match, plus the top 20 whatever their score, and picks one with equal odds. If more than 100 films fall within those 20 points, only the best 100 are in the draw. "Pick again" works through them without repeats, so you get something new each time without straying far from what the group wants. Films you've seen are gone for good.</p></div>
+      </div>
+      <div class="src">
+        <p><b>Where the data comes from.</b> Critic and audience scores, genres, ratings, runtimes and cast come from a Rotten Tomatoes snapshot taken around 2020 (Kaggle, public domain), so newer films are missing and some scores have moved since. Bechdel results come from bechdeltest.com via TidyTuesday (2021). The 2,000 films are the most-rated in each decade from the 1940s to the 2010s that appear in both sets.</p>
+        <p><b>Bechdel test.</b> 1: at least two named women. 2: they talk to each other. 3: about something other than a man. Passing says nothing about whether a film is good or feminist. It's a quick check on whether women get scenes of their own.</p>
+        <p><b>Descriptions</b> are the first sentence or two of each film's Rotten Tomatoes synopsis, from the same dataset, trimmed to stop before later plot turns.</p>
+        <p><b>Unrated films</b> (mostly older classics) count as R for the age-rating limit.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="sources.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
