@@ -90,6 +90,13 @@ button{cursor:pointer}
 
 /* ---------- people ---------- */
 .sechead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px;margin-bottom:18px}
+.svc{border:1.5px solid var(--line);border-radius:14px;padding:18px;margin-bottom:22px;display:grid;gap:10px}
+.sechead2{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.linkbtn{background:none;border:0;padding:8px 4px;min-height:44px;font-weight:700;text-decoration:underline;color:var(--ink)}
+.chip .c{font-weight:500;opacity:.7;margin-left:2px}
+.chip.more{border-style:dashed}
+.stream{font-size:15px}
+.stream b{font-weight:700;color:var(--love)}
 .pool{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:14px 18px;border-radius:12px;background:var(--panel);margin-bottom:22px}
 .pool .n{font:900 34px/1 "Big Shoulders Display",Impact,sans-serif;color:var(--curtain)}
 :root[data-theme=dark] .pool .n{color:var(--gold)}
@@ -158,6 +165,7 @@ select{min-height:44px;font-size:16px;border-radius:10px;border:1.5px solid var(
         <p class="small" id="sample"></p>
       </div>
       <div class="pool" id="pool" aria-live="polite"></div>
+      <div class="svc" id="svc" hidden></div>
       <div class="people" id="people"></div>
       <div class="seen" id="seen"></div>
     </div>
@@ -183,6 +191,7 @@ select{min-height:44px;font-size:16px;border-radius:10px;border:1.5px solid var(
         <p><b>Films from late 2020 to 2026</b> (450 of them, the best known each year) get their Rotten Tomatoes critic scores from Wikidata (public domain) and their descriptions, genres, runtimes, ratings and cast from TMDB. They have no audience score, so they pass any audience limit, and no Bechdel result: bechdeltest.com stopped sharing its data after early 2021. This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
         <p><b>Bechdel test.</b> 1: at least two named women. 2: they talk to each other. 3: about something other than a man. Passing says nothing about whether a film is good or feminist. It's a quick check on whether women get scenes of their own. A film without a result counts as halfway (step 1.5) for anyone with a Bechdel preference.</p>
         <p><b>Descriptions</b> are the first sentence or two of each film's synopsis (Rotten Tomatoes for older films, TMDB for newer ones), trimmed to stop before later plot turns.</p>
+        <p><b>Streaming</b> availability is for the US: films included with a subscription or free with ads (rentals and purchases don't count), from JustWatch via TMDB. Services add and drop films every month, so it's a snapshot as of the date shown above the service list; the "Where to stream" link on each pick is always current.</p>
         <p><b>Unrated films</b> (mostly older classics) count as R for the age-rating limit.</p>
       </div>
     </div>

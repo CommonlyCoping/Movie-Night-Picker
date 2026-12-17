@@ -1,0 +1,12745 @@
+{
+"asOf": "2026-12-17",
+"country": "US",
+"films": {
+"tt0032484": [
+"Criterion Channel",
+"Fawesome",
+"Hoopla",
+"Max",
+"Mometu",
+"Shout! Factory TV",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0032551": [
+"Fawesome",
+"Hoopla"
+],
+"tt0032553": [
+"Amazon MX Player",
+"Criterion Channel",
+"Fubo",
+"IndieFlix Shorts Amazon Channel",
+"Kanopy",
+"Max",
+"Mometu",
+"Prime Video",
+"Shout! Factory TV"
+],
+"tt0032599": [
+"Artiflix",
+"Cineverse",
+"Darkroom",
+"Dove Amazon Channel",
+"Fandango at Home Free",
+"Fandor Amazon Channel",
+"Fawesome",
+"FlixHouse",
+"Fubo",
+"Great American Pure Flix Amazon Channel",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"MGM+",
+"Mometu",
+"Philo",
+"Plex",
+"Pluto TV",
+"Public Domain Movies",
+"Pure Flix",
+"Shout! Factory TV",
+"The Roku Channel",
+"Tubi",
+"YouTube TV"
+],
+"tt0032904": [
+"Mometu",
+"Plex",
+"TCM",
+"Tubi"
+],
+"tt0032910": [
+"Artiflix",
+"Disney+"
+],
+"tt0033045": [
+"Criterion Channel",
+"Max",
+"TCM"
+],
+"tt0033467": [],
+"tt0033563": [
+"Disney+"
+],
+"tt0033729": [],
+"tt0033804": [
+"YouTube TV"
+],
+"tt0033870": [],
+"tt0034240": [
+"YouTube TV"
+],
+"tt0034248": [],
+"tt0034398": [],
+"tt0034492": [
+"Disney+"
+],
+"tt0034583": [
+"Max"
+],
+"tt0034587": [
+"YouTube TV"
+],
+"tt0035015": [
+"Plex"
+],
+"tt0035093": [
+"Fawesome",
+"IndieFlix",
+"IndieFlix Shorts Amazon Channel",
+"Mometu",
+"Philo",
+"Plex"
+],
+"tt0035140": [
+"Hoopla",
+"Plex",
+"Tubi",
+"YouTube TV"
+],
+"tt0035279": [],
+"tt0035567": [
+"Philo",
+"YouTube TV"
+],
+"tt0036027": [],
+"tt0036112": [
+"Artiflix",
+"Criterion Channel",
+"Darkroom",
+"Max",
+"Plex",
+"Pluto TV",
+"Shout! Factory TV",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0036342": [
+"Darkroom"
+],
+"tt0036613": [],
+"tt0036775": [],
+"tt0036868": [
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Tubi",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0037008": [
+"Criterion Channel",
+"Prime Video",
+"YouTube TV"
+],
+"tt0037017": [
+"Hoopla"
+],
+"tt0037059": [
+"Criterion Channel",
+"Kanopy",
+"Max",
+"Tubi"
+],
+"tt0037120": [
+"Hoopla"
+],
+"tt0037382": [],
+"tt0037558": [
+"Criterion Channel",
+"FlixFling",
+"Max",
+"Plex",
+"Pluto TV",
+"Shout! Factory TV",
+"The Roku Channel",
+"YouTube (free)"
+],
+"tt0037638": [
+"Artiflix",
+"Brew",
+"Cineverse",
+"Criterion Channel",
+"Darkroom",
+"Fandango at Home Free",
+"Fawesome",
+"FlixFling",
+"Great American Pure Flix Amazon Channel",
+"Hoopla",
+"IndieFlix Shorts Amazon Channel",
+"JustWatch TV Free",
+"JustWatch TV Plus",
+"Kanopy",
+"MGM+",
+"Mometu",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Public Domain Movies",
+"Shout! Factory TV",
+"The Roku Channel",
+"Tubi",
+"Xumo Play",
+"YouTube TV"
+],
+"tt0037884": [
+"Fandango at Home Free"
+],
+"tt0037913": [],
+"tt0038355": [],
+"tt0038559": [
+"Howdy Amazon Channel",
+"YouTube TV"
+],
+"tt0038574": [
+"Artiflix",
+"Criterion Channel",
+"Fawesome",
+"FlixFling",
+"Fubo",
+"Max",
+"Mometu",
+"Plex",
+"Pluto TV",
+"Shout! Factory TV",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0038650": [
+"Fawesome",
+"Hoopla",
+"Paramount+",
+"Peacock",
+"Philo",
+"Plex",
+"Prime Video",
+"The Roku Channel",
+"Xumo Play"
+],
+"tt0038762": [],
+"tt0038854": [
+"TCM",
+"Tubi"
+],
+"tt0038991": [
+"Artiflix",
+"Bloodstream",
+"Brew",
+"Cineverse",
+"Darkroom",
+"Dove Amazon Channel",
+"Fandor",
+"Fandor Amazon Channel",
+"Fawesome",
+"FlixFling",
+"FlixHouse",
+"Fubo",
+"Hoopla",
+"IndieFlix",
+"IndieFlix Shorts Amazon Channel",
+"JustWatch TV Free",
+"JustWatch TV Plus",
+"Kanopy",
+"MGM+",
+"Night Flight Plus",
+"Philo",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Shout! Factory TV",
+"Starz",
+"The Roku Channel",
+"Troma NOW",
+"Tubi",
+"Xumo Play",
+"YouTube (free)"
+],
+"tt0039192": [
+"Artiflix",
+"Criterion Channel",
+"Darkroom",
+"Fubo",
+"Max",
+"Plex",
+"Pluto TV",
+"Shout! Factory TV",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0039628": [
+"AMC",
+"Criterion Channel",
+"Disney+",
+"Hulu",
+"Philo",
+"Prime Video",
+"Wonder Project Amazon Channel"
+],
+"tt0039677": [
+"Criterion Channel",
+"Kanopy",
+"Max",
+"Plex",
+"Pluto TV",
+"Shout! Factory TV",
+"Tubi",
+"YouTube (free)"
+],
+"tt0040416": [
+"Criterion Channel",
+"Fubo",
+"Max",
+"Plex",
+"Pluto TV",
+"Shout! Factory TV",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0040525": [
+"Howdy Amazon Channel"
+],
+"tt0040725": [
+"Criterion Channel",
+"Max",
+"Plex",
+"Pluto TV",
+"Shout! Factory TV",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0040746": [
+"YouTube TV"
+],
+"tt0040897": [
+"Kanopy"
+],
+"tt0041090": [
+"Mometu",
+"Tubi"
+],
+"tt0041546": [
+"BFI Player Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Tubi"
+],
+"tt0041716": [
+"TCM",
+"Tubi"
+],
+"tt0041959": [
+"Artiflix",
+"BFI Player Amazon Channel",
+"Cineverse",
+"Fawesome",
+"IndieFlix",
+"IndieFlix Shorts Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Plex",
+"Tubi"
+],
+"tt0042192": [
+"Artiflix",
+"Broadway HD Amazon Channel",
+"BroadwayHD",
+"Fubo"
+],
+"tt0042208": [],
+"tt0042276": [],
+"tt0042332": [
+"Disney+",
+"Kanopy"
+],
+"tt0042546": [],
+"tt0042593": [
+"Criterion Channel",
+"Fawesome",
+"Howdy Amazon Channel",
+"Tubi"
+],
+"tt0042876": [
+"Criterion Channel",
+"Fawesome",
+"Kanopy",
+"Max",
+"Plex",
+"Tubi"
+],
+"tt0043265": [
+"Mometu"
+],
+"tt0043274": [
+"Disney+",
+"FlixFling"
+],
+"tt0043278": [
+"Hoopla"
+],
+"tt0043456": [
+"Cultpix",
+"Fubo",
+"Philo"
+],
+"tt0044081": [
+"Mometu",
+"YouTube TV"
+],
+"tt0044121": [
+"Fawesome",
+"The Roku Channel",
+"Tubi",
+"Xumo Play"
+],
+"tt0044391": [
+"Hoopla"
+],
+"tt0044706": [
+"Hoopla",
+"Kanopy",
+"MGM+",
+"YouTube (free)"
+],
+"tt0044837": [
+"Criterion Channel",
+"Kanopy",
+"Max"
+],
+"tt0045061": [
+"Fawesome",
+"Kanopy"
+],
+"tt0045793": [
+"Fawesome",
+"Philo",
+"Prime Video",
+"TCM"
+],
+"tt0045810": [],
+"tt0045888": [
+"Max"
+],
+"tt0045891": [],
+"tt0045897": [],
+"tt0045920": [
+"Cultpix",
+"Fawesome",
+"Hoopla",
+"Mometu",
+"Prime Video",
+"Tubi"
+],
+"tt0046183": [
+"Disney+"
+],
+"tt0046250": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0046303": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0046359": [
+"Kanopy",
+"MGM+",
+"Mometu",
+"The Roku Channel",
+"Tubi",
+"Xumo Play"
+],
+"tt0046534": [
+"Hoopla",
+"YouTube (free)"
+],
+"tt0046672": [
+"Disney+"
+],
+"tt0046876": [
+"FlixHouse",
+"Mometu"
+],
+"tt0046912": [
+"Fawesome",
+"FlixHouse",
+"IndieFlix Shorts Amazon Channel",
+"Kanopy",
+"Plex",
+"Tubi",
+"Xumo Play"
+],
+"tt0047136": [
+"Kanopy",
+"Pluto TV",
+"YouTube (free)"
+],
+"tt0047296": [
+"Sony Pictures Core Amazon Channel",
+"Tubi"
+],
+"tt0047396": [
+"Fawesome",
+"YouTube TV"
+],
+"tt0047437": [
+"Hoopla",
+"Kanopy",
+"Mometu",
+"Pluto TV"
+],
+"tt0047472": [
+"Hoopla",
+"Tubi"
+],
+"tt0047522": [
+"Max",
+"Plex"
+],
+"tt0047573": [
+"Fawesome",
+"IndieFlix",
+"IndieFlix Shorts Amazon Channel",
+"Tubi"
+],
+"tt0047673": [
+"AMC",
+"AMC+",
+"Fawesome",
+"Hoopla",
+"Paramount+",
+"Philo",
+"Prime Video",
+"The Roku Channel"
+],
+"tt0048140": [
+"Broadway HD Amazon Channel",
+"BroadwayHD",
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"TCM",
+"The Roku Channel",
+"Tubi"
+],
+"tt0048280": [
+"Disney+",
+"Plex"
+],
+"tt0048281": [
+"Kanopy",
+"Lionsgate+ Amazon Channel"
+],
+"tt0048356": [
+"Fawesome",
+"Prime Video",
+"Tubi",
+"YouTube (free)"
+],
+"tt0048424": [
+"Amazon MX Player",
+"Fubo",
+"Kanopy",
+"MGM+",
+"MUBI",
+"Philo",
+"Prime Video",
+"Tubi",
+"YouTube (free)"
+],
+"tt0048473": [
+"Criterion Channel",
+"Fawesome",
+"Kanopy",
+"Max",
+"Plex",
+"Tubi"
+],
+"tt0048545": [
+"YouTube TV"
+],
+"tt0048605": [
+"Brew",
+"Darkroom",
+"Fandango at Home Free",
+"Fawesome",
+"Hoopla",
+"JustWatch TV Free",
+"JustWatch TV Plus",
+"Pluto TV",
+"Prime Video",
+"Tubi",
+"YOW.tv"
+],
+"tt0048728": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0048750": [],
+"tt0048977": [
+"Kanopy"
+],
+"tt0049096": [
+"Hoopla",
+"YouTube (free)"
+],
+"tt0049223": [
+"Plex",
+"Tubi"
+],
+"tt0049366": [
+"Fubo",
+"MGM+",
+"Paramount+",
+"Philo",
+"The Roku Channel"
+],
+"tt0049406": [
+"Fandango at Home Free",
+"Fubo",
+"MGM+",
+"Philo",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0049408": [
+"Broadway HD Amazon Channel",
+"BroadwayHD",
+"Fubo"
+],
+"tt0049470": [
+"Artiflix",
+"Mometu"
+],
+"tt0049730": [
+"Fawesome",
+"YouTube TV"
+],
+"tt0049833": [
+"Hoopla",
+"The Roku Channel",
+"YouTube (free)"
+],
+"tt0050105": [
+"Hoopla",
+"YouTube TV"
+],
+"tt0050212": [],
+"tt0050371": [
+"Hoopla",
+"Tubi"
+],
+"tt0050419": [
+"Hoopla",
+"Kanopy",
+"Pluto TV"
+],
+"tt0050539": [
+"Darkroom"
+],
+"tt0050613": [
+"Criterion Channel",
+"Max"
+],
+"tt0050706": [
+"Criterion Channel",
+"Darkroom",
+"Max"
+],
+"tt0050825": [
+"Amazon MX Player",
+"Fandango at Home Free",
+"Hoopla",
+"Kanopy",
+"Prime Video",
+"Tubi",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0051036": [
+"Fubo",
+"Hoopla",
+"MGM+",
+"MUBI",
+"Philo",
+"Prime Video",
+"ScreenPix Amazon Channel",
+"ScreenPix Apple TV channel",
+"Tubi",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0051201": [
+"Fandango at Home Free",
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo",
+"Tubi"
+],
+"tt0051207": [],
+"tt0051622": [
+"Prime Video"
+],
+"tt0051658": [],
+"tt0051744": [
+"AMC+",
+"Amazon MX Player",
+"Artiflix",
+"Bloodstream",
+"Cineverse",
+"Cineverse Amazon Channel",
+"Darkroom",
+"Eternal Family",
+"Fandango at Home Free",
+"Fawesome",
+"FlixFling",
+"FlixHouse",
+"Fubo",
+"Full Moon Amazon Channel",
+"Hoopla",
+"JustWatch TV Free",
+"JustWatch TV Plus",
+"Kanopy",
+"MGM+",
+"Max",
+"Midnight Pulp Amazon Channel",
+"Mometu",
+"Night Flight Plus",
+"Philo",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Public Domain Movies",
+"Screambox Amazon Channel",
+"Shout! Factory TV",
+"Shudder",
+"The Roku Channel",
+"Tubi",
+"Xumo Play",
+"YOW.tv",
+"YouTube (free)"
+],
+"tt0052077": [
+"Amazon MX Player",
+"Artiflix",
+"Cineverse",
+"Cultpix",
+"Fawesome",
+"FlixHouse",
+"Full Moon Amazon Channel",
+"Hoopla",
+"IndieFlix",
+"IndieFlix Shorts Amazon Channel",
+"IndiePix Unlimited Amazon Channel",
+"JustWatch TV Free",
+"JustWatch TV Plus",
+"MUBI",
+"Mometu",
+"Night Flight Plus",
+"Plex",
+"Pluto TV",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV",
+"The Roku Channel",
+"Troma NOW",
+"Tubi"
+],
+"tt0052311": [
+"Hoopla",
+"Plex",
+"Prime Video",
+"Tubi"
+],
+"tt0052357": [
+"YouTube TV"
+],
+"tt0052561": [
+"Fawesome",
+"Prime Video"
+],
+"tt0052618": [
+"TCM",
+"Tubi"
+],
+"tt0052918": [
+"Prime Video"
+],
+"tt0052948": [
+"History Vault"
+],
+"tt0053125": [
+"Tubi",
+"YouTube TV"
+],
+"tt0053172": [],
+"tt0053221": [
+"Fawesome"
+],
+"tt0053285": [
+"Disney+"
+],
+"tt0053291": [
+"Amazon MX Player",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Prime Video",
+"Tubi",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0053604": [
+"Amazon MX Player",
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo",
+"Prime Video",
+"Tubi",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0053779": [],
+"tt0053946": [
+"Fubo",
+"Hoopla",
+"MGM+",
+"Philo",
+"Prime Video",
+"ScreenPix Amazon Channel",
+"ScreenPix Apple TV channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0054047": [
+"AMC+",
+"Fubo",
+"IndieFlix Shorts Amazon Channel",
+"MGM+",
+"Philo",
+"YouTube TV"
+],
+"tt0054130": [
+"Criterion Channel",
+"Kanopy",
+"Max"
+],
+"tt0054167": [
+"BFI Player Amazon Channel",
+"Cultpix",
+"Fawesome",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Tubi"
+],
+"tt0054215": [
+"Netflix"
+],
+"tt0054331": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0054387": [],
+"tt0054698": [
+"Fubo",
+"Kanopy",
+"Paramount+",
+"YouTube (free)"
+],
+"tt0054997": [
+"FlixFling"
+],
+"tt0055032": [
+"Criterion Channel",
+"Kanopy",
+"Max"
+],
+"tt0055184": [
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Prime Video",
+"YouTube (free)"
+],
+"tt0055614": [
+"Amazon MX Player",
+"Hoopla",
+"Kanopy",
+"Prime Video",
+"Tubi",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0055630": [
+"Criterion Channel",
+"Max"
+],
+"tt0055830": [
+"AMC+",
+"Amazon MX Player",
+"Artiflix",
+"Bloodstream",
+"Brew",
+"Cineverse",
+"Cineverse Amazon Channel",
+"Criterion Channel",
+"Cultpix",
+"Darkroom",
+"FILMBOX+ Now Amazon Channel",
+"Fandango at Home Free",
+"Fandor",
+"Fandor Amazon Channel",
+"Fawesome",
+"FlixFling",
+"FlixHouse",
+"Fubo",
+"Hoopla",
+"JustWatch TV Free",
+"JustWatch TV Plus",
+"Kanopy",
+"MGM+",
+"Max",
+"Mometu",
+"Philo",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Public Domain Movies",
+"Screambox Amazon Channel",
+"Shudder",
+"The Roku Channel",
+"Tubi",
+"Xumo Play",
+"YouTube TV"
+],
+"tt0055928": [
+"Fubo",
+"MGM+",
+"Philo",
+"Prime Video"
+],
+"tt0056172": [
+"Philo",
+"Sony Pictures Core Amazon Channel"
+],
+"tt0056193": [
+"Criterion Channel",
+"Plex",
+"Tubi"
+],
+"tt0056218": [
+"Amazon MX Player",
+"Fandango at Home Free",
+"Hoopla",
+"Prime Video",
+"Tubi",
+"YouTube (free)"
+],
+"tt0056592": [
+"Hoopla",
+"Mometu",
+"YouTube TV"
+],
+"tt0056687": [
+"Kanopy",
+"Tubi"
+],
+"tt0056801": [
+"Criterion Channel",
+"Kanopy",
+"Max",
+"Plex",
+"Shout! Factory TV",
+"Tubi"
+],
+"tt0056869": [],
+"tt0056891": [
+"Howdy Amazon Channel"
+],
+"tt0056923": [
+"Amazon MX Player",
+"Artiflix",
+"Bloodstream",
+"Brew",
+"BritBox",
+"Cineverse",
+"Darkroom",
+"Fandango at Home Free",
+"Fandor Amazon Channel",
+"Fawesome",
+"FlixHouse",
+"Fubo",
+"Great American Pure Flix Amazon Channel",
+"Hoopla",
+"JustWatch TV Free",
+"JustWatch TV Plus",
+"Kanopy",
+"Mometu",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Pure Flix",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV",
+"Tubi",
+"Xumo Play"
+],
+"tt0056937": [
+"Fubo"
+],
+"tt0057012": [
+"Sony Pictures Core Amazon Channel",
+"Tubi"
+],
+"tt0057076": [
+"Fubo",
+"MGM+",
+"Philo",
+"Prime Video"
+],
+"tt0057115": [
+"Fubo",
+"History Vault",
+"MGM+",
+"Philo",
+"YouTube TV"
+],
+"tt0057129": [
+"YouTube (free)"
+],
+"tt0057193": [
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0057345": [
+"BFI Player Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Tubi"
+],
+"tt0057413": [
+"Amazon MX Player",
+"Fawesome",
+"Hoopla",
+"MGM+",
+"Prime Video",
+"Tubi",
+"YouTube (free)"
+],
+"tt0057490": [
+"BFI Player Amazon Channel",
+"Lionsgate+ Amazon Channel",
+"Tubi"
+],
+"tt0057546": [
+"Disney+"
+],
+"tt0057590": [
+"Criterion Channel",
+"Max"
+],
+"tt0057693": [
+"Darkroom",
+"Fawesome",
+"Fubo",
+"IndieFlix",
+"IndieFlix Shorts Amazon Channel",
+"MGM+",
+"Mometu",
+"Night Flight Plus",
+"Philo",
+"Plex",
+"Tubi",
+"YouTube (free)"
+],
+"tt0058083": [
+"Fawesome",
+"Howdy Amazon Channel",
+"The Roku Channel",
+"Tubi"
+],
+"tt0058150": [
+"Fubo",
+"MGM+",
+"Philo",
+"Prime Video"
+],
+"tt0058182": [
+"Criterion Channel",
+"Max"
+],
+"tt0058213": [
+"Hoopla"
+],
+"tt0058329": [],
+"tt0058331": [
+"Broadway HD Amazon Channel",
+"BroadwayHD",
+"Disney+"
+],
+"tt0058586": [
+"Amazon MX Player",
+"Artiflix",
+"Kanopy",
+"MGM+",
+"Prime Video",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0058700": [
+"Amazon MX Player",
+"Artiflix",
+"Bloodstream",
+"Brew",
+"Cineverse",
+"Darkroom",
+"FILMBOX+ Now Amazon Channel",
+"Fandor Amazon Channel",
+"Fawesome",
+"FlixFling",
+"FlixHouse",
+"Fubo",
+"Hoopla",
+"JustWatch TV Free",
+"JustWatch TV Plus",
+"MGM+",
+"Midnight Pulp Amazon Channel",
+"Philo",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Public Domain Movies",
+"Shout! Factory TV",
+"The Roku Channel",
+"Tubi"
+],
+"tt0058725": [
+"Hoopla",
+"Tubi"
+],
+"tt0058898": [
+"BFI Player Amazon Channel",
+"Hoopla",
+"Kanopy",
+"MUBI"
+],
+"tt0059113": [],
+"tt0059170": [],
+"tt0059557": [],
+"tt0059646": [
+"Brew",
+"Cineverse",
+"Fawesome",
+"Fubo",
+"JustWatch TV Free",
+"JustWatch TV Plus",
+"Midnight Pulp",
+"Tubi"
+],
+"tt0059742": [
+"Disney+"
+],
+"tt0059800": [
+"Prime Video"
+],
+"tt0060086": [
+"Hoopla",
+"Kanopy"
+],
+"tt0060176": [],
+"tt0060196": [
+"AMC+",
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0060390": [],
+"tt0060397": [],
+"tt0060665": [
+"Fawesome"
+],
+"tt0060827": [
+"Artiflix",
+"Criterion Channel",
+"Darkroom",
+"Max"
+],
+"tt0061107": [],
+"tt0061184": [
+"TCM"
+],
+"tt0061385": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0061395": [
+"Criterion Channel",
+"Max"
+],
+"tt0061418": [
+"TCM"
+],
+"tt0061452": [
+"Prime Video"
+],
+"tt0061512": [],
+"tt0061578": [
+"Prime Video"
+],
+"tt0061655": [],
+"tt0061722": [
+"Fawesome",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Plex",
+"The CW",
+"Tubi"
+],
+"tt0061735": [
+"Sony Pictures Core Amazon Channel",
+"Tubi",
+"YouTube TV"
+],
+"tt0061811": [
+"Amazon MX Player",
+"Fawesome",
+"Fubo",
+"History Vault",
+"Hoopla",
+"IndieFlix Shorts Amazon Channel",
+"Kanopy",
+"MGM+",
+"Prime Video",
+"Tubi"
+],
+"tt0061852": [
+"Disney+"
+],
+"tt0062430": [
+"Hoopla",
+"YouTube TV"
+],
+"tt0062512": [
+"Prime Video"
+],
+"tt0062622": [
+"Max"
+],
+"tt0062711": [
+"Kanopy",
+"MGM+"
+],
+"tt0062765": [
+"Hoopla",
+"Tubi",
+"YouTube (free)"
+],
+"tt0062994": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0063227": [
+"BFI Player Amazon Channel",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Plex",
+"Tubi"
+],
+"tt0063350": [
+"AMC+",
+"Amazon MX Player",
+"Bloodstream",
+"Brew",
+"Cineverse",
+"Criterion Channel",
+"Darkroom",
+"Fandango at Home Free",
+"Fawesome",
+"FlixFling",
+"FlixHouse",
+"Fubo",
+"Hoopla",
+"JustWatch TV Free",
+"JustWatch TV Plus",
+"Kanopy",
+"MGM+",
+"Max",
+"Midnight Pulp Amazon Channel",
+"Mometu",
+"Night Flight Plus",
+"Peacock",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Public Domain Movies",
+"Screambox Amazon Channel",
+"Shout! Factory TV",
+"Shudder",
+"Sony Pictures Core Amazon Channel",
+"Starz",
+"The Roku Channel",
+"Tubi",
+"Xumo Play",
+"YOW.tv"
+],
+"tt0063442": [],
+"tt0063462": [
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Philo",
+"Plex",
+"Tubi"
+],
+"tt0063518": [
+"Hoopla"
+],
+"tt0063522": [
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt0063823": [],
+"tt0063850": [
+"Mometu"
+],
+"tt0064115": [
+"A&E Crime Central Apple TV channel"
+],
+"tt0064116": [
+"Fubo",
+"MGM+",
+"Philo",
+"YouTube (free)"
+],
+"tt0064253": [
+"Fubo",
+"Kanopy"
+],
+"tt0064276": [
+"Netflix",
+"Sony Pictures Core Amazon Channel"
+],
+"tt0064418": [
+"Broadway HD Amazon Channel",
+"BroadwayHD",
+"Disney+",
+"Prime Video"
+],
+"tt0064505": [
+"Hoopla"
+],
+"tt0064541": [
+"Fubo",
+"MGM+",
+"Philo",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0064665": [
+"Amazon MX Player",
+"Criterion Channel",
+"Fawesome",
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo",
+"Prime Video",
+"Tubi"
+],
+"tt0064757": [
+"Prime Video"
+],
+"tt0065126": [
+"AMC+",
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"MGM+"
+],
+"tt0065234": [
+"Max"
+],
+"tt0065421": [
+"Disney+"
+],
+"tt0065466": [],
+"tt0065528": [
+"Hoopla",
+"Kanopy"
+],
+"tt0065531": [
+"Criterion Channel"
+],
+"tt0065571": [
+"Hoopla",
+"Kanopy",
+"Kino Film Collection"
+],
+"tt0065724": [
+"Fawesome",
+"Sony Pictures Core Amazon Channel",
+"Tubi"
+],
+"tt0065988": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0066011": [
+"Fubo",
+"Hoopla",
+"Kanopy",
+"aha"
+],
+"tt0066434": [],
+"tt0066473": [
+"Prime Video"
+],
+"tt0066491": [
+"Cineverse",
+"Cohen Media Amazon Channel",
+"Kanopy",
+"Tubi"
+],
+"tt0066808": [
+"Hoopla",
+"Prime Video",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0066817": [
+"Disney+"
+],
+"tt0066921": [
+"Max"
+],
+"tt0066995": [
+"Prime Video"
+],
+"tt0067023": [],
+"tt0067065": [],
+"tt0067116": [
+"YouTube TV"
+],
+"tt0067128": [],
+"tt0067185": [
+"Hoopla",
+"Kanopy",
+"YouTube (free)"
+],
+"tt0067309": [
+"Kanopy",
+"Plex",
+"Tubi"
+],
+"tt0067328": [],
+"tt0067372": [],
+"tt0067411": [
+"Plex",
+"TCM",
+"Tubi"
+],
+"tt0067482": [
+"Kanopy"
+],
+"tt0067588": [],
+"tt0067741": [
+"Howdy Amazon Channel",
+"Kanopy",
+"Philo"
+],
+"tt0067959": [
+"Criterion Channel",
+"Max"
+],
+"tt0067961": [
+"Criterion Channel",
+"Max"
+],
+"tt0067992": [
+"Max",
+"TBS",
+"TNT",
+"tru TV"
+],
+"tt0068284": [
+"AMC+",
+"Fandango at Home Free",
+"Hoopla",
+"Kanopy",
+"Prime Video",
+"ScreenPix Amazon Channel",
+"ScreenPix Apple TV channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0068327": [
+"Hoopla",
+"Tubi"
+],
+"tt0068473": [],
+"tt0068611": [],
+"tt0068646": [
+"Fubo",
+"Paramount+"
+],
+"tt0068699": [
+"AMC+"
+],
+"tt0068833": [
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo",
+"Tubi"
+],
+"tt0069113": [],
+"tt0069495": [
+"Kanopy",
+"Tubi"
+],
+"tt0069704": [
+"YouTube TV"
+],
+"tt0069762": [
+"Plex",
+"Tubi"
+],
+"tt0069995": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0070034": [],
+"tt0070047": [],
+"tt0070239": [],
+"tt0070328": [
+"Prime Video"
+],
+"tt0070379": [
+"Plex",
+"Tubi"
+],
+"tt0070460": [],
+"tt0070510": [
+"Kanopy",
+"Prime Video"
+],
+"tt0070544": [
+"Criterion Channel",
+"Darkroom",
+"Max",
+"Plex",
+"The Roku Channel"
+],
+"tt0070608": [
+"Disney+"
+],
+"tt0070666": [
+"Hoopla",
+"Kanopy",
+"MGM+"
+],
+"tt0070698": [
+"Criterion Channel",
+"Max",
+"Plex"
+],
+"tt0070723": [],
+"tt0070735": [
+"Prime Video",
+"YouTube TV"
+],
+"tt0070849": [
+"Kanopy",
+"The Roku Channel"
+],
+"tt0070917": [
+"Amazon MX Player",
+"BFI Player Amazon Channel",
+"Fawesome",
+"Howdy Amazon Channel",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Philo",
+"Plex",
+"Prime Video",
+"The Roku Channel",
+"Tubi"
+],
+"tt0070948": [
+"Prime Video"
+],
+"tt0071222": [
+"AMC+",
+"Amazon MX Player",
+"Cineverse",
+"Cineverse Amazon Channel",
+"Fandango at Home Free",
+"Fandor",
+"Fandor Amazon Channel",
+"Fawesome",
+"Kanopy",
+"Midnight Pulp",
+"Mometu",
+"Night Flight Plus",
+"Peacock",
+"Pluto TV",
+"Prime Video",
+"Screambox Amazon Channel",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV",
+"Shudder",
+"The Roku Channel",
+"Tubi",
+"Xumo Play"
+],
+"tt0071230": [],
+"tt0071315": [
+"Hoopla",
+"Kanopy"
+],
+"tt0071360": [
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Plex",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0071402": [
+"Kanopy"
+],
+"tt0071562": [
+"Fubo",
+"Paramount+"
+],
+"tt0071807": [
+"Prime Video"
+],
+"tt0071853": [
+"BritBox",
+"Fawesome",
+"Fubo",
+"Kanopy",
+"Peacock",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV",
+"The CW",
+"The Roku Channel",
+"Tubi",
+"Xumo Play",
+"YouTube (free)"
+],
+"tt0071970": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0071994": [],
+"tt0072226": [
+"Peacock"
+],
+"tt0072308": [
+"Prime Video"
+],
+"tt0072417": [
+"Criterion Channel",
+"Max"
+],
+"tt0072431": [],
+"tt0072684": [
+"Criterion Channel"
+],
+"tt0072730": [
+"Amazon MX Player",
+"Artiflix",
+"Bloodstream",
+"Cultpix",
+"Darkroom",
+"Fandango at Home Free",
+"Fawesome",
+"FlixHouse",
+"Fubo",
+"Hoopla",
+"Kanopy",
+"Mometu",
+"Night Flight Plus",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV",
+"The Roku Channel",
+"Tubi"
+],
+"tt0072856": [
+"Amazon MX Player",
+"Best of British Tv Amazon Channel",
+"Cultpix",
+"FlixHouse",
+"Mometu",
+"Prime Video",
+"Tubi"
+],
+"tt0072890": [
+"Hoopla"
+],
+"tt0072979": [],
+"tt0073195": [
+"Netflix",
+"YouTube TV"
+],
+"tt0073198": [
+"Criterion Channel",
+"Max"
+],
+"tt0073440": [],
+"tt0073486": [],
+"tt0073540": [
+"Criterion Channel",
+"Max",
+"Xumo Play"
+],
+"tt0073629": [
+"Broadway HD Amazon Channel",
+"BroadwayHD"
+],
+"tt0073802": [
+"Hoopla",
+"Kanopy"
+],
+"tt0073812": [
+"Sony Pictures Core Amazon Channel",
+"The Roku Channel"
+],
+"tt0074102": [
+"Criterion Channel"
+],
+"tt0074119": [],
+"tt0074156": [
+"Amazon MX Player",
+"Fawesome",
+"Fubo",
+"Kanopy",
+"Night Flight Plus",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV",
+"The Roku Channel",
+"Tubi"
+],
+"tt0074285": [
+"MGM+",
+"Prime Video"
+],
+"tt0074486": [
+"Criterion Channel",
+"Fandango at Home Free",
+"Fubo",
+"Max",
+"Plex",
+"Tubi"
+],
+"tt0074512": [],
+"tt0074811": [
+"Hoopla",
+"Kanopy"
+],
+"tt0074812": [
+"Hoopla",
+"Philo",
+"Tubi",
+"YouTube TV"
+],
+"tt0074851": [
+"BFI Player Amazon Channel",
+"Fawesome",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Plex",
+"The CW",
+"Tubi"
+],
+"tt0074860": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0074958": [
+"TCM"
+],
+"tt0075005": [],
+"tt0075029": [],
+"tt0075148": [
+"MGM+",
+"Max",
+"Prime Video",
+"YouTube TV"
+],
+"tt0075265": [
+"Max"
+],
+"tt0075314": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0075612": [],
+"tt0075686": [
+"Amazon MX Player",
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Prime Video",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0075784": [
+"Amazon MX Player",
+"Fawesome",
+"Fubo",
+"Kanopy",
+"MGM+",
+"Philo",
+"Prime Video",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0075860": [
+"Sony Pictures Core Amazon Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0076141": [
+"Fubo"
+],
+"tt0076257": [
+"Amazon MX Player",
+"Fawesome",
+"Kanopy",
+"Night Flight Plus",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV",
+"The Roku Channel",
+"Tubi",
+"Xumo Play"
+],
+"tt0076538": [
+"Disney+"
+],
+"tt0076618": [
+"Disney+"
+],
+"tt0076666": [
+"Hoopla",
+"Kanopy",
+"Tubi",
+"YouTube (free)"
+],
+"tt0076723": [
+"TBS",
+"TNT",
+"tru TV"
+],
+"tt0076752": [
+"Fubo",
+"MGM+",
+"Philo",
+"Prime Video"
+],
+"tt0077269": [
+"Amazon MX Player",
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0077394": [
+"Prime Video"
+],
+"tt0077405": [
+"Hoopla",
+"Kanopy"
+],
+"tt0077416": [
+"Netflix"
+],
+"tt0077631": [
+"Kanopy",
+"YouTube TV"
+],
+"tt0077651": [
+"AMC+",
+"Fubo",
+"Mometu",
+"Philo",
+"Shudder"
+],
+"tt0077681": [
+"Hoopla",
+"Kanopy"
+],
+"tt0077766": [
+"Netflix",
+"Starz",
+"YouTube TV"
+],
+"tt0077869": [
+"Artiflix"
+],
+"tt0077928": [
+"Fawesome",
+"Fubo",
+"Sony Pictures Core Amazon Channel"
+],
+"tt0078111": [
+"Hoopla"
+],
+"tt0078346": [
+"Max",
+"YouTube TV"
+],
+"tt0078480": [
+"Criterion Channel",
+"Max",
+"Plex",
+"Shout! Factory TV"
+],
+"tt0078504": [],
+"tt0078748": [
+"Netflix",
+"Peacock"
+],
+"tt0078767": [
+"Fawesome",
+"Fubo",
+"Hoopla",
+"MGM+",
+"Philo",
+"Tubi"
+],
+"tt0078788": [
+"Howdy Amazon Channel",
+"Lionsgate+ Amazon Channel",
+"Paramount+",
+"Plex"
+],
+"tt0078841": [
+"Howdy Amazon Channel"
+],
+"tt0078869": [
+"Disney+"
+],
+"tt0078966": [
+"Fawesome",
+"Prime Video"
+],
+"tt0079116": [
+"History Vault",
+"Hoopla",
+"Kanopy",
+"YouTube (free)"
+],
+"tt0079180": [
+"TCM"
+],
+"tt0079367": [
+"YouTube TV"
+],
+"tt0079417": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0079501": [
+"Prime Video"
+],
+"tt0079522": [
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Prime Video",
+"Tubi",
+"YouTube (free)"
+],
+"tt0079540": [
+"Hoopla",
+"Howdy Amazon Channel",
+"MovieSphere+ Amazon Channel",
+"Plex",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0079574": [
+"Prime Video"
+],
+"tt0079588": [
+"Disney+"
+],
+"tt0079714": [
+"AMC+",
+"Fubo",
+"Shudder"
+],
+"tt0079813": [
+"Amazon MX Player",
+"Fandango at Home Free",
+"Fawesome",
+"Fubo",
+"Hoopla",
+"Kanopy",
+"Night Flight Plus",
+"Plex",
+"Prime Video",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0079817": [
+"MGM+",
+"Max",
+"Prime Video",
+"YouTube TV"
+],
+"tt0079944": [
+"Criterion Channel",
+"Max"
+],
+"tt0079945": [
+"Fubo",
+"MGM+",
+"Paramount+"
+],
+"tt0080025": [
+"Hoopla"
+],
+"tt0080120": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0080339": [
+"Fubo",
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"YouTube TV"
+],
+"tt0080388": [
+"Kanopy",
+"Pluto TV",
+"YouTube TV"
+],
+"tt0080455": [
+"Netflix",
+"YouTube TV"
+],
+"tt0080569": [],
+"tt0080684": [
+"Disney+",
+"YouTube TV"
+],
+"tt0080716": [
+"TCM"
+],
+"tt0080745": [],
+"tt0080749": [
+"Amazon MX Player",
+"Fandango at Home Free",
+"Howdy Amazon Channel",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Peacock",
+"Prime Video"
+],
+"tt0080761": [
+"Kanopy",
+"Netflix",
+"Paramount+",
+"YouTube (free)"
+],
+"tt0080855": [
+"Hoopla",
+"MGM+",
+"The Roku Channel",
+"Tubi"
+],
+"tt0081283": [
+"Hoopla",
+"Kanopy",
+"MGM+"
+],
+"tt0081353": [
+"Hoopla",
+"Kanopy",
+"YouTube (free)"
+],
+"tt0081375": [
+"Hoopla",
+"Plex",
+"The Roku Channel",
+"Tubi"
+],
+"tt0081398": [
+"Fawesome",
+"Fubo",
+"Hoopla",
+"MGM+",
+"Philo",
+"The Roku Channel",
+"Tubi"
+],
+"tt0081455": [
+"Criterion Channel",
+"Max"
+],
+"tt0081505": [
+"Philo",
+"Shudder"
+],
+"tt0081573": [
+"Max",
+"YouTube TV"
+],
+"tt0081633": [
+"Criterion Channel",
+"Max"
+],
+"tt0081777": [],
+"tt0081974": [
+"Prime Video",
+"Tubi"
+],
+"tt0082010": [
+"Fawesome",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"The CW",
+"VIX"
+],
+"tt0082085": [
+"Fandango at Home Free",
+"Fubo",
+"Hoopla",
+"MGM+",
+"Philo",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0082158": [
+"Howdy Amazon Channel"
+],
+"tt0082186": [],
+"tt0082198": [
+"Netflix",
+"YouTube TV"
+],
+"tt0082288": [
+"Hoopla",
+"Kanopy",
+"YouTube (free)"
+],
+"tt0082340": [
+"Fawesome",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Plex"
+],
+"tt0082348": [],
+"tt0082398": [
+"Prime Video"
+],
+"tt0082406": [
+"Disney+"
+],
+"tt0082418": [
+"Hoopla",
+"Paramount+",
+"YouTube (free)"
+],
+"tt0082495": [],
+"tt0082509": [
+"The Roku Channel",
+"Tubi"
+],
+"tt0082517": [],
+"tt0082533": [
+"BFI Player Amazon Channel",
+"Fawesome",
+"Howdy Amazon Channel",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Plex",
+"Tubi"
+],
+"tt0082869": [],
+"tt0082894": [
+"Kanopy",
+"Plex",
+"The Roku Channel",
+"Tubi"
+],
+"tt0082926": [],
+"tt0082971": [
+"Fubo",
+"Paramount+",
+"Prime Video",
+"YouTube TV"
+],
+"tt0082979": [
+"Hoopla",
+"Kanopy"
+],
+"tt0083131": [
+"AMC",
+"Philo"
+],
+"tt0083190": [
+"Fandango at Home Free",
+"Fawesome",
+"Fubo",
+"Hoopla",
+"MGM+",
+"Philo",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0083511": [
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt0083564": [
+"AMC+",
+"Philo",
+"Tubi"
+],
+"tt0083658": [],
+"tt0083722": [],
+"tt0083791": [
+"Criterion Channel",
+"Fawesome",
+"Fubo",
+"Kanopy",
+"Night Flight Plus",
+"Peacock",
+"Plex",
+"Pluto TV",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV",
+"The Roku Channel",
+"Tubi",
+"Xumo Play",
+"YouTube (free)"
+],
+"tt0083833": [],
+"tt0083866": [
+"Peacock",
+"Starz"
+],
+"tt0083907": [
+"Pluto TV",
+"Sony Pictures Core Amazon Channel"
+],
+"tt0083922": [
+"Criterion Channel",
+"Kanopy",
+"Max",
+"Plex",
+"Shout! Factory TV",
+"TCM",
+"Tubi"
+],
+"tt0083929": [
+"Criterion Channel",
+"YouTube TV"
+],
+"tt0083944": [
+"Fubo",
+"Kanopy",
+"Paramount+",
+"YouTube TV"
+],
+"tt0083967": [
+"Lionsgate+ Amazon Channel",
+"Tubi"
+],
+"tt0084021": [
+"Kanopy"
+],
+"tt0084434": [
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt0084516": [],
+"tt0084602": [
+"Max",
+"Prime Video"
+],
+"tt0084649": [
+"Prime Video",
+"The Roku Channel",
+"Tubi"
+],
+"tt0084707": [
+"Fandango at Home Free",
+"Fawesome",
+"Fubo",
+"Hoopla",
+"Kanopy",
+"Peacock",
+"Pluto TV",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV",
+"The CW",
+"The Roku Channel",
+"Tubi",
+"Xumo Play",
+"YouTube (free)"
+],
+"tt0084745": [
+"Amazon MX Player",
+"Fandango at Home Free",
+"Fawesome",
+"MovieSphere+ Amazon Channel",
+"Philo",
+"Plex",
+"Prime Video",
+"The Roku Channel",
+"Tubi"
+],
+"tt0084787": [],
+"tt0084805": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0084827": [
+"Disney+"
+],
+"tt0084855": [],
+"tt0084865": [],
+"tt0085333": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0085334": [
+"Hulu",
+"Max",
+"TBS",
+"TNT",
+"Xumo Play",
+"tru TV"
+],
+"tt0085382": [
+"Hoopla",
+"Kanopy",
+"YouTube (free)"
+],
+"tt0085407": [
+"History Vault",
+"YouTube (free)"
+],
+"tt0085549": [
+"Hoopla",
+"Kanopy"
+],
+"tt0085701": [
+"Hoopla",
+"The Roku Channel"
+],
+"tt0085794": [
+"Criterion Channel",
+"Plex",
+"Prime Video",
+"The Roku Channel"
+],
+"tt0085859": [
+"Howdy Amazon Channel",
+"TCM",
+"YouTube (free)"
+],
+"tt0086034": [
+"Prime Video"
+],
+"tt0086066": [
+"Fubo",
+"Paramount+"
+],
+"tt0086190": [
+"Disney+"
+],
+"tt0086200": [
+"Fubo",
+"Hulu",
+"Paramount+"
+],
+"tt0086216": [
+"Criterion Channel"
+],
+"tt0086250": [
+"Netflix"
+],
+"tt0086393": [
+"Max",
+"YouTube TV"
+],
+"tt0086425": [
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Paramount+"
+],
+"tt0086465": [
+"AMC",
+"AMC+",
+"Criterion Channel",
+"Kanopy",
+"Paramount+",
+"Peacock",
+"Tubi",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0086541": [],
+"tt0086837": [
+"Howdy Amazon Channel"
+],
+"tt0086873": [
+"Amazon MX Player",
+"Fawesome",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Philo",
+"Plex",
+"Prime Video",
+"Shout! Factory Amazon Channel",
+"The CW",
+"Tubi",
+"YouTube (free)"
+],
+"tt0086879": [],
+"tt0086960": [
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"Pluto TV"
+],
+"tt0086979": [
+"Criterion Channel",
+"Max"
+],
+"tt0086984": [
+"Tubi"
+],
+"tt0087050": [
+"AMC+",
+"ARROW",
+"Amazon MX Player",
+"Fubo",
+"Howdy Amazon Channel",
+"Peacock",
+"Plex",
+"Prime Video",
+"Shout! Factory Amazon Channel",
+"The CW",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0087182": [
+"Max"
+],
+"tt0087363": [
+"AMC",
+"Max",
+"Philo"
+],
+"tt0087469": [
+"Fubo",
+"Paramount+",
+"Prime Video",
+"YouTube TV"
+],
+"tt0087538": [
+"AMC+",
+"Apple TV",
+"Apple TV Amazon Channel",
+"Philo",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0087597": [],
+"tt0087781": [],
+"tt0087800": [],
+"tt0087843": [
+"Plex",
+"Prime Video",
+"The Roku Channel"
+],
+"tt0087884": [
+"Criterion Channel",
+"Fubo",
+"Max",
+"Plex",
+"Shout! Factory TV",
+"TCM",
+"Tubi"
+],
+"tt0087892": [
+"Prime Video",
+"YouTube (free)"
+],
+"tt0087928": [],
+"tt0087957": [
+"Philo"
+],
+"tt0087995": [],
+"tt0088011": [],
+"tt0088128": [
+"Hulu",
+"YouTube TV"
+],
+"tt0088170": [
+"Fubo",
+"Kanopy",
+"MGM+",
+"Paramount+"
+],
+"tt0088172": [
+"Hulu",
+"Sony Pictures Core Amazon Channel",
+"The Roku Channel",
+"Tubi"
+],
+"tt0088206": [
+"Max"
+],
+"tt0088247": [
+"Fubo",
+"MGM+",
+"Philo",
+"YouTube TV"
+],
+"tt0088258": [
+"Criterion Channel",
+"Hoopla",
+"Kanopy",
+"Max",
+"Netflix"
+],
+"tt0088286": [],
+"tt0088323": [
+"Max",
+"Plex",
+"The Roku Channel"
+],
+"tt0088680": [
+"Howdy Amazon Channel",
+"Prime Video"
+],
+"tt0088683": [
+"Howdy Amazon Channel",
+"YouTube (free)"
+],
+"tt0088763": [],
+"tt0088814": [
+"Disney+"
+],
+"tt0088847": [
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0088915": [
+"Kanopy",
+"Prime Video",
+"Tubi",
+"YouTube (free)"
+],
+"tt0088930": [
+"Hoopla",
+"Kanopy",
+"Pluto TV",
+"Tubi"
+],
+"tt0088939": [
+"MGM+"
+],
+"tt0088944": [],
+"tt0088993": [
+"Fawesome",
+"FlixFling",
+"Fubo",
+"Kanopy",
+"Midnight Pulp",
+"Night Flight Plus",
+"Peacock",
+"Philo",
+"Pluto TV",
+"Shout! Factory TV",
+"Tubi"
+],
+"tt0089017": [
+"Hoopla",
+"Kanopy",
+"Prime Video",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0089118": [
+"Kanopy",
+"Prime Video",
+"Tubi",
+"YouTube (free)"
+],
+"tt0089155": [],
+"tt0089175": [
+"Artiflix",
+"Sony Pictures Core Amazon Channel",
+"YOW.tv"
+],
+"tt0089218": [
+"Max",
+"Pluto TV"
+],
+"tt0089424": [
+"Criterion Channel",
+"Max"
+],
+"tt0089469": [],
+"tt0089686": [],
+"tt0089755": [
+"YouTube TV"
+],
+"tt0089791": [],
+"tt0089853": [
+"Hoopla",
+"Prime Video",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0089880": [
+"Fubo",
+"Paramount+",
+"Pluto TV",
+"YouTube TV"
+],
+"tt0089881": [
+"BFI Player Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Plex",
+"Tubi"
+],
+"tt0089885": [
+"Hoopla",
+"The Roku Channel",
+"Tubi"
+],
+"tt0089886": [
+"BBC America",
+"Philo",
+"Sony Pictures Core Amazon Channel",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0089893": [],
+"tt0089908": [
+"Disney+"
+],
+"tt0089927": [
+"Max",
+"Prime Video"
+],
+"tt0090056": [
+"Howdy Amazon Channel",
+"Kanopy",
+"Plex",
+"The Roku Channel",
+"Tubi"
+],
+"tt0090264": [
+"Prime Video"
+],
+"tt0090305": [
+"AMC+",
+"BBC America",
+"YouTube TV"
+],
+"tt0090329": [
+"Hoopla",
+"Kanopy"
+],
+"tt0090555": [
+"Hoopla",
+"Kanopy",
+"YouTube TV"
+],
+"tt0090583": [
+"Prime Video",
+"Tubi"
+],
+"tt0090605": [
+"Hulu",
+"Netflix",
+"YouTube TV"
+],
+"tt0090633": [],
+"tt0090685": [
+"AMC+",
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo",
+"YouTube TV"
+],
+"tt0090728": [
+"Tubi"
+],
+"tt0090756": [
+"Hoopla",
+"Kanopy",
+"The Roku Channel",
+"Tubi"
+],
+"tt0090830": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0090967": [
+"Criterion Channel",
+"Fandango at Home Free",
+"Max",
+"Plex",
+"Tubi",
+"YouTube TV"
+],
+"tt0091042": [
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"YouTube TV"
+],
+"tt0091059": [
+"Disney+"
+],
+"tt0091064": [],
+"tt0091149": [
+"Disney+"
+],
+"tt0091167": [
+"Criterion Channel",
+"Fandango at Home Free",
+"Hoopla",
+"MGM+",
+"Prime Video",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0091203": [
+"Amazon MX Player",
+"Cineverse",
+"Fandango at Home Free",
+"Fubo",
+"Hoopla",
+"Midnight Pulp",
+"Peacock",
+"Philo",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Screambox Amazon Channel",
+"The Roku Channel",
+"Tubi"
+],
+"tt0091225": [],
+"tt0091326": [
+"BBC America",
+"Philo"
+],
+"tt0091369": [
+"Criterion Channel",
+"Fawesome",
+"Fubo",
+"Kanopy",
+"Night Flight Plus",
+"Peacock",
+"Plex",
+"Pluto TV",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV",
+"The Roku Channel",
+"Tubi",
+"Xumo Play",
+"YouTube (free)"
+],
+"tt0091419": [
+"Hoopla",
+"Max"
+],
+"tt0091474": [
+"Kanopy",
+"Lionsgate+ Amazon Channel"
+],
+"tt0091495": [],
+"tt0091530": [
+"Howdy Amazon Channel"
+],
+"tt0091578": [],
+"tt0091738": [
+"Criterion Channel",
+"Tubi"
+],
+"tt0091763": [
+"Amazon MX Player",
+"Fandango at Home Free",
+"Fawesome",
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo",
+"Prime Video",
+"The Roku Channel",
+"Tubi"
+],
+"tt0091790": [
+"Hoopla",
+"Kanopy"
+],
+"tt0091867": [
+"BritBox",
+"Criterion Channel",
+"Max",
+"Peacock",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV",
+"Tubi",
+"YouTube (free)"
+],
+"tt0091877": [],
+"tt0091939": [
+"Netflix"
+],
+"tt0091949": [
+"Hoopla"
+],
+"tt0092005": [
+"Netflix"
+],
+"tt0092007": [
+"Fubo",
+"Kanopy",
+"MGM+",
+"Paramount+"
+],
+"tt0092048": [
+"Criterion Channel",
+"Max"
+],
+"tt0092086": [
+"Hoopla",
+"The CW",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0092099": [
+"Fubo",
+"Paramount+",
+"Pluto TV",
+"YouTube TV"
+],
+"tt0092133": [
+"Hoopla"
+],
+"tt0092513": [
+"Disney+"
+],
+"tt0092563": [
+"Hoopla",
+"Kanopy",
+"YouTube (free)"
+],
+"tt0092605": [
+"Fawesome",
+"Fubo",
+"Hoopla",
+"MGM+",
+"Philo",
+"Tubi",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0092644": [
+"Hoopla",
+"Paramount+",
+"Pluto TV"
+],
+"tt0092675": [
+"Amazon MX Player",
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo",
+"Prime Video",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0092699": [],
+"tt0092890": [
+"Pluto TV",
+"Sling TV",
+"YouTube TV"
+],
+"tt0092965": [],
+"tt0093010": [
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt0093058": [
+"Max"
+],
+"tt0093105": [],
+"tt0093177": [
+"Amazon MX Player",
+"Fubo",
+"Peacock",
+"Plex",
+"Prime Video",
+"The CW"
+],
+"tt0093191": [
+"Criterion Channel",
+"Max"
+],
+"tt0093223": [
+"Fubo",
+"MGM+",
+"Philo",
+"The Roku Channel",
+"Tubi"
+],
+"tt0093300": [
+"Netflix",
+"Starz",
+"YouTube TV"
+],
+"tt0093389": [
+"Criterion Channel",
+"Max"
+],
+"tt0093409": [],
+"tt0093437": [],
+"tt0093512": [
+"Cineverse",
+"Cineverse Amazon Channel",
+"Cohen Media Amazon Channel",
+"Fandor",
+"Fandor Amazon Channel",
+"Fawesome",
+"Kanopy",
+"Philo",
+"Prime Video",
+"Strand Releasing Amazon Channel",
+"Tubi"
+],
+"tt0093565": [
+"Criterion Channel",
+"Fandango at Home Free",
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo",
+"The Roku Channel",
+"Tubi",
+"YouTube TV"
+],
+"tt0093629": [],
+"tt0093693": [
+"Fubo",
+"MGM+",
+"Philo",
+"TCM",
+"YouTube TV"
+],
+"tt0093748": [
+"AMC",
+"AMC+",
+"Paramount+",
+"Philo",
+"YouTube TV"
+],
+"tt0093773": [
+"Tubi",
+"YouTube TV"
+],
+"tt0093777": [],
+"tt0093779": [
+"AMC",
+"AMC+",
+"Hulu",
+"Philo"
+],
+"tt0093818": [
+"Hoopla",
+"Prime Video",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0093822": [
+"Criterion Channel"
+],
+"tt0093870": [
+"Fubo",
+"MGM+",
+"Philo",
+"YouTube (free)"
+],
+"tt0093894": [
+"Fubo",
+"Hoopla",
+"Paramount+",
+"Starz",
+"YouTube TV"
+],
+"tt0094012": [
+"AMC+",
+"BBC America",
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo",
+"YouTube TV"
+],
+"tt0094074": [
+"Max"
+],
+"tt0094332": [],
+"tt0094336": [
+"Criterion Channel",
+"Max",
+"TCM"
+],
+"tt0094606": [
+"Kanopy",
+"Plex",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0094631": [],
+"tt0094663": [
+"Fubo",
+"MGM+",
+"Philo",
+"Prime Video",
+"Tubi"
+],
+"tt0094715": [],
+"tt0094721": [],
+"tt0094737": [
+"AMC",
+"Apple TV",
+"Apple TV Amazon Channel",
+"Disney+",
+"FXNow",
+"Fubo",
+"Philo"
+],
+"tt0094812": [
+"Amazon MX Player",
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo",
+"Prime Video",
+"Tubi",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0094862": [
+"Fandango at Home Free",
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo",
+"The Roku Channel",
+"Tubi"
+],
+"tt0094898": [
+"YouTube TV"
+],
+"tt0094921": [
+"YouTube"
+],
+"tt0094947": [],
+"tt0094964": [
+"Amazon MX Player",
+"Criterion Channel",
+"Fandango at Home Free",
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"Night Flight Plus",
+"Plex",
+"Prime Video",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV",
+"The Roku Channel"
+],
+"tt0095016": [
+"FXNow",
+"Fubo",
+"Hulu",
+"Prime Video",
+"YouTube TV"
+],
+"tt0095159": [
+"Fubo",
+"Hoopla",
+"MGM+",
+"Philo",
+"The Roku Channel",
+"Tubi"
+],
+"tt0095270": [
+"Howdy Amazon Channel"
+],
+"tt0095294": [
+"Amazon MX Player",
+"Fubo",
+"Peacock",
+"Plex",
+"Prime Video",
+"The CW"
+],
+"tt0095497": [],
+"tt0095593": [
+"Fandango at Home Free",
+"Hoopla",
+"Prime Video",
+"Tubi",
+"YouTube (free)"
+],
+"tt0095631": [],
+"tt0095705": [
+"Fubo",
+"Hoopla",
+"Kanopy",
+"Paramount+"
+],
+"tt0095742": [
+"Philo"
+],
+"tt0095776": [
+"Disney+"
+],
+"tt0095953": [
+"Fubo",
+"MGM+",
+"Max",
+"Philo"
+],
+"tt0095956": [
+"Fubo",
+"Paramount+",
+"Pluto TV",
+"YouTube TV"
+],
+"tt0096061": [
+"AMC",
+"AMC+",
+"Paramount+",
+"Philo",
+"Prime Video"
+],
+"tt0096256": [],
+"tt0096320": [
+"Prime Video",
+"YouTube TV"
+],
+"tt0096438": [
+"Disney+"
+],
+"tt0096446": [
+"Disney+",
+"Prime Video"
+],
+"tt0096463": [],
+"tt0096487": [
+"Amazon MX Player",
+"Prime Video"
+],
+"tt0096734": [],
+"tt0096874": [],
+"tt0096928": [
+"Amazon MX Player",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Prime Video",
+"Tubi",
+"YouTube (free)"
+],
+"tt0096969": [
+"Max"
+],
+"tt0097108": [],
+"tt0097162": [
+"Howdy Amazon Channel",
+"Kanopy",
+"The Roku Channel"
+],
+"tt0097165": [
+"Apple TV",
+"Apple TV Amazon Channel"
+],
+"tt0097216": [
+"ALLBLK Amazon channel",
+"ALLBLK Apple TV channel"
+],
+"tt0097240": [
+"Fandango at Home Free",
+"Hoopla",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Plex",
+"The Roku Channel",
+"Tubi"
+],
+"tt0097257": [
+"Fandango at Home Free",
+"Fawesome",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Plex",
+"The CW",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0097351": [
+"AMC+",
+"BBC America",
+"Netflix",
+"YouTube TV"
+],
+"tt0097366": [],
+"tt0097388": [
+"Paramount+"
+],
+"tt0097441": [
+"Netflix",
+"Sony Pictures Core Amazon Channel"
+],
+"tt0097493": [
+"Amazon MX Player",
+"Fubo",
+"Peacock",
+"Pluto TV",
+"Prime Video",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV"
+],
+"tt0097499": [
+"Fubo",
+"Hoopla",
+"MGM+",
+"Philo",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0097523": [
+"Disney+"
+],
+"tt0097576": [
+"Fubo",
+"Paramount+",
+"Prime Video",
+"YouTube TV"
+],
+"tt0097733": [],
+"tt0097737": [
+"Fandango at Home Free",
+"The Roku Channel",
+"Tubi",
+"Xumo Play"
+],
+"tt0097742": [
+"Prime Video"
+],
+"tt0097757": [
+"Disney+"
+],
+"tt0097815": [
+"YouTube TV"
+],
+"tt0097937": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0097940": [
+"Criterion Channel"
+],
+"tt0097958": [
+"Hulu",
+"Max",
+"Philo"
+],
+"tt0097981": [],
+"tt0098206": [
+"Fawesome",
+"Fubo",
+"MGM+"
+],
+"tt0098258": [
+"Philo"
+],
+"tt0098382": [
+"Fubo",
+"MGM+",
+"Paramount+"
+],
+"tt0098384": [],
+"tt0098536": [
+"Disney+"
+],
+"tt0098546": [
+"Kanopy",
+"Prime Video",
+"Tubi",
+"YouTube (free)"
+],
+"tt0098635": [],
+"tt0098724": [],
+"tt0099088": [],
+"tt0099165": [
+"Plex",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0099329": [],
+"tt0099348": [
+"Fawesome",
+"Fubo",
+"Hoopla",
+"MGM+",
+"Philo",
+"The Roku Channel",
+"Tubi",
+"YouTube TV"
+],
+"tt0099365": [
+"Philo"
+],
+"tt0099422": [],
+"tt0099423": [
+"FXNow",
+"Fubo",
+"Hulu",
+"YouTube TV"
+],
+"tt0099487": [
+"AMC",
+"Disney+",
+"Hulu",
+"Netflix",
+"Peacock",
+"Philo",
+"YouTube TV"
+],
+"tt0099582": [],
+"tt0099653": [
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"The Roku Channel",
+"YouTube (free)"
+],
+"tt0099674": [
+"Fubo",
+"Paramount+"
+],
+"tt0099685": [
+"Tubi"
+],
+"tt0099785": [
+"Disney+",
+"Fubo"
+],
+"tt0099810": [
+"Hoopla",
+"Kanopy",
+"Pluto TV"
+],
+"tt0099819": [],
+"tt0099871": [
+"Hoopla",
+"Kanopy"
+],
+"tt0099892": [
+"Howdy Amazon Channel",
+"The Roku Channel",
+"Tubi"
+],
+"tt0099938": [
+"TBS",
+"TNT",
+"YouTube TV",
+"tru TV"
+],
+"tt0100150": [],
+"tt0100157": [
+"Philo",
+"YouTube (free)"
+],
+"tt0100395": [
+"Sony Pictures Core Amazon Channel",
+"YouTube (free)"
+],
+"tt0100403": [
+"Tubi",
+"YouTube TV"
+],
+"tt0100404": [
+"Hoopla",
+"Howdy Amazon Channel",
+"Plex",
+"The Roku Channel",
+"Tubi"
+],
+"tt0100405": [
+"YouTube TV"
+],
+"tt0100477": [
+"Disney+"
+],
+"tt0100502": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0100519": [
+"Acorn TV",
+"Fubo",
+"Hoopla",
+"MGM+",
+"Philo",
+"Plex",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0100802": [
+"Fawesome",
+"Fubo",
+"Kanopy",
+"MGM+",
+"Paramount+"
+],
+"tt0100814": [],
+"tt0100944": [],
+"tt0101272": [
+"Hoopla",
+"Kanopy",
+"Paramount+"
+],
+"tt0101410": [
+"Hoopla"
+],
+"tt0101414": [
+"Bloodstream",
+"Disney+"
+],
+"tt0101452": [
+"Amazon MX Player",
+"Hoopla",
+"Kanopy",
+"Prime Video",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0101507": [
+"Starz"
+],
+"tt0101540": [
+"YouTube TV"
+],
+"tt0101587": [],
+"tt0101698": [],
+"tt0101745": [],
+"tt0101757": [
+"Max"
+],
+"tt0101811": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0101889": [],
+"tt0101912": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0101917": [],
+"tt0101921": [],
+"tt0102057": [
+"AMC",
+"AMC+",
+"BBC America",
+"Fubo",
+"Paramount+",
+"Philo",
+"Sony Pictures Core Amazon Channel",
+"YouTube (free)"
+],
+"tt0102070": [
+"Fubo",
+"Philo",
+"Prime Video",
+"YouTube (free)"
+],
+"tt0102138": [
+"Howdy Amazon Channel",
+"Prime Video"
+],
+"tt0102250": [],
+"tt0102266": [
+"Fubo",
+"Kanopy",
+"The Roku Channel",
+"Tubi"
+],
+"tt0102370": [
+"Kanopy"
+],
+"tt0102494": [],
+"tt0102510": [
+"Fubo",
+"Paramount+"
+],
+"tt0102685": [
+"AMC+",
+"Fawesome",
+"Fubo",
+"Kanopy",
+"Philo",
+"Pluto TV",
+"Shout! Factory TV",
+"Tubi",
+"Xumo Play",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0102798": [],
+"tt0102803": [
+"Disney+"
+],
+"tt0102926": [
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo"
+],
+"tt0102943": [
+"Criterion Channel",
+"Max"
+],
+"tt0102951": [
+"Hoopla"
+],
+"tt0102975": [
+"Fubo",
+"MGM+",
+"Paramount+"
+],
+"tt0103060": [],
+"tt0103074": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0103241": [
+"Philo"
+],
+"tt0103639": [
+"Disney+"
+],
+"tt0103644": [],
+"tt0103767": [
+"Amazon MX Player",
+"Fandango at Home Free",
+"Plex",
+"Prime Video",
+"The Roku Channel",
+"Tubi"
+],
+"tt0103772": [
+"Hoopla",
+"Kanopy"
+],
+"tt0103776": [
+"Max"
+],
+"tt0103855": [
+"Pluto TV"
+],
+"tt0103859": [
+"Hoopla",
+"Tubi",
+"YouTube (free)"
+],
+"tt0103873": [],
+"tt0103893": [
+"Prime Video"
+],
+"tt0103919": [],
+"tt0103939": [
+"BritBox",
+"Hoopla",
+"Kanopy",
+"YouTube (free)"
+],
+"tt0104036": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0104040": [
+"Fawesome",
+"Kanopy",
+"MGM+",
+"Tubi"
+],
+"tt0104070": [],
+"tt0104187": [],
+"tt0104257": [
+"AMC+",
+"Apple TV",
+"Apple TV Amazon Channel",
+"Philo",
+"YouTube TV"
+],
+"tt0104348": [
+"Fandango at Home Free",
+"Hoopla",
+"Kanopy",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV",
+"The Roku Channel"
+],
+"tt0104431": [
+"Disney+",
+"Fubo",
+"Hulu"
+],
+"tt0104454": [
+"Cohen Media Amazon Channel",
+"Fawesome",
+"Kanopy",
+"Prime Video",
+"Tubi"
+],
+"tt0104466": [],
+"tt0104691": [],
+"tt0104692": [
+"Fandango at Home Free",
+"Fawesome",
+"Fubo",
+"Hoopla",
+"Night Flight Plus",
+"Plex",
+"Prime Video",
+"Shout! Factory TV",
+"The CW",
+"Tubi"
+],
+"tt0104694": [
+"AMC",
+"Philo",
+"Sony Pictures Core Amazon Channel",
+"Starz",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0104779": [],
+"tt0104797": [
+"Starz",
+"Tubi",
+"YouTube TV"
+],
+"tt0104815": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0104868": [
+"Disney+"
+],
+"tt0104940": [
+"Disney+"
+],
+"tt0104952": [
+"YouTube TV"
+],
+"tt0104990": [
+"Disney+"
+],
+"tt0105121": [],
+"tt0105236": [
+"Howdy Amazon Channel",
+"MovieSphere+ Amazon Channel",
+"Prime Video"
+],
+"tt0105265": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0105323": [
+"YouTube (free)"
+],
+"tt0105414": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0105415": [
+"Kanopy",
+"The Roku Channel",
+"YouTube (free)"
+],
+"tt0105417": [
+"Disney+"
+],
+"tt0105435": [],
+"tt0105477": [],
+"tt0105488": [
+"Fubo",
+"Hoopla",
+"Prime Video"
+],
+"tt0105629": [],
+"tt0105665": [
+"Criterion Channel",
+"Max"
+],
+"tt0105695": [],
+"tt0105793": [
+"Hoopla",
+"Kanopy"
+],
+"tt0106220": [
+"Hoopla",
+"Kanopy",
+"Paramount+"
+],
+"tt0106226": [
+"Prime Video",
+"Tubi"
+],
+"tt0106308": [],
+"tt0106387": [
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Tubi",
+"YouTube (free)"
+],
+"tt0106452": [
+"Hoopla",
+"Prime Video"
+],
+"tt0106453": [
+"Fandango at Home Free",
+"Fawesome",
+"Fubo",
+"MGM+",
+"Philo",
+"Tubi"
+],
+"tt0106582": [
+"Netflix",
+"Sony Pictures Core Amazon Channel"
+],
+"tt0106598": [
+"Hoopla"
+],
+"tt0106611": [
+"Disney+"
+],
+"tt0106673": [
+"Howdy Amazon Channel",
+"Prime Video",
+"YouTube (free)"
+],
+"tt0106677": [
+"AMC+"
+],
+"tt0106697": [
+"VIX",
+"YouTube (free)"
+],
+"tt0106918": [
+"Fubo",
+"Kanopy",
+"MGM+",
+"Paramount+"
+],
+"tt0106977": [],
+"tt0107048": [
+"AMC",
+"Philo",
+"Sony Pictures Core Amazon Channel"
+],
+"tt0107120": [
+"Disney+"
+],
+"tt0107131": [
+"Disney+"
+],
+"tt0107144": [],
+"tt0107206": [
+"Xumo Play",
+"YouTube TV"
+],
+"tt0107207": [],
+"tt0107211": [
+"Hoopla"
+],
+"tt0107282": [],
+"tt0107290": [
+"Peacock",
+"Starz",
+"YouTube TV"
+],
+"tt0107362": [
+"Sony Pictures Core Amazon Channel",
+"VIX"
+],
+"tt0107426": [
+"Hoopla",
+"Kanopy",
+"Kino Film Collection"
+],
+"tt0107507": [
+"Fawesome",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0107614": [
+"Disney+",
+"FXNow",
+"Fubo",
+"Hulu",
+"Max",
+"Tubi"
+],
+"tt0107616": [
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo",
+"Tubi",
+"YouTube (free)"
+],
+"tt0107688": [
+"Disney+",
+"Freeform",
+"Fubo"
+],
+"tt0107756": [],
+"tt0107798": [],
+"tt0107808": [],
+"tt0107818": [],
+"tt0107822": [],
+"tt0107840": [
+"Starz",
+"YouTube TV"
+],
+"tt0107943": [
+"Prime Video",
+"TCM"
+],
+"tt0107969": [],
+"tt0107977": [
+"AMC+",
+"BBC America",
+"Philo",
+"YouTube TV"
+],
+"tt0107978": [
+"Fubo",
+"MGM+",
+"Philo",
+"YouTube (free)"
+],
+"tt0108037": [
+"BYUtv",
+"Disney+",
+"Paramount+"
+],
+"tt0108052": [
+"Peacock"
+],
+"tt0108065": [
+"Hoopla",
+"YouTube (free)"
+],
+"tt0108071": [
+"Amazon MX Player",
+"Lionsgate+ Amazon Channel",
+"Prime Video",
+"VIX"
+],
+"tt0108147": [
+"Disney+",
+"Tubi"
+],
+"tt0108149": [
+"Hoopla",
+"Prime Video",
+"Tubi",
+"YouTube (free)"
+],
+"tt0108162": [],
+"tt0108399": [
+"Plex",
+"Sony Pictures Core Amazon Channel",
+"Sundance Now",
+"Tubi"
+],
+"tt0108451": [
+"Fawesome",
+"Hoopla",
+"Tubi",
+"YouTube (free)"
+],
+"tt0108550": [
+"Hoopla",
+"Kanopy",
+"YouTube (free)"
+],
+"tt0108551": [
+"Starz"
+],
+"tt0109040": [
+"YouTube TV"
+],
+"tt0109045": [
+"Fawesome",
+"Hoopla",
+"Tubi"
+],
+"tt0109444": [
+"Hoopla",
+"Kanopy",
+"Tubi"
+],
+"tt0109445": [
+"Hoopla",
+"Kanopy"
+],
+"tt0109446": [],
+"tt0109456": [
+"Hoopla",
+"Prime Video"
+],
+"tt0109504": [],
+"tt0109506": [
+"Hoopla",
+"Kanopy"
+],
+"tt0109579": [
+"Amazon MX Player",
+"Cineverse",
+"Cineverse Amazon Channel",
+"Fandor",
+"Fandor Amazon Channel",
+"Fawesome",
+"Fubo",
+"Kanopy",
+"Philo",
+"Plex",
+"Prime Video",
+"Shout! Factory Amazon Channel",
+"The Roku Channel",
+"Tubi",
+"Xumo Play"
+],
+"tt0109642": [],
+"tt0109686": [],
+"tt0109707": [],
+"tt0109813": [
+"Netflix"
+],
+"tt0109830": [
+"Fubo",
+"Kanopy",
+"Paramount+",
+"YouTube TV"
+],
+"tt0109831": [
+"Amazon MX Player",
+"Fubo",
+"MGM+",
+"Philo",
+"Prime Video"
+],
+"tt0110005": [],
+"tt0110074": [
+"Kanopy",
+"The Roku Channel",
+"Tubi"
+],
+"tt0110099": [
+"Hoopla",
+"Pluto TV"
+],
+"tt0110148": [
+"YouTube TV"
+],
+"tt0110167": [
+"Fubo",
+"Philo",
+"Sony Pictures Core Amazon Channel",
+"Starz",
+"Tubi"
+],
+"tt0110308": [
+"Amazon MX Player",
+"Fandango at Home Free",
+"Fawesome",
+"Fubo",
+"Hoopla",
+"Pluto TV",
+"Prime Video",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV",
+"The Roku Channel",
+"Tubi",
+"Xumo Play",
+"YouTube (free)"
+],
+"tt0110322": [
+"Prime Video"
+],
+"tt0110357": [
+"Disney+"
+],
+"tt0110367": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0110475": [],
+"tt0110527": [
+"Disney+",
+"Fandango at Home Free",
+"Freeform",
+"Fubo",
+"Howdy Amazon Channel",
+"Hulu",
+"The Roku Channel"
+],
+"tt0110598": [
+"Hoopla",
+"Kanopy"
+],
+"tt0110622": [
+"Fubo",
+"Hoopla",
+"Paramount+"
+],
+"tt0110632": [],
+"tt0110657": [],
+"tt0110912": [
+"Paramount+",
+"YouTube TV"
+],
+"tt0110932": [
+"Hoopla"
+],
+"tt0110950": [],
+"tt0111112": [
+"Starz"
+],
+"tt0111127": [],
+"tt0111143": [],
+"tt0111161": [
+"Tubi",
+"YouTube (free)"
+],
+"tt0111255": [],
+"tt0111257": [
+"YouTube TV"
+],
+"tt0111280": [
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt0111282": [
+"Amazon MX Player",
+"Fubo",
+"Kanopy",
+"MGM+",
+"Philo",
+"Prime Video",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0111301": [],
+"tt0111438": [
+"Amazon MX Player",
+"Fandango at Home Free",
+"Fawesome",
+"Fubo",
+"Kanopy",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV",
+"The CW",
+"The Roku Channel",
+"YouTube",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0112281": [],
+"tt0112346": [
+"AMC+",
+"Philo"
+],
+"tt0112384": [
+"Amazon MX Player",
+"BYUtv",
+"MGM+",
+"Prime Video"
+],
+"tt0112401": [],
+"tt0112431": [],
+"tt0112462": [
+"Max"
+],
+"tt0112471": [
+"The Roku Channel",
+"Tubi"
+],
+"tt0112508": [
+"Philo",
+"Starz",
+"YouTube TV"
+],
+"tt0112571": [
+"Plex",
+"The Roku Channel",
+"YouTube (free)"
+],
+"tt0112573": [
+"Fubo",
+"Paramount+",
+"YouTube (free)"
+],
+"tt0112579": [],
+"tt0112641": [
+"Prime Video",
+"YouTube TV"
+],
+"tt0112642": [
+"YouTube (free)"
+],
+"tt0112697": [
+"Hoopla",
+"Kanopy",
+"Paramount+"
+],
+"tt0112701": [],
+"tt0112715": [
+"Hoopla",
+"MGM+"
+],
+"tt0112722": [
+"Plex",
+"Prime Video",
+"The Roku Channel",
+"YouTube (free)"
+],
+"tt0112792": [],
+"tt0112818": [
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo",
+"The Roku Channel",
+"Tubi",
+"YouTube TV"
+],
+"tt0112857": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0112864": [
+"FXNow",
+"Fubo",
+"Hulu",
+"YouTube TV"
+],
+"tt0112896": [
+"Hoopla",
+"Howdy Amazon Channel",
+"Plex",
+"Prime Video"
+],
+"tt0112950": [
+"Plex",
+"Prime Video",
+"The Roku Channel",
+"YouTube (free)"
+],
+"tt0113071": [
+"Philo",
+"Sony Pictures Core Amazon Channel",
+"Tubi"
+],
+"tt0113101": [
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt0113118": [
+"Peacock",
+"Pluto TV",
+"Vimeo"
+],
+"tt0113189": [
+"Fubo",
+"MGM+",
+"Philo",
+"Prime Video"
+],
+"tt0113198": [
+"Disney+"
+],
+"tt0113243": [
+"Amazon MX Player",
+"Fubo",
+"Hoopla",
+"MGM+",
+"Philo",
+"Prime Video",
+"Tubi"
+],
+"tt0113247": [
+"Criterion Channel"
+],
+"tt0113277": [
+"Netflix",
+"Prime Video",
+"The Roku Channel",
+"Tubi",
+"YouTube TV"
+],
+"tt0113305": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0113321": [
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Paramount+",
+"Philo",
+"YouTube (free)"
+],
+"tt0113347": [],
+"tt0113409": [
+"Hoopla",
+"Howdy Amazon Channel",
+"The Roku Channel"
+],
+"tt0113492": [],
+"tt0113497": [
+"AMC",
+"Fubo",
+"Peacock",
+"Philo",
+"Tubi"
+],
+"tt0113627": [
+"Criterion Channel",
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo",
+"Plex",
+"Tubi"
+],
+"tt0113670": [],
+"tt0113749": [
+"AMC+"
+],
+"tt0113855": [
+"Max"
+],
+"tt0113957": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0113972": [
+"Hoopla",
+"YouTube (free)"
+],
+"tt0114057": [
+"Broadway HD Amazon Channel"
+],
+"tt0114069": [],
+"tt0114117": [
+"BritBox",
+"Howdy Amazon Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0114148": [
+"Disney+"
+],
+"tt0114214": [
+"AMC+",
+"Philo",
+"Prime Video"
+],
+"tt0114319": [
+"Kanopy",
+"YouTube (free)"
+],
+"tt0114323": [],
+"tt0114436": [
+"Kanopy",
+"Tubi"
+],
+"tt0114508": [
+"Amazon MX Player",
+"Fawesome",
+"Fubo",
+"Hoopla",
+"MGM+",
+"Philo",
+"Pluto TV",
+"Prime Video",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0114614": [
+"Amazon MX Player",
+"Hoopla",
+"Prime Video",
+"Tubi",
+"YouTube (free)"
+],
+"tt0114682": [],
+"tt0114694": [
+"Fubo",
+"Paramount+",
+"Philo",
+"YouTube TV"
+],
+"tt0114709": [
+"Disney+"
+],
+"tt0114787": [
+"Kanopy",
+"Kino Film Collection"
+],
+"tt0114814": [
+"Max"
+],
+"tt0114852": [
+"YouTube (free)"
+],
+"tt0114885": [
+"Starz",
+"Tubi"
+],
+"tt0114898": [
+"Starz",
+"YouTube (free)"
+],
+"tt0114906": [
+"Prime Video",
+"Tubi"
+],
+"tt0114924": [
+"AMC+",
+"Disney+",
+"Hulu",
+"Philo",
+"Wonder Project Amazon Channel"
+],
+"tt0115433": [
+"Disney+"
+],
+"tt0115438": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0115632": [
+"Criterion Channel",
+"Fubo",
+"Max",
+"Plex",
+"Shout! Factory TV"
+],
+"tt0115639": [
+"Fubo",
+"MGM+",
+"Paramount+",
+"Philo"
+],
+"tt0115641": [
+"Fubo",
+"Kanopy",
+"Paramount+",
+"YouTube (free)"
+],
+"tt0115678": [
+"Hoopla"
+],
+"tt0115685": [
+"Amazon MX Player",
+"Prime Video"
+],
+"tt0115736": [
+"Kanopy"
+],
+"tt0115759": [],
+"tt0115798": [
+"Sony Pictures Core Amazon Channel",
+"YouTube (free)"
+],
+"tt0115857": [],
+"tt0115963": [
+"Criterion Channel",
+"MGM+",
+"Plex"
+],
+"tt0115988": [
+"Broadway HD Amazon Channel",
+"BroadwayHD",
+"Hoopla",
+"Prime Video"
+],
+"tt0116130": [
+"Prime Video"
+],
+"tt0116136": [],
+"tt0116191": [
+"BritBox",
+"Hoopla",
+"Kanopy",
+"MGM+"
+],
+"tt0116209": [
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt0116213": [
+"Howdy Amazon Channel"
+],
+"tt0116250": [
+"Broadway HD Amazon Channel",
+"BroadwayHD"
+],
+"tt0116260": [
+"Criterion Channel",
+"Hoopla"
+],
+"tt0116277": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0116282": [
+"Fawesome",
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo",
+"The Roku Channel",
+"Tubi"
+],
+"tt0116287": [],
+"tt0116313": [
+"Fubo",
+"MGM+",
+"Paramount+",
+"Philo",
+"Pluto TV"
+],
+"tt0116329": [
+"Sony Pictures Core Amazon Channel",
+"TCM",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0116361": [
+"Kanopy",
+"Night Flight Plus",
+"Plex",
+"Pluto TV",
+"The CW",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0116365": [
+"YouTube (free)"
+],
+"tt0116367": [
+"Hoopla",
+"Kanopy"
+],
+"tt0116421": [],
+"tt0116477": [
+"Howdy Amazon Channel",
+"YouTube (free)"
+],
+"tt0116493": [
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt0116583": [
+"Disney+"
+],
+"tt0116629": [
+"YouTube TV"
+],
+"tt0116669": [
+"Disney+"
+],
+"tt0116683": [
+"Disney+"
+],
+"tt0116705": [
+"AMC+",
+"Disney+",
+"Fubo",
+"Hulu",
+"Philo",
+"Prime Video",
+"Tubi"
+],
+"tt0116778": [
+"Fubo",
+"MGM+",
+"Paramount+",
+"Philo"
+],
+"tt0116830": [
+"Philo"
+],
+"tt0116905": [
+"Howdy Amazon Channel",
+"Plex",
+"Prime Video",
+"Tubi"
+],
+"tt0116908": [
+"YouTube (free)"
+],
+"tt0116922": [
+"Criterion Channel"
+],
+"tt0116996": [
+"Kanopy",
+"Max",
+"Plex"
+],
+"tt0116999": [
+"Hoopla",
+"Kanopy"
+],
+"tt0117038": [
+"Howdy Amazon Channel",
+"YouTube (free)"
+],
+"tt0117057": [
+"Prime Video"
+],
+"tt0117060": [
+"Kanopy",
+"Paramount+"
+],
+"tt0117102": [],
+"tt0117110": [
+"Disney+"
+],
+"tt0117128": [],
+"tt0117372": [
+"AMC+",
+"Hulu",
+"Peacock",
+"Philo",
+"Starz",
+"The Roku Channel",
+"Tubi",
+"Wonder Project Amazon Channel"
+],
+"tt0117381": [
+"Fubo",
+"MGM+",
+"Paramount+",
+"Philo"
+],
+"tt0117500": [
+"YouTube TV"
+],
+"tt0117509": [
+"Hulu"
+],
+"tt0117571": [
+"Fubo",
+"Kanopy",
+"Max",
+"Paramount+"
+],
+"tt0117603": [
+"Starz"
+],
+"tt0117705": [
+"Max"
+],
+"tt0117723": [],
+"tt0117731": [
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt0117737": [],
+"tt0117765": [
+"Howdy Amazon Channel"
+],
+"tt0117802": [
+"Hoopla",
+"Kanopy",
+"MGM+"
+],
+"tt0117887": [
+"Pluto TV"
+],
+"tt0117918": [
+"Howdy Amazon Channel",
+"Prime Video"
+],
+"tt0117951": [
+"Criterion Channel"
+],
+"tt0117979": [],
+"tt0117998": [
+"Fubo",
+"Paramount+",
+"YouTube TV"
+],
+"tt0118111": [
+"Howdy Amazon Channel"
+],
+"tt0118571": [
+"Fubo",
+"Netflix",
+"Philo",
+"Sony Pictures Core Amazon Channel"
+],
+"tt0118583": [
+"YouTube TV"
+],
+"tt0118615": [
+"Netflix",
+"Starz",
+"YouTube TV"
+],
+"tt0118617": [
+"Disney+",
+"Paramount+"
+],
+"tt0118636": [
+"Tubi"
+],
+"tt0118655": [
+"Apple TV",
+"Apple TV Amazon Channel",
+"Pluto TV"
+],
+"tt0118661": [
+"Howdy Amazon Channel"
+],
+"tt0118688": [
+"Max"
+],
+"tt0118715": [
+"Pluto TV"
+],
+"tt0118749": [],
+"tt0118789": [
+"Fandango at Home Free",
+"Fawesome",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Plex",
+"Tubi"
+],
+"tt0118842": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0118880": [
+"YouTube TV"
+],
+"tt0118883": [
+"Hoopla",
+"Howdy Amazon Channel",
+"Plex",
+"Prime Video",
+"The Roku Channel",
+"Tubi"
+],
+"tt0118884": [
+"Apple TV",
+"Apple TV Amazon Channel",
+"Prime Video"
+],
+"tt0118887": [
+"Fubo",
+"Paramount+"
+],
+"tt0118892": [
+"Plex",
+"The Roku Channel"
+],
+"tt0118928": [
+"YouTube (free)"
+],
+"tt0118929": [
+"Kanopy",
+"Plex",
+"The Roku Channel",
+"Tubi"
+],
+"tt0118971": [],
+"tt0119008": [
+"Netflix",
+"Sony Pictures Core Amazon Channel",
+"Sundance Now",
+"YouTube TV"
+],
+"tt0119080": [
+"Fawesome",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Peacock",
+"Plex"
+],
+"tt0119081": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0119094": [
+"Hoopla",
+"Kanopy"
+],
+"tt0119115": [
+"YouTube (free)"
+],
+"tt0119116": [
+"Sony Pictures Core Amazon Channel",
+"Tubi",
+"YouTube TV"
+],
+"tt0119137": [
+"Disney+"
+],
+"tt0119164": [],
+"tt0119167": [
+"Criterion Channel",
+"Fubo",
+"Max",
+"Shout! Factory TV",
+"Tubi"
+],
+"tt0119173": [],
+"tt0119174": [],
+"tt0119177": [
+"Fubo",
+"Philo",
+"Sony Pictures Core Amazon Channel"
+],
+"tt0119190": [
+"Disney+"
+],
+"tt0119215": [
+"Fubo",
+"Paramount+",
+"Starz",
+"YouTube (free)"
+],
+"tt0119217": [
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"Prime Video"
+],
+"tt0119223": [],
+"tt0119229": [
+"Hoopla",
+"Prime Video"
+],
+"tt0119256": [
+"Fubo",
+"Kanopy",
+"MGM+",
+"Paramount+"
+],
+"tt0119280": [
+"BritBox"
+],
+"tt0119282": [
+"Disney+"
+],
+"tt0119313": [
+"Prime Video"
+],
+"tt0119324": [
+"Hoopla",
+"Pluto TV"
+],
+"tt0119345": [
+"Netflix",
+"YouTube TV"
+],
+"tt0119361": [
+"Fubo",
+"Sundance Now"
+],
+"tt0119396": [
+"MovieSphere+ Amazon Channel",
+"Pluto TV"
+],
+"tt0119432": [
+"Disney+"
+],
+"tt0119468": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0119488": [
+"Criterion Channel",
+"Plex",
+"The Roku Channel"
+],
+"tt0119535": [],
+"tt0119558": [
+"Fandango at Home Free",
+"Hoopla",
+"Kanopy",
+"OVID",
+"Pluto TV",
+"Prime Video",
+"Tubi"
+],
+"tt0119567": [
+"Peacock",
+"Starz",
+"YouTube TV"
+],
+"tt0119643": [
+"Fawesome",
+"YouTube (free)"
+],
+"tt0119654": [
+"Paramount+",
+"Tubi",
+"YouTube TV"
+],
+"tt0119707": [
+"Max"
+],
+"tt0119731": [
+"Hoopla",
+"Howdy Amazon Channel"
+],
+"tt0119738": [
+"Paramount+",
+"Sony Pictures Core Amazon Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0119822": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0119874": [
+"Hoopla",
+"Kanopy"
+],
+"tt0119891": [
+"Paramount+"
+],
+"tt0119896": [],
+"tt0119925": [
+"Howdy Amazon Channel"
+],
+"tt0119942": [
+"YouTube (free)"
+],
+"tt0120082": [
+"Fubo",
+"Kanopy",
+"Max",
+"Paramount+"
+],
+"tt0120094": [
+"Fubo",
+"Paramount+"
+],
+"tt0120102": [
+"Netflix"
+],
+"tt0120148": [
+"BFI Player Amazon Channel",
+"Fandango at Home Free",
+"Fawesome",
+"Fubo",
+"Hoopla",
+"Kanopy",
+"Peacock",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Shout! Factory TV",
+"Sundance Now",
+"The Roku Channel",
+"Tubi",
+"Xumo Play",
+"YouTube (free)"
+],
+"tt0120169": [
+"Tubi"
+],
+"tt0120177": [],
+"tt0120184": [
+"Kanopy",
+"Plex",
+"The Roku Channel",
+"Tubi"
+],
+"tt0120185": [],
+"tt0120201": [
+"AMC+",
+"Philo",
+"YouTube TV"
+],
+"tt0120321": [
+"Hoopla",
+"Kanopy"
+],
+"tt0120338": [
+"Apple TV",
+"Apple TV Amazon Channel",
+"Kanopy",
+"Paramount+",
+"Tubi",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0120347": [
+"Prime Video"
+],
+"tt0120363": [
+"Disney+",
+"Hulu"
+],
+"tt0120382": [
+"Hoopla",
+"Kanopy"
+],
+"tt0120434": [
+"AMC+",
+"Philo"
+],
+"tt0120458": [],
+"tt0120461": [
+"Starz"
+],
+"tt0120484": [
+"FXNow",
+"Fubo",
+"Netflix",
+"YouTube TV"
+],
+"tt0120514": [],
+"tt0120577": [
+"Hoopla"
+],
+"tt0120586": [],
+"tt0120587": [
+"Netflix"
+],
+"tt0120591": [
+"YouTube TV"
+],
+"tt0120601": [
+"Criterion Channel"
+],
+"tt0120603": [
+"Hoopla"
+],
+"tt0120611": [],
+"tt0120613": [
+"Hoopla",
+"Kanopy"
+],
+"tt0120616": [],
+"tt0120620": [],
+"tt0120623": [
+"Disney+"
+],
+"tt0120630": [
+"The Roku Channel",
+"YouTube (free)"
+],
+"tt0120632": [
+"Criterion Channel",
+"Howdy Amazon Channel",
+"Prime Video"
+],
+"tt0120646": [
+"Sony Pictures Core Amazon Channel",
+"The Roku Channel",
+"YouTube (free)"
+],
+"tt0120647": [
+"Hoopla",
+"Kanopy",
+"Tubi"
+],
+"tt0120657": [
+"Prime Video"
+],
+"tt0120660": [],
+"tt0120663": [],
+"tt0120667": [
+"Disney+"
+],
+"tt0120669": [],
+"tt0120681": [],
+"tt0120685": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0120686": [
+"ViX Premium Amazon Channel"
+],
+"tt0120689": [
+"Fandango at Home Free"
+],
+"tt0120728": [],
+"tt0120735": [],
+"tt0120737": [
+"Max",
+"YouTube TV"
+],
+"tt0120738": [
+"Kanopy",
+"Plex",
+"Tubi"
+],
+"tt0120744": [
+"Amazon MX Player",
+"Prime Video"
+],
+"tt0120746": [
+"Sony Pictures Core Amazon Channel",
+"YouTube (free)"
+],
+"tt0120749": [],
+"tt0120762": [
+"Disney+",
+"Fubo"
+],
+"tt0120768": [
+"Plex",
+"The Roku Channel",
+"YouTube (free)"
+],
+"tt0120777": [
+"Hoopla",
+"Prime Video"
+],
+"tt0120780": [],
+"tt0120783": [
+"Disney+"
+],
+"tt0120784": [
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"Peacock",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"The CW",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0120787": [],
+"tt0120789": [
+"Kanopy",
+"Plex"
+],
+"tt0120791": [
+"Max",
+"YouTube TV"
+],
+"tt0120794": [
+"Netflix"
+],
+"tt0120800": [],
+"tt0120804": [
+"Netflix",
+"Paramount+",
+"Prime Video"
+],
+"tt0120812": [],
+"tt0120815": [
+"Fubo",
+"Paramount+"
+],
+"tt0120828": [
+"Prime Video"
+],
+"tt0120831": [],
+"tt0120832": [
+"Criterion Channel",
+"Hoopla"
+],
+"tt0120841": [
+"Fawesome",
+"Hoopla",
+"Prime Video",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0120844": [
+"Fubo",
+"Paramount+"
+],
+"tt0120855": [
+"Disney+",
+"Fubo"
+],
+"tt0120863": [
+"Prime Video"
+],
+"tt0120879": [],
+"tt0120888": [
+"YouTube (free)"
+],
+"tt0120889": [],
+"tt0120890": [
+"Fawesome"
+],
+"tt0120891": [],
+"tt0120903": [
+"Disney+"
+],
+"tt0120907": [
+"Howdy Amazon Channel",
+"Plex"
+],
+"tt0120912": [
+"Paramount+",
+"Tubi",
+"YouTube TV"
+],
+"tt0120915": [
+"Disney+"
+],
+"tt0120917": [
+"Disney+"
+],
+"tt0121765": [
+"Disney+"
+],
+"tt0121766": [
+"Disney+",
+"YouTube TV"
+],
+"tt0122151": [],
+"tt0122690": [
+"Criterion Channel",
+"Fawesome",
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo",
+"Tubi",
+"YouTube (free)"
+],
+"tt0122718": [
+"Hoopla"
+],
+"tt0122933": [],
+"tt0123209": [
+"Hoopla"
+],
+"tt0123755": [
+"Fandango at Home Free",
+"Hoopla",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"The CW",
+"The Roku Channel"
+],
+"tt0123987": [],
+"tt0124298": [],
+"tt0124315": [
+"Kanopy"
+],
+"tt0124819": [],
+"tt0125439": [
+"AMC+",
+"Fubo",
+"MGM+",
+"Paramount+",
+"Philo"
+],
+"tt0125664": [],
+"tt0126029": [
+"Netflix",
+"Peacock"
+],
+"tt0126604": [],
+"tt0126886": [
+"Fubo",
+"MGM+",
+"Paramount+",
+"Philo",
+"YouTube (free)"
+],
+"tt0126916": [],
+"tt0127536": [],
+"tt0127723": [
+"Paramount+",
+"Prime Video"
+],
+"tt0128442": [
+"Hoopla",
+"Kanopy"
+],
+"tt0128445": [
+"Hoopla"
+],
+"tt0128853": [
+"Peacock"
+],
+"tt0129167": [
+"Max"
+],
+"tt0129290": [],
+"tt0129332": [
+"Hoopla",
+"Prime Video"
+],
+"tt0129387": [
+"Pluto TV"
+],
+"tt0130018": [],
+"tt0130827": [
+"Sony Pictures Core Amazon Channel",
+"Sundance Now"
+],
+"tt0131325": [],
+"tt0131369": [],
+"tt0131646": [
+"Hoopla"
+],
+"tt0131857": [],
+"tt0132347": [
+"Prime Video"
+],
+"tt0133046": [
+"Hoopla"
+],
+"tt0133093": [
+"Pluto TV",
+"YouTube TV"
+],
+"tt0133152": [],
+"tt0133189": [
+"The Roku Channel",
+"Tubi"
+],
+"tt0133751": [
+"Fubo",
+"Paramount+"
+],
+"tt0134067": [
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt0134084": [
+"Fubo",
+"Kanopy",
+"Max",
+"Paramount+"
+],
+"tt0134119": [
+"Paramount+",
+"Philo",
+"Starz"
+],
+"tt0134273": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0134619": [
+"Fubo",
+"Hoopla",
+"MGM+",
+"Philo",
+"Tubi"
+],
+"tt0134847": [
+"YouTube (free)"
+],
+"tt0136244": [
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"The CW",
+"The Roku Channel",
+"Tubi"
+],
+"tt0137523": [
+"Pluto TV"
+],
+"tt0138097": [
+"Fubo",
+"MGM+",
+"Paramount+",
+"Philo"
+],
+"tt0138704": [
+"JustWatch TV Free",
+"JustWatch TV Plus"
+],
+"tt0139134": [
+"Hoopla",
+"Hulu",
+"Kanopy",
+"Netflix",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0139239": [
+"Criterion Channel",
+"Fubo",
+"Philo",
+"Sony Pictures Core Amazon Channel"
+],
+"tt0139362": [
+"Criterion Channel",
+"Kanopy",
+"Tubi"
+],
+"tt0139462": [
+"Hoopla",
+"Howdy Amazon Channel",
+"Plex",
+"The Roku Channel",
+"Tubi"
+],
+"tt0139654": [
+"Philo",
+"Starz"
+],
+"tt0142688": [
+"Fawesome",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Plex",
+"The CW",
+"The Roku Channel",
+"Tubi"
+],
+"tt0143145": [
+"Prime Video"
+],
+"tt0144084": [
+"Amazon MX Player",
+"Lionsgate+ Amazon Channel",
+"Prime Video",
+"The Roku Channel"
+],
+"tt0144117": [
+"Fawesome",
+"Hoopla",
+"Hulu",
+"Kanopy",
+"Peacock",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"The CW",
+"The Roku Channel",
+"Tubi"
+],
+"tt0144120": [
+"YouTube (free)"
+],
+"tt0144168": [
+"Howdy Amazon Channel",
+"Pluto TV"
+],
+"tt0144640": [
+"Howdy Amazon Channel",
+"YouTube (free)"
+],
+"tt0145487": [
+"Disney+",
+"FXNow",
+"Fubo",
+"YouTube TV"
+],
+"tt0145531": [
+"Fubo",
+"Hoopla",
+"MGM+",
+"Philo",
+"Tubi",
+"YouTube (free)"
+],
+"tt0145660": [],
+"tt0146316": [
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt0146336": [],
+"tt0146882": [],
+"tt0147004": [
+"Hoopla",
+"Pluto TV"
+],
+"tt0147612": [],
+"tt0147800": [
+"Disney+",
+"YouTube TV"
+],
+"tt0150377": [
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt0151738": [
+"Disney+",
+"Paramount+",
+"TBS",
+"TNT",
+"tru TV"
+],
+"tt0151804": [
+"Paramount+"
+],
+"tt0154506": [
+"AMC+",
+"Criterion Channel",
+"Kanopy",
+"Philo",
+"Sundance Now"
+],
+"tt0155267": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0155711": [
+"Hoopla",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0155776": [
+"Criterion Channel"
+],
+"tt0156729": [],
+"tt0156887": [
+"Max"
+],
+"tt0157503": [
+"Plex",
+"Prime Video",
+"The Roku Channel",
+"Tubi"
+],
+"tt0158811": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0158983": [
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt0159273": [
+"Fandango at Home Free",
+"Starz"
+],
+"tt0159365": [
+"Fubo",
+"MGM+",
+"Paramount+",
+"Philo"
+],
+"tt0160127": [
+"Paramount+",
+"Prime Video"
+],
+"tt0160862": [
+"Fubo",
+"MGM+",
+"Paramount+",
+"Philo",
+"Starz"
+],
+"tt0161081": [
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"Pluto TV"
+],
+"tt0162222": [
+"Hulu",
+"Philo",
+"TBS",
+"TNT",
+"Wonder Project Amazon Channel",
+"tru TV"
+],
+"tt0162661": [
+"Hoopla",
+"Kanopy"
+],
+"tt0162973": [],
+"tt0163025": [
+"Peacock",
+"Starz",
+"YouTube TV"
+],
+"tt0163651": [],
+"tt0163978": [],
+"tt0164052": [],
+"tt0164912": [
+"Netflix",
+"Sony Pictures Core Amazon Channel"
+],
+"tt0166175": [],
+"tt0166896": [
+"Disney+"
+],
+"tt0166943": [
+"Hoopla"
+],
+"tt0167190": [
+"Hoopla",
+"Kanopy",
+"Xumo Play"
+],
+"tt0167260": [
+"Max",
+"YouTube TV"
+],
+"tt0167261": [
+"Max",
+"YouTube TV"
+],
+"tt0167404": [
+"Netflix",
+"YouTube TV"
+],
+"tt0169547": [
+"Hoopla"
+],
+"tt0171363": [
+"History Vault"
+],
+"tt0171804": [],
+"tt0172493": [
+"Sony Pictures Core Amazon Channel",
+"Tubi"
+],
+"tt0172495": [
+"Kanopy",
+"Netflix",
+"Paramount+",
+"Peacock",
+"YouTube TV"
+],
+"tt0174856": [
+"Starz"
+],
+"tt0175142": [
+"Hoopla",
+"Kanopy",
+"Paramount+"
+],
+"tt0175880": [
+"Apple TV",
+"Apple TV Amazon Channel"
+],
+"tt0177789": [
+"AMC+",
+"Kanopy",
+"MGM+",
+"YouTube TV"
+],
+"tt0177971": [],
+"tt0178737": [
+"BritBox",
+"Fubo",
+"MGM+",
+"Philo",
+"YouTube (free)"
+],
+"tt0180093": [
+"Fandango at Home Free",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Peacock",
+"Plex",
+"Sundance Now",
+"Tubi"
+],
+"tt0181316": [],
+"tt0181689": [
+"Paramount+",
+"Philo",
+"Starz"
+],
+"tt0181852": [
+"Tubi",
+"YouTube TV"
+],
+"tt0181865": [],
+"tt0181875": [
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt0182789": [
+"Tubi"
+],
+"tt0183505": [],
+"tt0183649": [
+"Prime Video"
+],
+"tt0183790": [
+"Netflix",
+"YouTube TV"
+],
+"tt0184894": [],
+"tt0185431": [
+"YouTube (free)"
+],
+"tt0185937": [
+"Max"
+],
+"tt0187393": [
+"Sony Pictures Core Amazon Channel",
+"Tubi",
+"YouTube TV"
+],
+"tt0187738": [],
+"tt0190590": [
+"Prime Video"
+],
+"tt0191754": [],
+"tt0195685": [
+"YouTube (free)"
+],
+"tt0195714": [],
+"tt0196229": [
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"Prime Video"
+],
+"tt0198781": [
+"Disney+",
+"Fubo"
+],
+"tt0200465": [
+"Fawesome",
+"Kanopy",
+"Lionsgate+ Amazon Channel"
+],
+"tt0200550": [
+"Netflix",
+"YouTube TV"
+],
+"tt0203009": [],
+"tt0204946": [
+"Netflix",
+"YouTube TV"
+],
+"tt0205000": [],
+"tt0206275": [
+"Hoopla",
+"Prime Video",
+"YouTube TV"
+],
+"tt0206634": [],
+"tt0207201": [
+"Kanopy",
+"YouTube (free)"
+],
+"tt0208092": [
+"Sundance Now"
+],
+"tt0209144": [
+"Fawesome",
+"Hoopla",
+"Hulu",
+"Kanopy",
+"Peacock",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Sundance Now",
+"The CW",
+"The Roku Channel",
+"Tubi"
+],
+"tt0209163": [],
+"tt0209475": [
+"Netflix",
+"Paramount+",
+"The Roku Channel"
+],
+"tt0209958": [
+"Howdy Amazon Channel"
+],
+"tt0210945": [
+"Disney+",
+"TBS",
+"TNT",
+"tru TV"
+],
+"tt0211181": [
+"Disney+",
+"The Roku Channel"
+],
+"tt0211915": [],
+"tt0212338": [
+"Max",
+"Peacock"
+],
+"tt0212346": [
+"Max",
+"Starz"
+],
+"tt0212985": [
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo"
+],
+"tt0213149": [
+"AMC",
+"FXNow",
+"Fubo",
+"Netflix",
+"Philo",
+"Tubi",
+"Wonder Project Amazon Channel"
+],
+"tt0217505": [
+"Fubo",
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"Starz"
+],
+"tt0217869": [],
+"tt0218967": [
+"Fubo",
+"Hulu",
+"Peacock"
+],
+"tt0221027": [
+"Tubi"
+],
+"tt0227538": [
+"Hoopla"
+],
+"tt0230011": [
+"Disney+"
+],
+"tt0230600": [
+"AMC+",
+"Criterion Channel",
+"Philo",
+"Shudder"
+],
+"tt0232500": [
+"Philo",
+"Starz"
+],
+"tt0234215": [
+"YouTube TV"
+],
+"tt0238380": [
+"Hoopla",
+"Kanopy"
+],
+"tt0238546": [
+"Fubo",
+"Paramount+"
+],
+"tt0240462": [
+"Disney+"
+],
+"tt0240772": [
+"Max",
+"Starz",
+"YouTube TV"
+],
+"tt0240890": [
+"Fubo",
+"MGM+",
+"Paramount+",
+"Philo",
+"Starz",
+"YouTube (free)"
+],
+"tt0241303": [
+"Fubo",
+"MGM+",
+"Paramount+",
+"Philo"
+],
+"tt0241527": [
+"Max"
+],
+"tt0242423": [],
+"tt0242653": [
+"YouTube TV"
+],
+"tt0243155": [
+"BritBox",
+"Fubo",
+"MGM+",
+"Paramount+",
+"Peacock",
+"Philo",
+"Starz"
+],
+"tt0244244": [
+"Hoopla",
+"Howdy Amazon Channel"
+],
+"tt0245429": [
+"Max"
+],
+"tt0246460": [
+"Prime Video"
+],
+"tt0246578": [
+"Amazon MX Player",
+"Fawesome",
+"Fubo",
+"Kanopy",
+"Pluto TV",
+"Prime Video",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV",
+"The Roku Channel",
+"Tubi"
+],
+"tt0247638": [
+"Disney+"
+],
+"tt0247745": [],
+"tt0249462": [],
+"tt0250494": [
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo",
+"Tubi",
+"YouTube (free)"
+],
+"tt0250687": [
+"Hoopla",
+"Kanopy"
+],
+"tt0251075": [
+"Hoopla",
+"YouTube (free)"
+],
+"tt0251127": [
+"Kanopy",
+"Paramount+",
+"YouTube (free)"
+],
+"tt0252076": [
+"Hoopla",
+"Kanopy",
+"Paramount+"
+],
+"tt0252866": [],
+"tt0253474": [
+"Fandango at Home Free",
+"Fawesome",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Peacock",
+"Tubi"
+],
+"tt0256380": [],
+"tt0256415": [],
+"tt0257044": [
+"Hoopla",
+"Kanopy"
+],
+"tt0257076": [
+"Sony Pictures Core Amazon Channel",
+"YouTube TV"
+],
+"tt0257106": [
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"Starz"
+],
+"tt0258000": [
+"Pluto TV"
+],
+"tt0258463": [
+"Netflix"
+],
+"tt0259324": [
+"Starz",
+"YouTube TV"
+],
+"tt0259446": [
+"Max"
+],
+"tt0259711": [
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt0261392": [
+"Hoopla",
+"Kanopy",
+"MGM+"
+],
+"tt0263488": [
+"Amazon MX Player",
+"Prime Video"
+],
+"tt0263757": [
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo",
+"The Roku Channel",
+"YouTube (free)"
+],
+"tt0264464": [
+"Fubo",
+"MGM+",
+"Paramount+",
+"Philo",
+"YouTube (free)"
+],
+"tt0265086": [
+"Hoopla",
+"Kanopy",
+"Xumo Play"
+],
+"tt0265459": [
+"Criterion Channel"
+],
+"tt0265666": [
+"Max"
+],
+"tt0266543": [
+"Disney+"
+],
+"tt0266915": [],
+"tt0267913": [
+"VIX",
+"ViX Premium Amazon Channel"
+],
+"tt0268126": [
+"Criterion Channel",
+"Sony Pictures Core Amazon Channel",
+"Tubi"
+],
+"tt0268380": [
+"Disney+",
+"Fubo",
+"Netflix"
+],
+"tt0268978": [],
+"tt0274166": [],
+"tt0275022": [
+"Kanopy"
+],
+"tt0275847": [
+"Disney+"
+],
+"tt0276751": [],
+"tt0277027": [
+"Howdy Amazon Channel",
+"Plex",
+"The Roku Channel",
+"Tubi"
+],
+"tt0277296": [
+"YouTube (free)"
+],
+"tt0277371": [
+"Prime Video",
+"Tubi"
+],
+"tt0277434": [
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"VIX",
+"YouTube (free)"
+],
+"tt0280590": [
+"Fandango at Home Free",
+"Sony Pictures Core Amazon Channel",
+"Tubi"
+],
+"tt0281358": [
+"Fandango at Home Free",
+"Fawesome",
+"Pluto TV",
+"Prime Video",
+"Shout! Factory Amazon Channel",
+"The CW"
+],
+"tt0285823": [
+"Paramount+",
+"VIX"
+],
+"tt0286106": [
+"YouTube TV"
+],
+"tt0286499": [
+"Disney+"
+],
+"tt0286716": [],
+"tt0286788": [
+"Howdy Amazon Channel",
+"YouTube (free)"
+],
+"tt0287978": [
+"Disney+"
+],
+"tt0288477": [
+"Kanopy",
+"Prime Video"
+],
+"tt0289043": [],
+"tt0289765": [
+"Netflix"
+],
+"tt0289879": [
+"Howdy Amazon Channel"
+],
+"tt0290002": [
+"Max",
+"Peacock"
+],
+"tt0290095": [
+"Hoopla"
+],
+"tt0293429": [
+"Max",
+"TBS",
+"TNT",
+"YouTube TV",
+"tru TV"
+],
+"tt0293508": [
+"Howdy Amazon Channel"
+],
+"tt0293662": [
+"YouTube TV"
+],
+"tt0294870": [
+"Kanopy"
+],
+"tt0295178": [],
+"tt0295297": [
+"Max"
+],
+"tt0295701": [
+"Hoopla",
+"Kanopy",
+"Tubi"
+],
+"tt0296572": [],
+"tt0298130": [
+"Hoopla",
+"Kanopy",
+"Netflix"
+],
+"tt0298148": [
+"Netflix",
+"Peacock"
+],
+"tt0298203": [
+"Netflix",
+"YouTube TV"
+],
+"tt0299658": [
+"Hoopla",
+"Kanopy",
+"Paramount+"
+],
+"tt0300471": [],
+"tt0300532": [
+"YouTube (free)"
+],
+"tt0302640": [
+"Paramount+",
+"Prime Video"
+],
+"tt0302886": [
+"Fubo",
+"Paramount+",
+"Philo",
+"YouTube TV"
+],
+"tt0303816": [
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Plex",
+"Starz",
+"The CW",
+"Tubi"
+],
+"tt0303933": [
+"Disney+",
+"Netflix",
+"Starz"
+],
+"tt0304141": [
+"Max"
+],
+"tt0304415": [
+"Hoopla",
+"Kanopy",
+"Sony Pictures Core Amazon Channel"
+],
+"tt0304669": [
+"Disney+",
+"Fubo",
+"Hulu"
+],
+"tt0305224": [
+"Hoopla",
+"Kanopy"
+],
+"tt0305357": [
+"Paramount+",
+"Prime Video"
+],
+"tt0306047": [
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"Starz"
+],
+"tt0306841": [
+"Disney+",
+"Hulu"
+],
+"tt0307453": [
+"Netflix"
+],
+"tt0307987": [
+"Kanopy",
+"Max",
+"Paramount+",
+"Pluto TV",
+"Prime Video"
+],
+"tt0308644": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0309593": [],
+"tt0309698": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0311289": [
+"Disney+",
+"Netflix",
+"Paramount+"
+],
+"tt0311429": [
+"Prime Video",
+"YouTube TV"
+],
+"tt0313737": [],
+"tt0314331": [
+"Fubo",
+"Netflix",
+"Peacock",
+"Starz"
+],
+"tt0315327": [
+"AMC",
+"AMC+",
+"Philo",
+"The Roku Channel"
+],
+"tt0315733": [],
+"tt0316396": [],
+"tt0316654": [
+"Disney+",
+"FXNow",
+"Fubo",
+"YouTube TV"
+],
+"tt0317198": [
+"Fubo",
+"MGM+",
+"Paramount+",
+"Peacock",
+"Philo",
+"Starz"
+],
+"tt0317219": [
+"Disney+",
+"Fubo"
+],
+"tt0317303": [
+"Hoopla",
+"Kanopy",
+"Netflix",
+"Paramount+"
+],
+"tt0317705": [
+"Disney+"
+],
+"tt0317740": [
+"History Vault",
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"Starz"
+],
+"tt0317919": [
+"Kanopy",
+"Paramount+",
+"Pluto TV",
+"Tubi"
+],
+"tt0318627": [
+"Netflix",
+"Paramount+",
+"Sony Pictures Core Amazon Channel"
+],
+"tt0319061": [
+"Netflix",
+"YouTube (free)"
+],
+"tt0319262": [
+"Netflix"
+],
+"tt0319343": [
+"Max",
+"Philo",
+"Prime Video"
+],
+"tt0320661": [],
+"tt0320691": [
+"Sony Pictures Core Amazon Channel",
+"Starz",
+"Tubi",
+"YouTube TV"
+],
+"tt0322259": [
+"Philo",
+"Starz"
+],
+"tt0322330": [
+"Disney+"
+],
+"tt0325703": [
+"Fubo",
+"Paramount+"
+],
+"tt0325710": [
+"Apple TV",
+"Apple TV Amazon Channel",
+"VIX"
+],
+"tt0325980": [
+"Disney+"
+],
+"tt0327056": [],
+"tt0327084": [],
+"tt0327162": [
+"Fubo",
+"Kanopy",
+"Paramount+",
+"Starz"
+],
+"tt0327437": [
+"Disney+",
+"Eros Now Select Apple TV channel"
+],
+"tt0327554": [
+"Max"
+],
+"tt0327597": [
+"Max",
+"Tubi"
+],
+"tt0327679": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0328538": [
+"Prime Video"
+],
+"tt0328880": [
+"Disney+"
+],
+"tt0329101": [],
+"tt0330373": [
+"Max",
+"YouTube TV"
+],
+"tt0330793": [],
+"tt0331632": [],
+"tt0332280": [
+"Apple TV",
+"Apple TV Amazon Channel",
+"Pluto TV",
+"YouTube (free)"
+],
+"tt0332379": [
+"Fubo",
+"Kanopy",
+"Paramount+",
+"Starz",
+"YouTube TV"
+],
+"tt0332452": [
+"Fubo",
+"Paramount+"
+],
+"tt0333766": [
+"Prime Video"
+],
+"tt0333780": [
+"Fubo",
+"Kanopy",
+"MGM+",
+"Philo",
+"YouTube (free)"
+],
+"tt0335266": [],
+"tt0335345": [
+"Angel Studios",
+"Fandango at Home Free"
+],
+"tt0337563": [
+"Hoopla",
+"Kanopy",
+"Paramount+"
+],
+"tt0337741": [
+"Netflix",
+"Paramount+"
+],
+"tt0337978": [
+"FXNow",
+"Fubo",
+"YouTube TV"
+],
+"tt0338013": [],
+"tt0338096": [
+"Lionsgate+ Amazon Channel"
+],
+"tt0338348": [
+"Hulu",
+"Max"
+],
+"tt0338526": [
+"Philo",
+"Starz"
+],
+"tt0338751": [
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt0339291": [
+"Hoopla",
+"Kanopy",
+"MGM+"
+],
+"tt0343660": [
+"Paramount+",
+"Tubi",
+"YouTube TV"
+],
+"tt0343737": [
+"YouTube (free)"
+],
+"tt0343818": [
+"Tubi",
+"YouTube TV"
+],
+"tt0345950": [
+"Fubo",
+"Paramount+"
+],
+"tt0346491": [],
+"tt0348150": [
+"Max"
+],
+"tt0348333": [
+"Amazon MX Player",
+"Fawesome",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Plex",
+"Prime Video",
+"The CW",
+"The Roku Channel"
+],
+"tt0348836": [
+"Hoopla",
+"Howdy Amazon Channel",
+"Netflix",
+"The Roku Channel"
+],
+"tt0349205": [
+"Disney+",
+"Peacock"
+],
+"tt0349903": [
+"Max",
+"Starz",
+"YouTube TV"
+],
+"tt0350258": [
+"Starz",
+"YouTube (free)"
+],
+"tt0351977": [
+"Fawesome",
+"Fubo",
+"MGM+",
+"Philo",
+"Tubi",
+"YouTube (free)"
+],
+"tt0352248": [],
+"tt0356470": [],
+"tt0356721": [],
+"tt0356910": [
+"Prime Video",
+"The Roku Channel",
+"YouTube (free)"
+],
+"tt0357277": [
+"Disney+"
+],
+"tt0357413": [
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"Pluto TV"
+],
+"tt0357507": [
+"Amazon MX Player",
+"Fandango at Home Free",
+"Fawesome",
+"Hoopla",
+"Howdy Amazon Channel",
+"MovieSphere+ Amazon Channel",
+"Philo",
+"Plex",
+"Prime Video",
+"The CW",
+"The Roku Channel",
+"Tubi"
+],
+"tt0358082": [],
+"tt0358273": [
+"Max"
+],
+"tt0359013": [],
+"tt0359950": [
+"Hulu"
+],
+"tt0360486": [
+"Max"
+],
+"tt0360717": [
+"Netflix"
+],
+"tt0361696": [
+"Howdy Amazon Channel",
+"The Roku Channel",
+"Xumo Play"
+],
+"tt0361748": [
+"Howdy Amazon Channel",
+"MovieSphere+ Amazon Channel"
+],
+"tt0362120": [
+"Fawesome",
+"MovieSphere+ Amazon Channel",
+"Paramount+",
+"Prime Video"
+],
+"tt0362227": [
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt0362270": [],
+"tt0362478": [
+"Howdy Amazon Channel"
+],
+"tt0363547": [
+"Starz"
+],
+"tt0363771": [
+"Disney+"
+],
+"tt0363988": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0364725": [
+"FXNow",
+"Fubo",
+"YouTube TV"
+],
+"tt0364751": [
+"FUEL TV+ Amazon Channel",
+"Hoopla",
+"Prime Video"
+],
+"tt0365748": [
+"Starz"
+],
+"tt0365830": [
+"Howdy Amazon Channel",
+"Plex",
+"The Roku Channel",
+"Tubi"
+],
+"tt0365929": [],
+"tt0366548": [
+"Max",
+"Paramount+"
+],
+"tt0366551": [
+"Howdy Amazon Channel"
+],
+"tt0367594": [
+"Max",
+"TBS",
+"TNT",
+"tru TV"
+],
+"tt0367882": [
+"Fubo",
+"Paramount+",
+"Prime Video",
+"YouTube TV"
+],
+"tt0367959": [
+"Fandango at Home Free",
+"Fawesome",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Peacock",
+"Philo",
+"Plex",
+"Shudder",
+"The CW",
+"The Roku Channel",
+"Tubi"
+],
+"tt0368447": [
+"Fubo"
+],
+"tt0368709": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0368891": [
+"Disney+"
+],
+"tt0368933": [
+"Disney+"
+],
+"tt0369339": [
+"Kanopy",
+"Paramount+",
+"Starz"
+],
+"tt0369436": [
+"Hulu",
+"Max"
+],
+"tt0369441": [
+"Netflix",
+"Sony Pictures Core Amazon Channel"
+],
+"tt0369610": [
+"Starz",
+"YouTube TV"
+],
+"tt0369735": [
+"Max"
+],
+"tt0370032": [
+"Netflix",
+"Sony Pictures Core Amazon Channel"
+],
+"tt0370263": [
+"YouTube TV"
+],
+"tt0371246": [
+"Tubi"
+],
+"tt0371606": [
+"Disney+"
+],
+"tt0371724": [],
+"tt0371746": [
+"Disney+"
+],
+"tt0372183": [
+"Netflix",
+"Starz"
+],
+"tt0372532": [
+"Starz"
+],
+"tt0372588": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0372784": [
+"Max",
+"YouTube TV"
+],
+"tt0373051": [
+"Midnight Pulp Amazon Channel"
+],
+"tt0373074": [
+"Tubi"
+],
+"tt0373469": [
+"Criterion Channel",
+"Howdy Amazon Channel"
+],
+"tt0373883": [
+"Fawesome",
+"MovieSphere+ Amazon Channel"
+],
+"tt0373889": [
+"Max",
+"YouTube TV"
+],
+"tt0374536": [
+"AMC+",
+"Shudder",
+"Sony Pictures Core Amazon Channel",
+"YouTube TV"
+],
+"tt0374900": [],
+"tt0375063": [],
+"tt0375210": [],
+"tt0375679": [
+"Fandango at Home Free",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"The CW",
+"The Roku Channel",
+"Xumo Play"
+],
+"tt0376136": [],
+"tt0376541": [
+"Fawesome",
+"Sony Pictures Core Amazon Channel"
+],
+"tt0376994": [
+"Disney+"
+],
+"tt0377092": [
+"Fandango at Home Free",
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"Prime Video",
+"YouTube (free)"
+],
+"tt0377109": [
+"Hoopla"
+],
+"tt0377981": [
+"Netflix"
+],
+"tt0379786": [],
+"tt0380510": [
+"Hoopla",
+"Kanopy"
+],
+"tt0380623": [],
+"tt0381061": [
+"Fubo",
+"MGM+",
+"Peacock",
+"Philo",
+"Prime Video"
+],
+"tt0381707": [
+"Hoopla",
+"Kanopy",
+"Netflix"
+],
+"tt0381849": [
+"Lionsgate+ Amazon Channel",
+"Outside TV Features Amzon Channel"
+],
+"tt0382077": [
+"Prime Video"
+],
+"tt0382625": [
+"Netflix",
+"Sony Pictures Core Amazon Channel",
+"Starz",
+"VIX",
+"ViX Premium Amazon Channel"
+],
+"tt0382932": [
+"Disney+"
+],
+"tt0383216": [
+"Amazon MX Player",
+"Fubo",
+"MGM+",
+"Prime Video"
+],
+"tt0383574": [
+"Disney+"
+],
+"tt0384537": [
+"Sony Pictures Core Amazon Channel",
+"Tubi"
+],
+"tt0384793": [
+"YouTube TV"
+],
+"tt0384806": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0385307": [],
+"tt0385726": [
+"Disney+"
+],
+"tt0385752": [
+"Max",
+"Plex"
+],
+"tt0385880": [
+"Sony Pictures Core Amazon Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0386117": [
+"Kanopy",
+"Plex"
+],
+"tt0386588": [
+"Paramount+",
+"YouTube TV"
+],
+"tt0387131": [],
+"tt0388125": [],
+"tt0388482": [
+"History Vault"
+],
+"tt0388795": [],
+"tt0389722": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0389790": [
+"The Roku Channel",
+"Tubi"
+],
+"tt0389860": [
+"AMC",
+"Philo",
+"Sony Pictures Core Amazon Channel",
+"Starz"
+],
+"tt0391198": [
+"Fubo",
+"MovieSphere+ Amazon Channel",
+"The CW",
+"VIX",
+"YouTube TV"
+],
+"tt0393162": [
+"Fubo",
+"Kanopy",
+"Paramount+",
+"Prime Video",
+"Starz",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt0395251": [],
+"tt0395699": [
+"Disney+"
+],
+"tt0396171": [
+"Hoopla",
+"Kanopy"
+],
+"tt0396269": [
+"Max"
+],
+"tt0396555": [
+"Disney+"
+],
+"tt0396652": [
+"Disney+"
+],
+"tt0397065": [
+"Kanopy",
+"Max",
+"Prime Video"
+],
+"tt0397101": [],
+"tt0397535": [],
+"tt0397892": [
+"Disney+"
+],
+"tt0398165": [
+"Hoopla",
+"Kanopy",
+"Starz"
+],
+"tt0398286": [
+"Disney+"
+],
+"tt0398375": [
+"Hoopla",
+"Howdy Amazon Channel",
+"Plex",
+"The Roku Channel",
+"Tubi"
+],
+"tt0398808": [
+"Disney+"
+],
+"tt0398913": [
+"Fawesome",
+"Howdy Amazon Channel",
+"MovieSphere+ Amazon Channel",
+"Plex",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0399146": [
+"Max"
+],
+"tt0399295": [
+"Amazon MX Player",
+"Fawesome",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Plex",
+"Prime Video",
+"The CW",
+"The Roku Channel",
+"VIX"
+],
+"tt0400717": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0401729": [
+"Disney+"
+],
+"tt0401792": [
+"Hoopla",
+"Kanopy",
+"MGM+"
+],
+"tt0401997": [],
+"tt0402022": [
+"Hoopla",
+"Kanopy",
+"Prime Video"
+],
+"tt0402894": [
+"Hoopla"
+],
+"tt0403508": [
+"Max"
+],
+"tt0403702": [
+"Fandango at Home Free",
+"Fawesome",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Plex",
+"Tubi"
+],
+"tt0404032": [
+"Netflix",
+"Sony Pictures Core Amazon Channel"
+],
+"tt0405159": [],
+"tt0405325": [
+"Disney+"
+],
+"tt0406375": [
+"Netflix"
+],
+"tt0406759": [
+"ARROW",
+"Amazon MX Player",
+"Fawesome",
+"Howdy Amazon Channel",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Plex",
+"Prime Video",
+"The CW",
+"Tubi",
+"YouTube (free)"
+],
+"tt0406816": [],
+"tt0407304": [
+"Fandango at Home Free",
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"Starz",
+"YouTube (free)"
+],
+"tt0407887": [],
+"tt0408236": [
+"Fubo",
+"Paramount+"
+],
+"tt0408306": [
+"Peacock"
+],
+"tt0408790": [],
+"tt0408839": [
+"Fubo",
+"Kanopy",
+"Paramount+",
+"Tubi"
+],
+"tt0408985": [
+"AMC+",
+"Paramount+",
+"Peacock",
+"Philo",
+"Prime Video",
+"The Roku Channel",
+"YouTube (free)"
+],
+"tt0409182": [],
+"tt0409459": [
+"Max"
+],
+"tt0409847": [
+"Netflix"
+],
+"tt0410297": [
+"Howdy Amazon Channel"
+],
+"tt0413267": [
+"Fubo",
+"Netflix",
+"Peacock"
+],
+"tt0413300": [
+"Disney+",
+"FXNow",
+"Fubo",
+"YouTube TV"
+],
+"tt0414055": [
+"YouTube (free)"
+],
+"tt0414387": [
+"BritBox",
+"Wonder Project Amazon Channel",
+"YouTube (free)"
+],
+"tt0414982": [
+"Max"
+],
+"tt0414993": [],
+"tt0415306": [
+"Starz"
+],
+"tt0416236": [
+"Hoopla",
+"Kanopy",
+"Pluto TV"
+],
+"tt0416320": [
+"Amazon MX Player",
+"Fawesome",
+"Fubo",
+"Kanopy",
+"Paramount+",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0416449": [
+"ViX Premium Amazon Channel"
+],
+"tt0417001": [
+"Howdy Amazon Channel"
+],
+"tt0417148": [],
+"tt0417741": [
+"Max",
+"YouTube TV"
+],
+"tt0418279": [
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"YouTube TV"
+],
+"tt0418763": [
+"Netflix",
+"Starz"
+],
+"tt0419706": [
+"Starz"
+],
+"tt0419887": [
+"Hoopla",
+"Kanopy"
+],
+"tt0420223": [
+"Fawesome",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Peacock",
+"Plex",
+"Tubi",
+"YouTube (free)"
+],
+"tt0421054": [],
+"tt0421239": [
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt0421715": [
+"Fubo",
+"MGM+",
+"Philo",
+"YouTube (free)"
+],
+"tt0422720": [
+"BritBox",
+"MUBI",
+"Netflix",
+"Paramount+"
+],
+"tt0424095": [
+"Netflix"
+],
+"tt0424345": [
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"The Roku Channel",
+"Tubi"
+],
+"tt0425061": [
+"Apple TV",
+"Apple TV Amazon Channel",
+"Howdy Amazon Channel",
+"YouTube TV"
+],
+"tt0425112": [
+"Starz"
+],
+"tt0425123": [
+"Hoopla",
+"YouTube (free)"
+],
+"tt0425210": [
+"Fawesome",
+"Fubo",
+"Lionsgate+ Amazon Channel",
+"Tubi",
+"VIX"
+],
+"tt0425430": [
+"Fandango at Home Free",
+"Fawesome",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Peacock",
+"Plex",
+"The CW",
+"The Roku Channel",
+"Tubi",
+"Xumo Play"
+],
+"tt0427152": [
+"Fubo",
+"MGM+",
+"Paramount+",
+"Philo"
+],
+"tt0427229": [
+"Fubo",
+"Kanopy",
+"Paramount+",
+"Starz"
+],
+"tt0427327": [
+"Prime Video"
+],
+"tt0427340": [
+"Prime Video"
+],
+"tt0427944": [],
+"tt0429493": [
+"Paramount+",
+"Starz"
+],
+"tt0429591": [
+"Disney+"
+],
+"tt0430105": [
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"YouTube (free)"
+],
+"tt0430357": [
+"Philo",
+"Starz"
+],
+"tt0430634": [],
+"tt0430922": [
+"Starz"
+],
+"tt0431021": [
+"Fawesome",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Philo",
+"Plex",
+"The CW",
+"Tubi",
+"YouTube (free)"
+],
+"tt0431308": [
+"Howdy Amazon Channel",
+"YouTube TV"
+],
+"tt0432021": [
+"Netflix",
+"Paramount+",
+"Sony Pictures Core Amazon Channel"
+],
+"tt0432283": [
+"Disney+"
+],
+"tt0432348": [
+"Howdy Amazon Channel",
+"MovieSphere+ Amazon Channel"
+],
+"tt0433035": [
+"Tubi"
+],
+"tt0433362": [
+"Fawesome",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Philo",
+"Plex",
+"The CW",
+"The Roku Channel",
+"Tubi",
+"VIX"
+],
+"tt0433386": [
+"Philo",
+"Starz",
+"The CW"
+],
+"tt0434409": [
+"Fubo",
+"Paramount+"
+],
+"tt0435625": [
+"BFI Player Amazon Channel",
+"Howdy Amazon Channel",
+"Lionsgate+ Amazon Channel",
+"Mometu",
+"Xumo Play"
+],
+"tt0435651": [
+"Fandango at Home Free",
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Pluto TV",
+"The CW",
+"The Roku Channel"
+],
+"tt0435705": [
+"Hoopla"
+],
+"tt0435761": [
+"Disney+"
+],
+"tt0436339": [
+"Disney+"
+],
+"tt0436697": [],
+"tt0437086": [
+"FXNow",
+"Fubo",
+"Hulu",
+"Tubi",
+"YouTube TV"
+],
+"tt0438488": [],
+"tt0439572": [
+"Max",
+"TBS",
+"TNT",
+"YouTube TV",
+"tru TV"
+],
+"tt0440963": [
+"Netflix",
+"Starz"
+],
+"tt0441773": [
+"Peacock"
+],
+"tt0442933": [
+"Hoopla",
+"Kanopy"
+],
+"tt0443272": [
+"Peacock"
+],
+"tt0443274": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0443295": [
+"Fubo",
+"Kanopy",
+"MGM+",
+"Paramount+"
+],
+"tt0443453": [
+"Prime Video"
+],
+"tt0443489": [
+"Kanopy",
+"Paramount+",
+"Starz"
+],
+"tt0443536": [],
+"tt0443543": [
+"AMC+",
+"Amazon MX Player",
+"Darkroom",
+"Fawesome",
+"FlixFling",
+"Hoopla",
+"Philo",
+"Sundance Now",
+"The CW"
+],
+"tt0443649": [
+"Netflix"
+],
+"tt0443706": [
+"Kanopy",
+"Paramount+"
+],
+"tt0445922": [
+"Hoopla",
+"Kanopy",
+"Sony Pictures Core Amazon Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0445934": [
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Paramount+"
+],
+"tt0446029": [
+"YouTube (free)"
+],
+"tt0446046": [
+"Max"
+],
+"tt0448011": [
+"Hoopla",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Prime Video",
+"Tubi",
+"VIX",
+"YouTube TV"
+],
+"tt0448134": [
+"Prime Video"
+],
+"tt0448157": [
+"Fubo",
+"Paramount+",
+"TBS",
+"TNT",
+"YouTube TV",
+"tru TV"
+],
+"tt0448694": [
+"Max",
+"Peacock"
+],
+"tt0449010": [
+"Disney+"
+],
+"tt0449059": [],
+"tt0449088": [
+"Disney+"
+],
+"tt0449089": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0449467": [],
+"tt0450259": [
+"Howdy Amazon Channel"
+],
+"tt0450278": [
+"MovieSphere+ Amazon Channel",
+"Philo"
+],
+"tt0450385": [
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Tubi"
+],
+"tt0451279": [
+"Max",
+"TBS",
+"TNT",
+"YouTube TV",
+"tru TV"
+],
+"tt0452594": [
+"Philo",
+"Starz"
+],
+"tt0452608": [
+"Starz",
+"YouTube (free)"
+],
+"tt0452623": [
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt0452637": [
+"Kanopy",
+"Plex",
+"The Roku Channel",
+"Tubi"
+],
+"tt0452694": [],
+"tt0452702": [
+"Tubi"
+],
+"tt0453451": [],
+"tt0453556": [
+"Prime Video"
+],
+"tt0453562": [
+"YouTube (free)"
+],
+"tt0454841": [
+"Prime Video"
+],
+"tt0454848": [
+"Philo",
+"Starz"
+],
+"tt0454876": [
+"Max"
+],
+"tt0454921": [
+"Sony Pictures Core Amazon Channel",
+"YouTube (free)"
+],
+"tt0454945": [
+"Hoopla",
+"Kanopy",
+"Tubi"
+],
+"tt0455407": [
+"Hoopla",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"The CW",
+"The Roku Channel"
+],
+"tt0455824": [
+"Netflix"
+],
+"tt0455857": [
+"Fubo",
+"Pluto TV",
+"Sony Pictures Core Amazon Channel",
+"YouTube (free)"
+],
+"tt0455944": [
+"Fubo",
+"Netflix",
+"YouTube TV"
+],
+"tt0455967": [
+"YouTube TV"
+],
+"tt0457400": [
+"Starz"
+],
+"tt0457419": [],
+"tt0457433": [
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy"
+],
+"tt0457510": [
+"Hoopla",
+"Kanopy",
+"Pluto TV",
+"Starz",
+"YouTube (free)"
+],
+"tt0457939": [
+"Hulu"
+],
+"tt0458339": [
+"Disney+"
+],
+"tt0458352": [
+"Disney+",
+"Hulu",
+"Netflix",
+"TBS",
+"TNT",
+"Tubi",
+"YouTube TV",
+"tru TV"
+],
+"tt0458525": [
+"Disney+"
+],
+"tt0461770": [
+"Disney+"
+],
+"tt0462538": [
+"Disney+"
+],
+"tt0462590": [],
+"tt0463034": [],
+"tt0463854": [
+"Paramount+"
+],
+"tt0463985": [
+"Philo",
+"Starz"
+],
+"tt0463998": [
+"Hoopla",
+"Kanopy",
+"YouTube (free)"
+],
+"tt0465494": [
+"Prime Video",
+"Starz",
+"YouTube TV"
+],
+"tt0465538": [],
+"tt0465580": [
+"Fawesome",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"The CW"
+],
+"tt0467197": [
+"Starz"
+],
+"tt0467200": [
+"Starz"
+],
+"tt0467406": [],
+"tt0468492": [
+"Hoopla",
+"JustWatch TV Free",
+"JustWatch TV Plus",
+"Kanopy",
+"Magnolia Selects Amazon Channel",
+"Monsters and Nightmares Amazon Channel",
+"Peacock",
+"Warriors and Gangsters Amazon Channel"
+],
+"tt0468569": [
+"Max",
+"YouTube TV"
+],
+"tt0469494": [
+"Fubo",
+"Kanopy",
+"Paramount+",
+"Pluto TV"
+],
+"tt0469641": [
+"Hoopla",
+"Kanopy"
+],
+"tt0470705": [
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Plex",
+"Starz",
+"The Roku Channel",
+"Tubi"
+],
+"tt0470752": [],
+"tt0471042": [
+"Prime Video"
+],
+"tt0472033": [],
+"tt0472043": [
+"Hulu",
+"Kanopy",
+"Peacock",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"The CW",
+"The Roku Channel",
+"Tubi"
+],
+"tt0472062": [],
+"tt0472181": [
+"Netflix",
+"Paramount+",
+"Sony Pictures Core Amazon Channel"
+],
+"tt0472399": [
+"Fubo",
+"Paramount+"
+],
+"tt0473075": [
+"Disney+"
+],
+"tt0473308": [],
+"tt0475290": [],
+"tt0475394": [],
+"tt0475944": [
+"Sundance Now",
+"YouTube (free)"
+],
+"tt0476964": [
+"Howdy Amazon Channel"
+],
+"tt0477051": [
+"Fubo",
+"Kanopy",
+"Paramount+",
+"Starz",
+"Tubi",
+"YouTube (free)"
+],
+"tt0477071": [
+"Prime Video",
+"Tubi"
+],
+"tt0477080": [
+"Fubo",
+"Tubi",
+"YouTube TV"
+],
+"tt0477302": [
+"Howdy Amazon Channel"
+],
+"tt0477347": [
+"Disney+",
+"FXNow",
+"Fubo",
+"Hulu"
+],
+"tt0477348": [
+"Fubo",
+"Paramount+",
+"YouTube (free)"
+],
+"tt0478087": [],
+"tt0478304": [],
+"tt0478311": [
+"Netflix"
+],
+"tt0478970": [
+"Disney+",
+"Philo",
+"Starz"
+],
+"tt0479884": [
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Philo",
+"Plex",
+"The CW"
+],
+"tt0480242": [
+"Disney+",
+"Hulu"
+],
+"tt0480249": [],
+"tt0480255": [],
+"tt0480687": [
+"Max"
+],
+"tt0481141": [
+"Howdy Amazon Channel",
+"Plex",
+"The Roku Channel",
+"Tubi"
+],
+"tt0481369": [
+"Howdy Amazon Channel"
+],
+"tt0481499": [
+"Netflix"
+],
+"tt0482546": [
+"Amazon MX Player",
+"Fandango at Home Free",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Peacock",
+"Plex",
+"Prime Video",
+"Tubi",
+"YouTube (free)"
+],
+"tt0482571": [
+"Hulu",
+"Netflix"
+],
+"tt0482606": [
+"Netflix"
+],
+"tt0483726": [
+"Amazon MX Player",
+"Fandango at Home Free",
+"Fawesome",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Shout! Factory Amazon Channel",
+"The Roku Channel",
+"Tubi"
+],
+"tt0485985": [
+"Disney+"
+],
+"tt0486576": [
+"Disney+"
+],
+"tt0486583": [
+"Hulu"
+],
+"tt0486655": [
+"Fubo",
+"Kanopy",
+"Paramount+",
+"The Roku Channel"
+],
+"tt0486822": [
+"Hoopla"
+],
+"tt0486946": [
+"Fubo"
+],
+"tt0488120": [
+"Howdy Amazon Channel",
+"Plex",
+"The Roku Channel",
+"Tubi"
+],
+"tt0489099": [
+"Tubi"
+],
+"tt0489270": [
+"Howdy Amazon Channel",
+"MovieSphere+ Amazon Channel"
+],
+"tt0490084": [
+"Starz"
+],
+"tt0493430": [
+"Fubo",
+"Paramount+",
+"Pluto TV"
+],
+"tt0493464": [
+"Starz"
+],
+"tt0493949": [
+"Disney+"
+],
+"tt0496806": [
+"Max",
+"Starz",
+"YouTube TV"
+],
+"tt0498353": [
+"MovieSphere+ Amazon Channel",
+"Philo"
+],
+"tt0498380": [],
+"tt0498399": [
+"Criterion Channel",
+"Sony Pictures Core Amazon Channel",
+"Sundance Now"
+],
+"tt0499097": [
+"Amazon MX Player",
+"Prime Video"
+],
+"tt0499448": [
+"Disney+"
+],
+"tt0499549": [
+"Disney+"
+],
+"tt0758746": [
+"Xumo Play"
+],
+"tt0758752": [],
+"tt0758758": [
+"Hoopla",
+"Kanopy"
+],
+"tt0758766": [
+"Howdy Amazon Channel"
+],
+"tt0758794": [],
+"tt0762125": [
+"Sony Pictures Core Amazon Channel",
+"YouTube (free)"
+],
+"tt0763831": [
+"Max"
+],
+"tt0765010": [
+"Netflix",
+"Prime Video",
+"Tubi",
+"YouTube (free)"
+],
+"tt0765429": [
+"Philo",
+"Starz",
+"YouTube TV"
+],
+"tt0770828": [
+"Max",
+"YouTube TV"
+],
+"tt0775552": [],
+"tt0780504": [
+"Xumo Play",
+"aha"
+],
+"tt0780521": [
+"Disney+"
+],
+"tt0780653": [
+"Max",
+"Philo",
+"Shudder"
+],
+"tt0783233": [],
+"tt0783640": [
+"FXNow",
+"Fubo",
+"YouTube TV"
+],
+"tt0787474": [
+"Hulu",
+"Max",
+"Tubi"
+],
+"tt0787475": [
+"Hoopla",
+"Kanopy"
+],
+"tt0790628": [],
+"tt0790636": [
+"Netflix"
+],
+"tt0790724": [
+"Fubo",
+"Kanopy",
+"Paramount+",
+"Philo",
+"Starz",
+"YouTube TV"
+],
+"tt0790736": [
+"Prime Video"
+],
+"tt0795351": [
+"Hoopla"
+],
+"tt0795421": [],
+"tt0796366": [
+"Paramount+"
+],
+"tt0799934": [],
+"tt0799949": [
+"Plex",
+"Prime Video",
+"The Roku Channel"
+],
+"tt0800039": [
+"Philo",
+"Starz"
+],
+"tt0800080": [
+"Disney+"
+],
+"tt0800320": [
+"History Vault"
+],
+"tt0800369": [
+"Disney+"
+],
+"tt0805647": [],
+"tt0808151": [
+"Sony Pictures Core Amazon Channel",
+"Starz",
+"YouTube (free)"
+],
+"tt0810913": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0811080": [
+"Howdy Amazon Channel",
+"Prime Video"
+],
+"tt0811138": [
+"Hoopla"
+],
+"tt0814255": [
+"Disney+"
+],
+"tt0814314": [],
+"tt0815244": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0815245": [
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt0816442": [],
+"tt0816462": [
+"MovieSphere+ Amazon Channel"
+],
+"tt0816692": [
+"Apple TV",
+"Apple TV Amazon Channel",
+"MGM+",
+"Paramount+"
+],
+"tt0816711": [
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"Starz"
+],
+"tt0817230": [],
+"tt0821642": [
+"Hoopla",
+"Kanopy"
+],
+"tt0822832": [],
+"tt0822847": [
+"Starz"
+],
+"tt0822854": [
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"Starz",
+"YouTube TV"
+],
+"tt0824747": [],
+"tt0825232": [],
+"tt0829150": [],
+"tt0829482": [
+"Paramount+",
+"YouTube TV"
+],
+"tt0830515": [
+"Fubo",
+"MGM+",
+"Paramount+",
+"Peacock",
+"Philo",
+"Prime Video"
+],
+"tt0831387": [
+"Fubo",
+"Paramount+"
+],
+"tt0837562": [
+"Peacock"
+],
+"tt0838283": [
+"Tubi",
+"YouTube TV"
+],
+"tt0840361": [
+"Max",
+"TBS",
+"TNT",
+"tru TV"
+],
+"tt0842926": [],
+"tt0844471": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt0844708": [],
+"tt0848537": [
+"Max"
+],
+"tt0852713": [],
+"tt0859163": [],
+"tt0862846": [
+"Lionsgate+ Amazon Channel",
+"Max",
+"Plex",
+"Prime Video"
+],
+"tt0864835": [
+"Peacock"
+],
+"tt0865556": [
+"Amazon MX Player",
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Prime Video",
+"The CW"
+],
+"tt0866439": [
+"Sony Pictures Core Amazon Channel",
+"YouTube (free)"
+],
+"tt0870154": [
+"Disney+"
+],
+"tt0871426": [
+"Tubi"
+],
+"tt0878804": [
+"VIX",
+"ViX Premium Amazon Channel"
+],
+"tt0879870": [
+"Sony Pictures Core Amazon Channel",
+"YouTube (free)"
+],
+"tt0881891": [],
+"tt0884328": [
+"Amazon MX Player",
+"Howdy Amazon Channel",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Prime Video",
+"The CW",
+"Tubi",
+"Xumo Play",
+"YouTube TV"
+],
+"tt0887883": [],
+"tt0889573": [
+"Fubo",
+"Max"
+],
+"tt0889583": [
+"Prime Video"
+],
+"tt0890870": [
+"Howdy Amazon Channel",
+"MovieSphere+ Amazon Channel"
+],
+"tt0891527": [
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0892318": [
+"Fawesome",
+"Howdy Amazon Channel",
+"Lionsgate+ Amazon Channel",
+"The CW"
+],
+"tt0892769": [
+"Paramount+",
+"Peacock"
+],
+"tt0892782": [
+"Paramount+",
+"Peacock"
+],
+"tt0892791": [
+"Netflix",
+"Peacock"
+],
+"tt0898367": [
+"Fandango at Home Free",
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"The CW"
+],
+"tt0899043": [
+"Max"
+],
+"tt0901476": [
+"Paramount+",
+"YouTube TV"
+],
+"tt0903624": [
+"Max"
+],
+"tt0905372": [],
+"tt0907657": [
+"Broadway HD Amazon Channel",
+"BroadwayHD"
+],
+"tt0910936": [
+"Apple TV",
+"Apple TV Amazon Channel",
+"Sony Pictures Core Amazon Channel"
+],
+"tt0910970": [
+"Disney+"
+],
+"tt0918927": [
+"Fubo",
+"Kanopy",
+"Paramount+",
+"Prime Video"
+],
+"tt0918940": [
+"YouTube (free)"
+],
+"tt0926084": [
+"Max",
+"YouTube TV"
+],
+"tt0926129": [
+"Netflix"
+],
+"tt0929632": [
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Prime Video",
+"Tubi"
+],
+"tt0936501": [],
+"tt0938283": [
+"Fubo",
+"Hoopla",
+"Paramount+"
+],
+"tt0942385": [
+"Kanopy",
+"Paramount+"
+],
+"tt0944835": [
+"Starz",
+"Tubi",
+"YouTube (free)"
+],
+"tt0945513": [
+"Fawesome",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Prime Video",
+"Tubi"
+],
+"tt0947798": [],
+"tt0947810": [
+"Max",
+"YouTube (free)"
+],
+"tt0948470": [
+"Disney+",
+"FXNow",
+"Fubo",
+"YouTube TV"
+],
+"tt0955308": [
+"Max",
+"Prime Video"
+],
+"tt0960731": [
+"Disney+"
+],
+"tt0962726": [
+"Disney+"
+],
+"tt0963794": [
+"Hoopla",
+"Kanopy"
+],
+"tt0963966": [
+"Disney+"
+],
+"tt0964517": [
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"Pluto TV"
+],
+"tt0970179": [
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt0970416": [
+"Prime Video"
+],
+"tt0974015": [
+"Max"
+],
+"tt0974661": [],
+"tt0976051": [
+"BritBox",
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"The CW",
+"Tubi"
+],
+"tt0978764": [
+"Max"
+],
+"tt0980970": [
+"Disney+",
+"Hulu",
+"Wonder Project Amazon Channel"
+],
+"tt0981227": [],
+"tt0983193": [
+"Kanopy",
+"Paramount+"
+],
+"tt0983946": [
+"FXNow",
+"Fubo",
+"Hulu",
+"YouTube TV"
+],
+"tt0985694": [
+"Cineverse"
+],
+"tt0985699": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt0986263": [
+"Prime Video"
+],
+"tt0988045": [
+"ViX Premium Amazon Channel"
+],
+"tt0988595": [
+"Disney+",
+"TBS",
+"TNT"
+],
+"tt0989757": [
+"Paramount+"
+],
+"tt0990407": [
+"Sony Pictures Core Amazon Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt0993840": [
+"Netflix"
+],
+"tt0993842": [],
+"tt0993846": [
+"Fubo",
+"Kanopy",
+"Paramount+",
+"Starz"
+],
+"tt0995039": [
+"Hoopla"
+],
+"tt1000774": [
+"YouTube TV"
+],
+"tt1001508": [
+"Fubo",
+"Paramount+"
+],
+"tt1001520": [
+"Fandango at Home Free",
+"Peacock"
+],
+"tt1001526": [],
+"tt10016180": [
+"YouTube TV"
+],
+"tt1007029": [
+"BritBox",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt10078772": [
+"Lionsgate+ Amazon Channel",
+"Max",
+"Tubi"
+],
+"tt1010048": [],
+"tt1013743": [
+"Hulu",
+"Paramount+"
+],
+"tt1013752": [
+"Philo",
+"Starz"
+],
+"tt1013753": [
+"History Vault"
+],
+"tt1014759": [
+"Disney+"
+],
+"tt10151854": [
+"Max"
+],
+"tt10160976": [
+"Max",
+"TBS",
+"TNT",
+"YouTube TV",
+"tru TV"
+],
+"tt1016150": [
+"Netflix"
+],
+"tt10172266": [
+"Amazon MX Player",
+"Prime Video"
+],
+"tt1017451": [
+"Tubi"
+],
+"tt1017460": [],
+"tt1020072": [
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"Starz"
+],
+"tt1022603": [
+"Hoopla"
+],
+"tt1024648": [
+"Fubo",
+"Paramount+"
+],
+"tt10272386": [],
+"tt1027718": [],
+"tt1028576": [
+"Disney+"
+],
+"tt10288566": [
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"MUBI",
+"Plex",
+"Prime Video",
+"Sundance Now",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt10293406": [
+"Netflix"
+],
+"tt10298810": [
+"Disney+"
+],
+"tt10298840": [
+"Disney+"
+],
+"tt10304142": [
+"Fubo",
+"Hulu",
+"YouTube TV"
+],
+"tt10327252": [
+"Peacock",
+"Prime Video",
+"YouTube TV"
+],
+"tt1033575": [],
+"tt1033643": [],
+"tt1034032": [
+"Fawesome",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"The Roku Channel",
+"Tubi"
+],
+"tt10342730": [
+"FXNow",
+"Fubo",
+"Hulu",
+"YouTube TV"
+],
+"tt1034303": [
+"Hoopla",
+"Kanopy"
+],
+"tt1034389": [
+"Starz"
+],
+"tt10362466": [
+"Amazon MX Player",
+"Netflix",
+"Prime Video",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV",
+"The Roku Channel"
+],
+"tt10366206": [
+"Fubo",
+"Lionsgate+ Amazon Channel",
+"Peacock",
+"Tubi",
+"YouTube TV"
+],
+"tt10366460": [
+"Apple TV",
+"Apple TV Amazon Channel"
+],
+"tt10370710": [
+"Kanopy",
+"Tubi"
+],
+"tt10374610": [
+"Max",
+"Starz"
+],
+"tt1037705": [
+"Fubo",
+"YouTube TV"
+],
+"tt1038686": [
+"Prime Video"
+],
+"tt10403420": [
+"Cineverse",
+"Cineverse Amazon Channel",
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"Midnight Pulp Amazon Channel",
+"Peacock",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Screambox Amazon Channel",
+"Tubi"
+],
+"tt1041829": [
+"Fubo",
+"YouTube TV"
+],
+"tt1045658": [
+"Lionsgate+ Amazon Channel",
+"VIX",
+"YouTube TV"
+],
+"tt1045772": [
+"Kanopy",
+"Netflix",
+"Prime Video"
+],
+"tt1045778": [
+"Sony Pictures Core Amazon Channel",
+"Tubi",
+"YouTube"
+],
+"tt1046173": [
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"VIX",
+"ViX Premium Amazon Channel"
+],
+"tt1047540": [
+"Max"
+],
+"tt1049413": [
+"Disney+"
+],
+"tt1051904": [
+"Paramount+",
+"YouTube (free)"
+],
+"tt1051906": [
+"Amazon MX Player",
+"Prime Video"
+],
+"tt1053424": [
+"Max",
+"Philo",
+"Starz"
+],
+"tt10545296": [
+"YouTube TV"
+],
+"tt1054606": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt10548174": [
+"Netflix"
+],
+"tt1055292": [
+"Fubo",
+"Paramount+"
+],
+"tt1055369": [
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"Starz",
+"YouTube TV"
+],
+"tt1057500": [],
+"tt1058017": [
+"Howdy Amazon Channel"
+],
+"tt1059786": [
+"Hoopla",
+"Kanopy"
+],
+"tt1060277": [
+"Hoopla",
+"MGM+"
+],
+"tt10638522": [],
+"tt10640346": [
+"Hulu",
+"Paramount+"
+],
+"tt10648342": [
+"Disney+"
+],
+"tt1065073": [
+"AMC+",
+"Criterion Channel",
+"Kanopy",
+"Philo",
+"Plex",
+"Sundance Now",
+"The Roku Channel",
+"Tubi"
+],
+"tt10655524": [
+"Fubo",
+"Hulu",
+"YouTube TV"
+],
+"tt10665338": [
+"Peacock"
+],
+"tt10665342": [
+"Netflix"
+],
+"tt1067583": [],
+"tt10676048": [
+"Disney+"
+],
+"tt10676052": [
+"Disney+"
+],
+"tt1068242": [
+"Hoopla",
+"Paramount+"
+],
+"tt1068680": [],
+"tt1070874": [
+"Netflix"
+],
+"tt1071875": [
+"Sony Pictures Core Amazon Channel",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt10731256": [],
+"tt1074638": [
+"Fubo",
+"MGM+",
+"Peacock",
+"Philo",
+"Prime Video"
+],
+"tt1077368": [
+"YouTube (free)"
+],
+"tt1078588": [
+"Hallmark TV Amazon Channel",
+"Hallmark+ Amazon Channel",
+"Hallmark+ Apple TV channel",
+"Kanopy",
+"Plex",
+"The Roku Channel",
+"Tubi"
+],
+"tt1082868": [
+"Fubo"
+],
+"tt10838180": [],
+"tt1086064": [
+"Prime Video",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt1086772": [
+"TBS",
+"YouTube TV",
+"tru TV"
+],
+"tt10872600": [
+"Disney+",
+"FXNow",
+"Fubo",
+"Starz",
+"YouTube TV"
+],
+"tt10886166": [
+"Netflix"
+],
+"tt1091191": [
+"Starz"
+],
+"tt1091722": [
+"Hoopla",
+"Kanopy",
+"MGM+"
+],
+"tt1092026": [
+"Starz",
+"Tubi"
+],
+"tt1093908": [
+"Disney+"
+],
+"tt10944760": [
+"Kanopy",
+"Tubi"
+],
+"tt10954600": [
+"Disney+"
+],
+"tt10954652": [
+"Peacock",
+"YouTube TV"
+],
+"tt10954984": [
+"Netflix"
+],
+"tt1099212": [
+"Netflix"
+],
+"tt1100089": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt1104001": [
+"Disney+"
+],
+"tt11057302": [
+"Disney+",
+"Max",
+"YouTube TV"
+],
+"tt11083552": [
+"Prime Video"
+],
+"tt1109624": [
+"Angel Studios",
+"BritBox",
+"Lionsgate+ Amazon Channel",
+"Max",
+"Prime Video"
+],
+"tt1111422": [
+"Prime Video",
+"Tubi",
+"YouTube TV"
+],
+"tt11116912": [
+"Netflix"
+],
+"tt11138512": [
+"Fandango at Home Free",
+"Peacock"
+],
+"tt11145118": [
+"Max"
+],
+"tt11152168": [
+"Paramount+"
+],
+"tt1119646": [
+"YouTube TV"
+],
+"tt1120985": [
+"Fubo",
+"Lionsgate+ Amazon Channel",
+"Paramount+",
+"Prime Video"
+],
+"tt1121096": [],
+"tt11214590": [],
+"tt11233960": [
+"Netflix"
+],
+"tt1124035": [
+"Netflix",
+"Sony Pictures Core Amazon Channel"
+],
+"tt11245972": [
+"Paramount+"
+],
+"tt11252248": [
+"Prime Video",
+"The Roku Channel",
+"Tubi"
+],
+"tt1126591": [
+"Fubo",
+"Netflix",
+"YouTube (free)"
+],
+"tt1126618": [
+"Fubo",
+"Kanopy",
+"Paramount+",
+"Starz",
+"YouTube (free)"
+],
+"tt11271038": [],
+"tt1127180": [
+"Starz"
+],
+"tt1127896": [],
+"tt11286314": [
+"Netflix"
+],
+"tt11291274": [
+"MovieSphere+ Amazon Channel"
+],
+"tt1130080": [
+"Plex",
+"Tubi"
+],
+"tt11301886": [
+"Netflix"
+],
+"tt11304740": [
+"Disney+"
+],
+"tt1130884": [
+"Apple TV",
+"Apple TV Amazon Channel",
+"Kanopy",
+"MGM+",
+"Paramount+"
+],
+"tt11315808": [
+"Max"
+],
+"tt1131734": [
+"Criterion Channel",
+"Tubi"
+],
+"tt1133985": [
+"Max"
+],
+"tt1135084": [
+"Sony Pictures Core Amazon Channel",
+"Starz",
+"Tubi",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt1135487": [],
+"tt1135503": [
+"Sony Pictures Core Amazon Channel",
+"YouTube (free)"
+],
+"tt11358390": [
+"Netflix",
+"YouTube TV"
+],
+"tt1136608": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt1136617": [
+"Netflix"
+],
+"tt11378946": [
+"Philo",
+"Starz"
+],
+"tt11388406": [
+"Netflix"
+],
+"tt11389872": [
+"Max"
+],
+"tt1139328": [
+"Amazon MX Player",
+"Fandango at Home Free",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Plex",
+"Prime Video",
+"Starz",
+"The CW",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt1139668": [],
+"tt1142977": [
+"Disney+"
+],
+"tt1142988": [],
+"tt1144884": [],
+"tt1148204": [
+"The Roku Channel",
+"YouTube (free)"
+],
+"tt1152398": [
+"Fubo",
+"Paramount+",
+"YouTube TV"
+],
+"tt1152836": [
+"Netflix"
+],
+"tt1155056": [
+"Hoopla",
+"Kanopy",
+"Paramount+"
+],
+"tt1155076": [
+"Netflix",
+"Tubi"
+],
+"tt11563598": [
+"Hulu"
+],
+"tt1156398": [
+"Max"
+],
+"tt11564570": [
+"Netflix"
+],
+"tt1160419": [
+"Max",
+"TBS",
+"TNT",
+"YouTube TV",
+"tru TV"
+],
+"tt1161864": [
+"Kanopy",
+"Netflix",
+"Plex"
+],
+"tt11655566": [
+"Disney+"
+],
+"tt1170358": [
+"Max"
+],
+"tt1179056": [],
+"tt1179933": [
+"Hoopla",
+"Kanopy",
+"Pluto TV"
+],
+"tt11813216": [
+"FXNow",
+"Fubo",
+"Hulu",
+"YouTube TV"
+],
+"tt11851548": [
+"Paramount+"
+],
+"tt1185416": [],
+"tt11858890": [
+"Hulu"
+],
+"tt11866324": [
+"Hulu"
+],
+"tt1189340": [
+"Fawesome",
+"Lionsgate+ Amazon Channel"
+],
+"tt1190080": [
+"Netflix",
+"Sony Pictures Core Amazon Channel",
+"Starz",
+"Tubi",
+"YouTube TV"
+],
+"tt11905962": [
+"AMC+",
+"Kanopy",
+"Philo",
+"Shudder",
+"Sundance Now"
+],
+"tt1192628": [
+"Fubo",
+"Kanopy",
+"Paramount+",
+"YouTube (free)"
+],
+"tt1193138": [
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt1194173": [
+"Netflix",
+"Starz"
+],
+"tt1195478": [
+"Apple TV",
+"Apple TV Amazon Channel"
+],
+"tt1196141": [
+"Disney+",
+"Hulu"
+],
+"tt1197624": [
+"Fandango at Home Free",
+"Howdy Amazon Channel",
+"Lionsgate+ Amazon Channel",
+"Tubi",
+"ViX Premium Amazon Channel"
+],
+"tt12001534": [
+"Netflix"
+],
+"tt12003946": [
+"Fubo",
+"Netflix"
+],
+"tt1201167": [
+"Philo",
+"Starz"
+],
+"tt1201607": [
+"Max",
+"YouTube TV"
+],
+"tt12037194": [
+"Max",
+"YouTube TV"
+],
+"tt12042730": [
+"Fubo",
+"MGM+",
+"Philo",
+"Prime Video"
+],
+"tt1204342": [
+"Disney+"
+],
+"tt1204975": [
+"Hoopla",
+"Kanopy"
+],
+"tt1205489": [],
+"tt1205537": [
+"Hoopla",
+"Paramount+",
+"Starz"
+],
+"tt1206543": [
+"Kanopy"
+],
+"tt1210042": [
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Plex",
+"The Roku Channel",
+"YouTube TV"
+],
+"tt1210166": [
+"YouTube TV"
+],
+"tt1210819": [],
+"tt1211837": [
+"Disney+",
+"YouTube TV"
+],
+"tt1211956": [
+"Lionsgate+ Amazon Channel",
+"Prime Video",
+"Starz",
+"YouTube TV"
+],
+"tt1212436": [
+"Fubo",
+"Paramount+",
+"Starz",
+"The Roku Channel",
+"YouTube (free)"
+],
+"tt1212450": [
+"Fawesome",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Peacock"
+],
+"tt1213663": [],
+"tt1216475": [
+"Disney+"
+],
+"tt1216492": [
+"Starz"
+],
+"tt1217209": [
+"Disney+"
+],
+"tt1217613": [
+"Netflix",
+"Sony Pictures Core Amazon Channel"
+],
+"tt1219289": [
+"Fawesome",
+"Prime Video",
+"Shout! Factory Amazon Channel"
+],
+"tt1219827": [
+"Fubo",
+"Hoopla",
+"Kanopy",
+"Paramount+"
+],
+"tt1220634": [
+"Netflix",
+"Sony Pictures Core Amazon Channel"
+],
+"tt12261776": [
+"Hulu"
+],
+"tt1226229": [
+"Max"
+],
+"tt1226273": [
+"Howdy Amazon Channel"
+],
+"tt12263384": [
+"Netflix"
+],
+"tt1226774": [
+"AMC+",
+"IFC Films Unlimited Apple TV channel",
+"Kanopy",
+"MUBI",
+"Philo",
+"Plex",
+"Sundance Now",
+"The Roku Channel"
+],
+"tt1228705": [
+"Disney+"
+],
+"tt1228987": [
+"Hoopla",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Plex",
+"Starz",
+"The Roku Channel",
+"Tubi"
+],
+"tt1229238": [
+"Kanopy",
+"Paramount+"
+],
+"tt1229340": [
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"Starz"
+],
+"tt12299608": [
+"Hulu",
+"Max"
+],
+"tt12300742": [
+"Netflix"
+],
+"tt1230414": [
+"Max",
+"Starz",
+"YouTube (free)"
+],
+"tt1231583": [],
+"tt1231587": [
+"Amazon MX Player",
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Prime Video",
+"The Roku Channel",
+"Tubi"
+],
+"tt1232200": [
+"Netflix",
+"Starz"
+],
+"tt1232783": [
+"Fawesome",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Plex",
+"Starz",
+"The CW",
+"The Roku Channel",
+"Tubi"
+],
+"tt1232829": [
+"Netflix",
+"Paramount+",
+"Starz",
+"YouTube TV"
+],
+"tt1234548": [
+"CuriosityStream Amazon Channel",
+"CuriosityStream Apple TV channel",
+"Fandango at Home Free",
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Plex",
+"Starz",
+"Tubi"
+],
+"tt1234719": [
+"Fubo",
+"MGM+",
+"Philo",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt1234721": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt12361974": [
+"Max"
+],
+"tt1240982": [
+"Starz"
+],
+"tt12412888": [
+"Netflix",
+"Paramount+",
+"Philo"
+],
+"tt1243957": [
+"Netflix",
+"Sony Pictures Core Amazon Channel",
+"ViX Premium Amazon Channel"
+],
+"tt1245492": [
+"Sony Pictures Core Amazon Channel",
+"YouTube TV"
+],
+"tt1245526": [
+"Lionsgate+ Amazon Channel",
+"Prime Video",
+"YouTube TV"
+],
+"tt1250777": [
+"Fawesome",
+"Fubo",
+"Howdy Amazon Channel",
+"MovieSphere+ Amazon Channel",
+"Prime Video",
+"Tubi",
+"YouTube TV"
+],
+"tt12536294": [
+"Kanopy"
+],
+"tt1253863": [
+"VIX"
+],
+"tt1253864": [
+"Prime Video"
+],
+"tt12584954": [],
+"tt12593682": [
+"Fubo",
+"Hulu",
+"Prime Video",
+"YouTube TV"
+],
+"tt1259521": [
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"The Roku Channel"
+],
+"tt1261945": [],
+"tt1262416": [
+"Fubo",
+"Max",
+"Paramount+"
+],
+"tt1262426": [
+"Hulu"
+],
+"tt1267297": [
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo"
+],
+"tt12680684": [
+"Netflix"
+],
+"tt1270761": [],
+"tt1270797": [
+"Disney+",
+"Fubo",
+"YouTube TV"
+],
+"tt1270798": [
+"Disney+",
+"Max"
+],
+"tt1272878": [
+"Philo",
+"Starz",
+"YouTube (free)"
+],
+"tt1273678": [
+"Angel Studios",
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"Plex",
+"The CW",
+"The Roku Channel",
+"Tubi",
+"Xumo Play"
+],
+"tt12747748": [
+"Netflix"
+],
+"tt12758060": [
+"Apple TV",
+"Apple TV Amazon Channel"
+],
+"tt1276104": [
+"MGM+",
+"Netflix",
+"Sony Pictures Core Amazon Channel",
+"Starz"
+],
+"tt1277953": [
+"Max",
+"Peacock"
+],
+"tt12789558": [
+"Peacock"
+],
+"tt1279935": [
+"FXNow",
+"Fubo",
+"Netflix",
+"Starz"
+],
+"tt12801262": [
+"Disney+"
+],
+"tt1282140": [
+"Paramount+",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt1284575": [
+"Starz"
+],
+"tt1285016": [
+"Criterion Channel",
+"Pluto TV",
+"YouTube TV"
+],
+"tt1288558": [
+"Netflix",
+"Sony Pictures Core Amazon Channel"
+],
+"tt1289401": [
+"FXNow",
+"Fubo",
+"Hulu"
+],
+"tt1291150": [
+"Hoopla",
+"Paramount+"
+],
+"tt1291584": [
+"Fawesome",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Outside TV Features Amzon Channel"
+],
+"tt1294226": [
+"Disney+",
+"Paramount+"
+],
+"tt1298649": [
+"Max"
+],
+"tt1298650": [
+"Disney+"
+],
+"tt1300854": [
+"Disney+"
+],
+"tt1302011": [
+"Peacock"
+],
+"tt1302067": [
+"Max",
+"Netflix"
+],
+"tt13024674": [
+"Netflix"
+],
+"tt1305583": [
+"Tubi"
+],
+"tt1306980": [
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Tubi"
+],
+"tt1307068": [
+"YouTube (free)"
+],
+"tt1312221": [
+"Netflix"
+],
+"tt13143964": [
+"Amazon MX Player",
+"Prime Video"
+],
+"tt1314655": [],
+"tt1318514": [
+"Max"
+],
+"tt13186482": [
+"Disney+"
+],
+"tt1320244": [
+"MovieSphere+ Amazon Channel",
+"Tubi",
+"VIX",
+"YouTube (free)"
+],
+"tt1320253": [
+"MovieSphere+ Amazon Channel",
+"Prime Video"
+],
+"tt1321870": [
+"Howdy Amazon Channel"
+],
+"tt1322269": [
+"Amazon MX Player",
+"Fandango at Home Free",
+"Fawesome",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Philo",
+"Plex",
+"Prime Video",
+"The CW",
+"The Roku Channel",
+"Tubi"
+],
+"tt1322312": [],
+"tt1323594": [
+"Max",
+"Peacock"
+],
+"tt13238346": [
+"Fandango at Home Free",
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"Plex",
+"The Roku Channel",
+"Tubi",
+"Xumo Play",
+"YouTube (free)"
+],
+"tt1324999": [
+"Netflix"
+],
+"tt1325004": [
+"Netflix",
+"Pluto TV"
+],
+"tt1327194": [
+"Howdy Amazon Channel",
+"YouTube (free)"
+],
+"tt1327773": [
+"MovieSphere+ Amazon Channel",
+"Prime Video"
+],
+"tt13287846": [
+"Apple TV",
+"Apple TV Amazon Channel"
+],
+"tt13320622": [
+"Paramount+"
+],
+"tt1334512": [
+"Plex",
+"The Roku Channel",
+"Tubi"
+],
+"tt13345606": [
+"Max",
+"YouTube TV"
+],
+"tt13357520": [
+"Prime Video"
+],
+"tt1335975": [
+"Starz"
+],
+"tt1336608": [
+"Fubo",
+"Paramount+"
+],
+"tt1336617": [],
+"tt13375076": [
+"Fubo",
+"Hulu",
+"Prime Video",
+"YouTube TV"
+],
+"tt1340094": [
+"Fandango at Home Free",
+"Peacock",
+"Starz"
+],
+"tt1340138": [
+"Hoopla",
+"Paramount+",
+"Starz"
+],
+"tt13405778": [
+"FXNow",
+"Fubo",
+"Hulu",
+"Max",
+"YouTube TV"
+],
+"tt1340800": [],
+"tt1341338": [
+"Hulu"
+],
+"tt1343092": [
+"Apple TV",
+"Apple TV Amazon Channel",
+"VIX",
+"ViX Premium Amazon Channel",
+"YouTube (free)"
+],
+"tt13433802": [
+"MGM+",
+"Netflix",
+"Paramount+",
+"Prime Video"
+],
+"tt13452446": [
+"Netflix"
+],
+"tt1345836": [
+"Max",
+"YouTube TV"
+],
+"tt1351685": [],
+"tt1355630": [],
+"tt1355644": [
+"Apple TV",
+"Apple TV Amazon Channel",
+"Fubo",
+"Sony Pictures Core Amazon Channel"
+],
+"tt13560574": [],
+"tt13603966": [
+"Netflix"
+],
+"tt1361336": [
+"VIX"
+],
+"tt13622970": [
+"Disney+"
+],
+"tt13634480": [
+"Disney+"
+],
+"tt13654226": [
+"Apple TV",
+"Apple TV Amazon Channel"
+],
+"tt1371111": [
+"Fandango at Home Free",
+"YouTube TV"
+],
+"tt1375666": [
+"VIX"
+],
+"tt1375670": [
+"Fubo",
+"Hulu",
+"Starz",
+"YouTube TV"
+],
+"tt13833688": [],
+"tt1385826": [
+"Max"
+],
+"tt1385867": [
+"Starz"
+],
+"tt1386588": [
+"Fubo",
+"Netflix",
+"Starz"
+],
+"tt1386697": [
+"Max"
+],
+"tt1386703": [
+"Prime Video",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt1389137": [
+"Disney+",
+"FXNow",
+"Fubo"
+],
+"tt1390411": [],
+"tt1392170": [],
+"tt1392190": [
+"VIX",
+"ViX Premium Amazon Channel"
+],
+"tt1392214": [
+"Max"
+],
+"tt1396218": [],
+"tt1396484": [
+"Max"
+],
+"tt1397280": [
+"Max"
+],
+"tt1397514": [
+"ViX Premium Amazon Channel"
+],
+"tt1399103": [
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"Starz",
+"YouTube TV"
+],
+"tt1399683": [
+"Amazon MX Player",
+"Fawesome",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Plex",
+"Prime Video",
+"Tubi",
+"VIX"
+],
+"tt1401152": [],
+"tt1403865": [
+"Fubo",
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"Pluto TV"
+],
+"tt1403981": [
+"Fandango at Home Free",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Peacock",
+"Plex",
+"The CW",
+"Tubi",
+"YouTube (free)"
+],
+"tt1407061": [],
+"tt1408101": [
+"Kanopy",
+"Paramount+",
+"Pluto TV"
+],
+"tt1408253": [
+"Peacock",
+"Starz",
+"YouTube (free)"
+],
+"tt14088510": [
+"Fubo",
+"Hulu",
+"YouTube TV"
+],
+"tt1409024": [
+"Paramount+",
+"Tubi"
+],
+"tt14107334": [
+"Fubo",
+"MGM+",
+"Paramount+",
+"Philo",
+"Prime Video"
+],
+"tt1411238": [
+"Kanopy",
+"Paramount+"
+],
+"tt1411250": [],
+"tt1411704": [
+"Max"
+],
+"tt14123284": [
+"Netflix"
+],
+"tt1412386": [
+"Max"
+],
+"tt14138650": [
+"Netflix"
+],
+"tt1414382": [
+"Disney+"
+],
+"tt14173636": [
+"Max"
+],
+"tt1418377": [
+"Fawesome",
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"The CW",
+"The Roku Channel"
+],
+"tt14205554": [
+"Netflix"
+],
+"tt14208870": [
+"Netflix"
+],
+"tt14209916": [
+"Netflix",
+"YouTube TV"
+],
+"tt14230388": [
+"Fandango at Home Free",
+"Peacock",
+"YouTube TV"
+],
+"tt14230458": [
+"Hulu"
+],
+"tt1424381": [
+"Tubi",
+"YouTube TV"
+],
+"tt14257582": [
+"Apple TV",
+"Apple TV Amazon Channel"
+],
+"tt1428538": [
+"Paramount+"
+],
+"tt1430132": [
+"Disney+",
+"Max"
+],
+"tt1431045": [
+"Disney+"
+],
+"tt14364480": [
+"Netflix"
+],
+"tt1436562": [
+"Disney+",
+"FXNow",
+"Fubo"
+],
+"tt1438176": [],
+"tt1438254": [],
+"tt1440129": [
+"Netflix"
+],
+"tt1440728": [],
+"tt1441395": [
+"JustWatch TV Free",
+"JustWatch TV Plus"
+],
+"tt1441952": [
+"Hoopla",
+"Kanopy",
+"YouTube (free)"
+],
+"tt14444726": [
+"Netflix"
+],
+"tt1446192": [
+"Max",
+"Peacock"
+],
+"tt14463484": [
+"Netflix"
+],
+"tt1446714": [
+"Max",
+"YouTube TV"
+],
+"tt14513804": [
+"Disney+"
+],
+"tt1453405": [
+"Disney+",
+"Hulu"
+],
+"tt14539740": [
+"Max",
+"Prime Video",
+"TBS",
+"TNT",
+"tru TV"
+],
+"tt1454029": [
+"Prime Video",
+"YouTube TV"
+],
+"tt1454468": [
+"Fubo",
+"PBS Kids",
+"Paramount+"
+],
+"tt1457767": [
+"Max"
+],
+"tt1458175": [
+"Fawesome",
+"Hoopla",
+"Howdy Amazon Channel",
+"Lionsgate+ Amazon Channel",
+"The Roku Channel"
+],
+"tt1462758": [
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Tubi"
+],
+"tt1462764": [
+"Disney+"
+],
+"tt1462769": [
+"Disney+"
+],
+"tt14641788": [
+"Netflix"
+],
+"tt1464335": [
+"FXNow",
+"Fubo",
+"Hulu",
+"YouTube TV"
+],
+"tt1464540": [
+"Tubi"
+],
+"tt1470023": [
+"Max"
+],
+"tt1478338": [
+"Netflix",
+"YouTube TV"
+],
+"tt1483013": [
+"Starz",
+"YouTube (free)"
+],
+"tt14846026": [
+"Fawesome",
+"MovieSphere+ Amazon Channel",
+"Tubi"
+],
+"tt14849194": [
+"Fandango at Home Free",
+"Peacock"
+],
+"tt14850054": [
+"Max"
+],
+"tt14856980": [
+"Netflix"
+],
+"tt14858658": [
+"Paramount+",
+"Prime Video"
+],
+"tt1486185": [
+"Max",
+"Tubi",
+"YouTube (free)"
+],
+"tt1486192": [
+"Kanopy",
+"Philo",
+"Prime Video",
+"Starz"
+],
+"tt1488555": [
+"Peacock",
+"Starz"
+],
+"tt1488589": [
+"Netflix"
+],
+"tt1489889": [
+"TBS",
+"TNT",
+"Tubi",
+"YouTube TV",
+"tru TV"
+],
+"tt1490017": [
+"The Roku Channel"
+],
+"tt14905854": [
+"Netflix"
+],
+"tt1493274": [
+"Netflix"
+],
+"tt14948432": [
+"Prime Video",
+"TBS",
+"TNT",
+"tru TV"
+],
+"tt1496025": [
+"Starz"
+],
+"tt14961016": [
+"Hulu"
+],
+"tt14966898": [
+"AMC+",
+"Kanopy",
+"Philo",
+"Shudder",
+"Tubi"
+],
+"tt1499658": [
+"Max"
+],
+"tt14998742": [
+"Netflix"
+],
+"tt15009428": [
+"Apple TV",
+"Apple TV Amazon Channel"
+],
+"tt1502397": [
+"FXNow",
+"Fubo",
+"Hulu",
+"YouTube TV"
+],
+"tt1502712": [
+"Disney+"
+],
+"tt1504320": [
+"BritBox",
+"Fubo",
+"Lionsgate+ Amazon Channel",
+"Paramount+",
+"Wonder Project Amazon Channel"
+],
+"tt15047880": [
+"Peacock"
+],
+"tt1506999": [
+"Fawesome",
+"Hoopla",
+"Howdy Amazon Channel",
+"Lionsgate+ Amazon Channel",
+"Plex",
+"The Roku Channel",
+"YouTube (free)"
+],
+"tt1515091": [
+"Max"
+],
+"tt1517260": [
+"Amazon MX Player",
+"Fawesome",
+"Plex",
+"Prime Video",
+"Shout! Factory Amazon Channel",
+"The CW",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt1517268": [
+"Max"
+],
+"tt15239678": [
+"Max",
+"TBS",
+"TNT",
+"YouTube TV",
+"tru TV"
+],
+"tt1524137": [
+"Netflix",
+"Starz"
+],
+"tt15255288": [
+"Netflix"
+],
+"tt1527186": [
+"Fandango at Home Free",
+"Fubo",
+"JustWatch TV Free",
+"Kanopy",
+"Magnolia Selects Amazon Channel",
+"Monsters and Nightmares Amazon Channel",
+"Peacock",
+"Philo",
+"The Roku Channel",
+"Tubi",
+"Xumo Play"
+],
+"tt1527793": [
+"Hulu",
+"Kanopy"
+],
+"tt1528100": [
+"Tubi"
+],
+"tt15314262": [
+"Prime Video",
+"Tubi"
+],
+"tt15325794": [
+"Howdy Amazon Channel",
+"The Roku Channel",
+"YouTube (free)"
+],
+"tt15326988": [
+"Apple TV",
+"Apple TV Amazon Channel"
+],
+"tt1535108": [
+"Netflix"
+],
+"tt1535109": [],
+"tt1535438": [],
+"tt1536044": [
+"Fubo",
+"Paramount+",
+"Starz"
+],
+"tt1538403": [
+"Netflix"
+],
+"tt15398776": [
+"Peacock",
+"YouTube TV"
+],
+"tt1542344": [],
+"tt1547234": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt15474916": [
+"Netflix",
+"Paramount+"
+],
+"tt15574124": [
+"Netflix"
+],
+"tt1559547": [
+"Howdy Amazon Channel",
+"Plex",
+"The Roku Channel",
+"Tubi"
+],
+"tt1560747": [
+"Fandango at Home Free",
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Plex",
+"The Roku Channel",
+"Tubi"
+],
+"tt1564367": [
+"Fandango at Home Free"
+],
+"tt1564585": [
+"Amazon MX Player",
+"Fawesome",
+"Peacock",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Shout! Factory Amazon Channel",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt15671028": [
+"Fubo",
+"Hulu",
+"Max",
+"Prime Video",
+"YouTube TV"
+],
+"tt1568346": [],
+"tt1568911": [
+"Peacock"
+],
+"tt1570728": [
+"Max"
+],
+"tt1578275": [
+"Max"
+],
+"tt15789038": [
+"Disney+"
+],
+"tt15791034": [
+"FXNow",
+"Fubo",
+"Hulu"
+],
+"tt1583421": [
+"Hoopla",
+"Paramount+"
+],
+"tt1586265": [
+"Hoopla",
+"Lionsgate+ Amazon Channel"
+],
+"tt1587310": [
+"Disney+"
+],
+"tt1588173": [
+"Amazon MX Player",
+"MovieSphere+ Amazon Channel",
+"Prime Video"
+],
+"tt1588334": [
+"Fubo",
+"Paramount+",
+"YouTube (free)"
+],
+"tt1588398": [
+"Kanopy",
+"Philo",
+"Sundance Now",
+"Tubi"
+],
+"tt1591095": [
+"Netflix",
+"Sony Pictures Core Amazon Channel",
+"YouTube TV"
+],
+"tt1591479": [
+"Kanopy",
+"Prime Video"
+],
+"tt15940132": [
+"Netflix"
+],
+"tt1594562": [
+"AMC+",
+"Amazon MX Player",
+"Bloodstream",
+"Cineverse",
+"Fandango at Home Free",
+"Hoopla",
+"Kanopy",
+"Philo",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Screambox Amazon Channel",
+"Shudder",
+"The Roku Channel",
+"Tubi"
+],
+"tt1596343": [
+"Peacock",
+"Philo",
+"Starz"
+],
+"tt1596350": [],
+"tt1596363": [
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"Pluto TV"
+],
+"tt1596365": [
+"Fubo",
+"MGM+",
+"Philo"
+],
+"tt1598778": [
+"Max"
+],
+"tt1598822": [],
+"tt1601913": [
+"Kanopy",
+"Peacock",
+"Plex",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV"
+],
+"tt1605783": [
+"Sony Pictures Core Amazon Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt1606378": [
+"Max"
+],
+"tt1606389": [
+"Sony Pictures Core Amazon Channel",
+"Starz",
+"Tubi"
+],
+"tt1611224": [
+"Max"
+],
+"tt1615065": [],
+"tt1615918": [
+"Disney+"
+],
+"tt1617661": [],
+"tt1621045": [
+"Paramount+",
+"Starz"
+],
+"tt1622547": [
+"Sony Pictures Core Amazon Channel",
+"YouTube TV"
+],
+"tt1622979": [
+"Max"
+],
+"tt1623205": [
+"Disney+"
+],
+"tt1623288": [
+"Max",
+"Tubi"
+],
+"tt16277242": [
+"Netflix"
+],
+"tt1628841": [],
+"tt1630029": [
+"Disney+"
+],
+"tt16311594": [
+"Apple TV",
+"Apple TV Amazon Channel"
+],
+"tt1632708": [
+"Apple TV",
+"Apple TV Amazon Channel",
+"Sony Pictures Core Amazon Channel",
+"YouTube TV"
+],
+"tt1634106": [
+"Fubo",
+"Hulu",
+"YouTube TV"
+],
+"tt16366836": [
+"Disney+",
+"Fubo",
+"Netflix",
+"YouTube TV"
+],
+"tt1636826": [
+"Max"
+],
+"tt1637688": [
+"Fubo",
+"Paramount+",
+"YouTube (free)",
+"YouTube TV"
+],
+"tt1637725": [
+"Peacock",
+"Philo",
+"Starz"
+],
+"tt1638355": [
+"YouTube",
+"YouTube (free)"
+],
+"tt16419074": [
+"Amazon MX Player",
+"Prime Video",
+"YouTube TV"
+],
+"tt16426418": [
+"Paramount+",
+"The Roku Channel"
+],
+"tt16431404": [
+"Netflix"
+],
+"tt1645170": [
+"Hoopla"
+],
+"tt1646971": [
+"Paramount+",
+"Peacock"
+],
+"tt1646987": [
+"VIX",
+"YouTube TV"
+],
+"tt1648190": [
+"Fubo",
+"Paramount+"
+],
+"tt1649418": [
+"Netflix"
+],
+"tt1649419": [
+"Angel Studios",
+"Lionsgate+ Amazon Channel",
+"Netflix"
+],
+"tt1650062": [
+"Hoopla",
+"Kanopy"
+],
+"tt1650554": [
+"Netflix"
+],
+"tt1655442": [
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Philo",
+"Tubi",
+"YouTube (free)"
+],
+"tt1656190": [
+"Fawesome",
+"Hoopla",
+"Howdy Amazon Channel",
+"MovieSphere+ Amazon Channel",
+"The CW",
+"YouTube TV"
+],
+"tt1657507": [
+"Starz",
+"Tubi",
+"YouTube TV"
+],
+"tt1659337": [
+"Amazon MX Player",
+"Fawesome",
+"Howdy Amazon Channel",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Prime Video",
+"The CW"
+],
+"tt1661199": [
+"Disney+"
+],
+"tt1663202": [
+"Max"
+],
+"tt1663662": [],
+"tt1667353": [
+"Kanopy",
+"Prime Video",
+"YouTube (free)"
+],
+"tt1670345": [
+"Lionsgate+ Amazon Channel",
+"Netflix"
+],
+"tt1673434": [
+"Netflix"
+],
+"tt1674782": [
+"Netflix"
+],
+"tt1684562": [],
+"tt1690953": [
+"Peacock"
+],
+"tt1691917": [
+"Disney+"
+],
+"tt1700841": [
+"Netflix",
+"Peacock"
+],
+"tt17009710": [
+"Kanopy",
+"Max"
+],
+"tt1702439": [
+"Fandango at Home Free",
+"Fubo",
+"Kanopy",
+"Paramount+"
+],
+"tt17024450": [
+"FXNow",
+"Fubo",
+"Hulu",
+"Max",
+"YouTube TV"
+],
+"tt1704573": [
+"Amazon MX Player",
+"Fawesome",
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MUBI",
+"Peacock",
+"Prime Video",
+"The CW",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt1706593": [],
+"tt1706620": [
+"Fandango at Home Free",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Plex",
+"Tubi"
+],
+"tt1707386": [
+"Max"
+],
+"tt1711425": [
+"Prime Video"
+],
+"tt1723121": [
+"Fubo",
+"Paramount+"
+],
+"tt1726669": [
+"Fubo",
+"Paramount+",
+"Prime Video"
+],
+"tt1727388": [
+"Max"
+],
+"tt17279496": [],
+"tt1731141": [
+"Angel Studios",
+"Howdy Amazon Channel",
+"MovieSphere+ Amazon Channel",
+"Tubi"
+],
+"tt17351924": [
+"Amazon MX Player",
+"Paramount+",
+"Prime Video"
+],
+"tt1735898": [],
+"tt1745960": [
+"Netflix",
+"Paramount+",
+"YouTube TV"
+],
+"tt1748122": [],
+"tt17490712": [
+"Max"
+],
+"tt17526714": [
+"Hulu",
+"MUBI"
+],
+"tt1756855": [],
+"tt1757678": [
+"Disney+"
+],
+"tt1758830": [],
+"tt1764183": [
+"Fandango at Home Free",
+"Fawesome",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Philo",
+"Plex",
+"Prime Video",
+"Tubi",
+"Xumo Play"
+],
+"tt1764234": [
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Plex",
+"The Roku Channel",
+"Tubi"
+],
+"tt1764651": [
+"MovieSphere+ Amazon Channel"
+],
+"tt17663992": [
+"Netflix",
+"Paramount+",
+"Pluto TV"
+],
+"tt1772341": [
+"Disney+"
+],
+"tt1778304": [
+"Fubo",
+"Paramount+",
+"Starz"
+],
+"tt1781769": [
+"Paramount+"
+],
+"tt1790809": [
+"Disney+"
+],
+"tt1790864": [
+"Tubi"
+],
+"tt1790885": [
+"Fandango at Home Free",
+"Sony Pictures Core Amazon Channel"
+],
+"tt1790886": [],
+"tt1798684": [
+"Fawesome",
+"Lionsgate+ Amazon Channel",
+"Prime Video",
+"Starz"
+],
+"tt1798709": [],
+"tt1800241": [],
+"tt1800741": [
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Plex",
+"Tubi"
+],
+"tt1809398": [
+"Wonder Project Amazon Channel"
+],
+"tt1815862": [
+"Prime Video",
+"YouTube (free)"
+],
+"tt1817273": [
+"Fawesome"
+],
+"tt1821549": [
+"Hoopla",
+"Kanopy",
+"MGM+"
+],
+"tt1821694": [
+"Lionsgate+ Amazon Channel",
+"YouTube TV"
+],
+"tt1823664": [
+"Fubo",
+"Netflix"
+],
+"tt1823672": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt1825683": [
+"Disney+"
+],
+"tt18259086": [
+"Fubo",
+"MGM+",
+"Paramount+",
+"Philo",
+"Prime Video"
+],
+"tt18259538": [
+"Paramount+"
+],
+"tt1840309": [
+"MovieSphere+ Amazon Channel",
+"Prime Video"
+],
+"tt1840417": [],
+"tt18412256": [
+"Peacock"
+],
+"tt1843866": [
+"Disney+"
+],
+"tt1850457": [],
+"tt1853728": [
+"Fawesome",
+"Starz",
+"YouTube TV"
+],
+"tt1854564": [
+"Disney+",
+"Max"
+],
+"tt1855199": [
+"Kanopy",
+"Peacock",
+"Shout! Factory TV",
+"Sundance Now",
+"The Roku Channel",
+"Tubi"
+],
+"tt1855325": [],
+"tt1856101": [
+"Prime Video"
+],
+"tt1860353": [],
+"tt1860357": [
+"Prime Video"
+],
+"tt1862079": [
+"Tubi"
+],
+"tt1872181": [
+"Disney+",
+"FXNow",
+"Fubo",
+"YouTube TV"
+],
+"tt1872194": [
+"Max",
+"Prime Video",
+"YouTube"
+],
+"tt1877830": [
+"Max"
+],
+"tt1877832": [
+"Disney+"
+],
+"tt18925334": [],
+"tt1895587": [
+"Fubo",
+"Kanopy",
+"Paramount+",
+"Peacock",
+"Plex",
+"Shout! Factory TV",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt1899353": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt1905041": [
+"Peacock",
+"Philo",
+"Starz"
+],
+"tt1907668": [
+"Fubo",
+"Kanopy",
+"Paramount+",
+"Philo",
+"Starz",
+"YouTube (free)"
+],
+"tt1911644": [
+"Starz"
+],
+"tt1911658": [
+"Peacock"
+],
+"tt1915581": [
+"Fubo",
+"Paramount+",
+"Starz"
+],
+"tt1921064": [
+"Sony Pictures Core Amazon Channel",
+"Starz"
+],
+"tt1922777": [
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Prime Video"
+],
+"tt1924435": [
+"Starz"
+],
+"tt1929263": [
+"Angel Studios",
+"Sony Pictures Core Amazon Channel",
+"YouTube (free)"
+],
+"tt1931533": [
+"Hoopla",
+"Kanopy"
+],
+"tt1935179": [
+"Fawesome",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Outside TV Features Amzon Channel",
+"Tubi"
+],
+"tt1935859": [
+"Disney+"
+],
+"tt1939659": [
+"MGM+",
+"Prime Video"
+],
+"tt19500164": [
+"Netflix"
+],
+"tt1951264": [],
+"tt1951265": [],
+"tt1951266": [
+"The Roku Channel"
+],
+"tt1959490": [
+"Fubo",
+"Kanopy",
+"Paramount+",
+"Prime Video",
+"Tubi"
+],
+"tt19623240": [
+"AMC+",
+"Kanopy",
+"Peacock",
+"Philo",
+"Plex",
+"Prime Video",
+"Shudder",
+"The Roku Channel",
+"Tubi"
+],
+"tt1964418": [
+"Disney+"
+],
+"tt19770238": [
+"JustWatch TV Free",
+"JustWatch TV Plus"
+],
+"tt1979320": [],
+"tt1979376": [
+"Disney+"
+],
+"tt1979388": [
+"Disney+"
+],
+"tt1980209": [
+"Kanopy",
+"Starz",
+"VIX",
+"YouTube TV"
+],
+"tt1981115": [
+"Disney+"
+],
+"tt1981677": [
+"Philo",
+"Starz",
+"YouTube TV"
+],
+"tt19847976": [
+"Netflix"
+],
+"tt1985966": [
+"YouTube (free)"
+],
+"tt19864802": [
+"Hulu"
+],
+"tt1991245": [],
+"tt1996264": [],
+"tt2004420": [
+"Netflix",
+"Starz"
+],
+"tt2015381": [
+"Disney+"
+],
+"tt2017020": [
+"Paramount+"
+],
+"tt2017038": [
+"Fawesome",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Outside TV Features Amzon Channel",
+"Philo",
+"Plex",
+"Pluto TV",
+"Starz",
+"Tubi",
+"YouTube (free)"
+],
+"tt20215234": [
+"Starz"
+],
+"tt20215968": [
+"Netflix"
+],
+"tt20221436": [
+"Netflix"
+],
+"tt2023587": [],
+"tt2024432": [
+"Starz",
+"YouTube (free)"
+],
+"tt2024469": [
+"YouTube (free)"
+],
+"tt2024544": [],
+"tt2042568": [
+"Hoopla",
+"Kanopy",
+"Pluto TV"
+],
+"tt2049403": [
+"Max",
+"YouTube TV"
+],
+"tt2053463": [
+"Kanopy",
+"Plex",
+"Pluto TV",
+"Prime Video",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV",
+"The Roku Channel",
+"Tubi",
+"Xumo Play",
+"YouTube (free)"
+],
+"tt2076822": [
+"FXNow",
+"Fubo",
+"YouTube TV"
+],
+"tt2080374": [],
+"tt2084970": [
+"Hoopla",
+"Howdy Amazon Channel",
+"Lionsgate+ Amazon Channel",
+"Tubi"
+],
+"tt2094766": [
+"Fubo",
+"Paramount+"
+],
+"tt2096673": [
+"Disney+"
+],
+"tt20969586": [
+"Disney+"
+],
+"tt2101441": [
+"Fandango at Home Free",
+"Hoopla",
+"Kanopy",
+"Max",
+"Netflix",
+"Plex",
+"The Roku Channel",
+"Tubi",
+"Xumo Play"
+],
+"tt2103254": [
+"YouTube (free)"
+],
+"tt2103281": [
+"Max"
+],
+"tt2109184": [
+"Fubo",
+"Paramount+",
+"Starz"
+],
+"tt2109248": [
+"Hoopla",
+"Kanopy",
+"Paramount+",
+"Starz",
+"YouTube TV"
+],
+"tt21191806": [
+"Netflix"
+],
+"tt2119532": [
+"Angel Studios",
+"Lionsgate+ Amazon Channel"
+],
+"tt2120120": [
+"Philo",
+"Starz"
+],
+"tt21235248": [
+"FXNow",
+"Fubo",
+"Hulu",
+"YouTube TV"
+],
+"tt2125435": [
+"Max"
+],
+"tt2126355": [
+"YouTube TV"
+],
+"tt21285562": [
+"Hulu"
+],
+"tt21382296": [
+"Netflix"
+],
+"tt2140373": [
+"Disney+"
+],
+"tt2140479": [
+"TBS",
+"TNT",
+"YouTube TV",
+"tru TV"
+],
+"tt21692408": [
+"Prime Video"
+],
+"tt2170439": [],
+"tt2170593": [
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"Tubi"
+],
+"tt2177771": [
+"Prime Video"
+],
+"tt2179136": [],
+"tt2180411": [
+"Disney+"
+],
+"tt21807222": [
+"MovieSphere+ Amazon Channel",
+"Tubi"
+],
+"tt21823606": [
+"Hulu"
+],
+"tt2184339": [],
+"tt21909764": [
+"Prime Video"
+],
+"tt2191701": [
+"FXNow",
+"Fubo",
+"Hulu",
+"Starz",
+"YouTube TV"
+],
+"tt2193215": [],
+"tt2194499": [
+"Netflix"
+],
+"tt22022452": [
+"Disney+"
+],
+"tt2203939": [],
+"tt22048412": [],
+"tt22084616": [],
+"tt2209764": [
+"Howdy Amazon Channel",
+"Plex",
+"The Roku Channel",
+"Tubi"
+],
+"tt2222042": [
+"Fubo",
+"Paramount+"
+],
+"tt2224026": [],
+"tt2226417": [
+"Netflix",
+"YouTube TV"
+],
+"tt2229499": [
+"Fubo",
+"Kanopy",
+"Netflix",
+"Paramount+",
+"Prime Video"
+],
+"tt2234155": [
+"Max"
+],
+"tt22408160": [],
+"tt2243537": [
+"Fubo",
+"Kanopy",
+"Netflix",
+"Peacock",
+"Plex",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV",
+"The Roku Channel"
+],
+"tt2245084": [
+"Disney+"
+],
+"tt2250912": [
+"Disney+",
+"FXNow",
+"Fubo",
+"YouTube TV"
+],
+"tt2262227": [
+"Disney+"
+],
+"tt2267968": [
+"Peacock"
+],
+"tt2267998": [
+"MGM+",
+"Paramount+"
+],
+"tt2268016": [
+"Fubo",
+"Paramount+",
+"Starz"
+],
+"tt22687790": [
+"Tubi"
+],
+"tt2277860": [
+"Disney+"
+],
+"tt2278388": [
+"Hulu"
+],
+"tt2281587": [
+"Disney+"
+],
+"tt2283362": [
+"Hulu",
+"Paramount+",
+"TBS",
+"TNT",
+"YouTube TV",
+"tru TV"
+],
+"tt22898462": [
+"Howdy Amazon Channel",
+"Max"
+],
+"tt2293640": [
+"Peacock"
+],
+"tt2294629": [
+"Disney+"
+],
+"tt2302755": [
+"Amazon MX Player",
+"Fubo",
+"Netflix",
+"Peacock",
+"Plex",
+"Prime Video",
+"Shout! Factory Amazon Channel",
+"Shout! Factory TV",
+"The Roku Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt2305051": [],
+"tt2310332": [
+"Max"
+],
+"tt23137390": [
+"Kanopy",
+"Netflix"
+],
+"tt23137904": [
+"Netflix"
+],
+"tt2316204": [
+"Max"
+],
+"tt2321549": [
+"AMC+",
+"Kanopy",
+"MUBI",
+"Philo",
+"Plex",
+"Shudder",
+"Sundance Now",
+"The Roku Channel",
+"YouTube TV"
+],
+"tt2322441": [
+"Starz"
+],
+"tt23289160": [
+"Netflix"
+],
+"tt2333784": [
+"MovieSphere+ Amazon Channel"
+],
+"tt2334649": [
+"MovieSphere+ Amazon Channel",
+"Starz"
+],
+"tt2334873": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt2334879": [
+"Netflix",
+"Starz",
+"YouTube TV"
+],
+"tt2345759": [
+"Max",
+"Netflix"
+],
+"tt23468450": [
+"Kanopy",
+"Netflix"
+],
+"tt23561236": [
+"Prime Video"
+],
+"tt2357291": [
+"Disney+",
+"FXNow",
+"Fubo"
+],
+"tt2361509": [
+"Fubo",
+"Paramount+",
+"YouTube (free)"
+],
+"tt2369135": [
+"Hoopla"
+],
+"tt2379713": [
+"Peacock",
+"Prime Video"
+],
+"tt2381111": [],
+"tt2381249": [
+"Kanopy",
+"Paramount+",
+"Pluto TV"
+],
+"tt2381991": [
+"Netflix"
+],
+"tt2382320": [
+"Peacock",
+"Prime Video"
+],
+"tt2386490": [
+"Peacock"
+],
+"tt2387559": [
+"Netflix"
+],
+"tt2388715": [
+"Kanopy",
+"Netflix",
+"Prime Video"
+],
+"tt2390361": [
+"Max"
+],
+"tt2395427": [
+"Disney+",
+"Philo",
+"Starz"
+],
+"tt2397461": [
+"Paramount+"
+],
+"tt2404311": [
+"Kanopy",
+"Netflix",
+"Paramount+",
+"Prime Video",
+"YouTube (free)"
+],
+"tt2404463": [
+"Netflix"
+],
+"tt2406566": [
+"Max",
+"Philo",
+"Starz"
+],
+"tt2431286": [
+"BritBox",
+"Fandango at Home Free",
+"Fawesome",
+"Hoopla",
+"Kanopy",
+"Lionsgate+ Amazon Channel",
+"The CW",
+"Tubi",
+"YouTube (free)"
+],
+"tt2446042": [],
+"tt2446980": [
+"Starz"
+],
+"tt2452042": [
+"Netflix",
+"The Roku Channel"
+],
+"tt2463208": [
+"Netflix"
+],
+"tt2510894": [
+"Peacock"
+],
+"tt2527336": [
+"Disney+"
+],
+"tt2543164": [
+"Fandango at Home Free",
+"Hoopla",
+"Kanopy",
+"Paramount+"
+],
+"tt2554274": [
+"Netflix"
+],
+"tt2557490": [],
+"tt2561572": [
+"YouTube TV"
+],
+"tt2562232": [
+"Max"
+],
+"tt2567026": [
+"Disney+",
+"Pluto TV"
+],
+"tt2582782": [
+"Max"
+],
+"tt2582802": [
+"Netflix"
+],
+"tt2582846": [
+"Disney+"
+],
+"tt2592614": [
+"Netflix"
+],
+"tt26047818": [
+"FXNow",
+"Fubo",
+"Hulu",
+"Max",
+"YouTube TV"
+],
+"tt26342662": [
+"Peacock"
+],
+"tt2637276": [
+"Peacock",
+"Philo",
+"Starz"
+],
+"tt26443597": [
+"Disney+"
+],
+"tt26443616": [
+"Disney+"
+],
+"tt26446278": [
+"Fubo",
+"Hoopla",
+"Kanopy",
+"MGM+",
+"Philo"
+],
+"tt26581740": [
+"Howdy Amazon Channel",
+"Max"
+],
+"tt2660888": [
+"Kanopy",
+"Paramount+"
+],
+"tt26657236": [
+"Max"
+],
+"tt2671706": [
+"Fubo",
+"Kanopy",
+"Paramount+",
+"The Roku Channel",
+"YouTube (free)"
+],
+"tt26736843": [
+"Max"
+],
+"tt26743210": [
+"Peacock"
+],
+"tt26753003": [
+"Max"
+],
+"tt2692250": [
+"Disney+",
+"FXNow",
+"Fubo",
+"Hulu"
+],
+"tt27047903": [
+"Prime Video"
+],
+"tt2709768": [
+"Paramount+",
+"Tubi"
+],
+"tt2713180": [
+"Netflix"
+],
+"tt27165187": [
+"Max"
+],
+"tt2719848": [
+"History Vault"
+],
+"tt27403986": [
+"Max"
+],
+"tt27419466": [
+"Disney+"
+],
+"tt27489557": [],
+"tt27503384": [
+"Kanopy"
+],
+"tt27534307": [
+"Starz"
+],
+"tt27543632": [
+"Max",
+"Starz"
+],
+"tt27613895": [
+"Netflix"
+],
+"tt27681354": [
+"Philo",
+"Starz"
+],
+"tt2771200": [
+"Disney+"
+],
+"tt27714581": [
+"Hulu",
+"Kanopy"
+],
+"tt27714946": [
+"Hulu",
+"Kanopy"
+],
+"tt27847051": [
+"Hulu",
+"Kanopy"
+],
+"tt2788710": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt2788732": [
+"Disney+"
+],
+"tt27911000": [
+"Hoopla",
+"Peacock",
+"Prime Video",
+"Screambox Amazon Channel",
+"Tubi"
+],
+"tt28015403": [
+"Max"
+],
+"tt2802144": [
+"Fandango at Home Free",
+"Hulu"
+],
+"tt2820852": [
+"Peacock",
+"Philo",
+"Starz"
+],
+"tt2848292": [
+"Philo",
+"Starz",
+"YouTube TV"
+],
+"tt2850386": [
+"Fubo"
+],
+"tt28607951": [
+"Hulu",
+"Kanopy"
+],
+"tt28650488": [
+"Netflix"
+],
+"tt2872718": [
+"Kanopy",
+"Peacock",
+"Shout! Factory Amazon Channel",
+"Sundance Now",
+"The Roku Channel"
+],
+"tt2872732": [
+"Philo",
+"Starz"
+],
+"tt2883512": [
+"Fubo",
+"Kanopy",
+"Plex",
+"Shout! Factory Amazon Channel",
+"YouTube (free)"
+],
+"tt28996126": [
+"Netflix"
+],
+"tt2906216": [
+"Netflix",
+"Paramount+"
+],
+"tt2908446": [
+"MovieSphere+ Amazon Channel"
+],
+"tt2911666": [
+"Fubo",
+"Lionsgate+ Amazon Channel",
+"Peacock",
+"Tubi",
+"YouTube TV"
+],
+"tt29268110": [
+"MGM+",
+"Netflix",
+"Paramount+",
+"Prime Video"
+],
+"tt29344903": [
+"AMC+",
+"Hulu",
+"Kanopy",
+"Philo",
+"Shudder"
+],
+"tt29355505": [
+"Disney+"
+],
+"tt2948356": [
+"Disney+"
+],
+"tt2948372": [
+"Disney+",
+"Fubo"
+],
+"tt2953050": [
+"Disney+"
+],
+"tt29567915": [
+"Netflix"
+],
+"tt29603959": [
+"Fubo",
+"MGM+",
+"Paramount+",
+"Philo",
+"Prime Video"
+],
+"tt29623480": [
+"Prime Video"
+],
+"tt29644189": [
+"Netflix"
+],
+"tt2975578": [],
+"tt2975590": [
+"Max"
+],
+"tt29768334": [
+"Netflix"
+],
+"tt2980516": [],
+"tt30017619": [
+"Netflix"
+],
+"tt30057084": [
+"Fandango at Home Free",
+"Hulu",
+"Kanopy",
+"Plex",
+"The Roku Channel",
+"Tubi"
+],
+"tt30144839": [
+"Howdy Amazon Channel",
+"Max",
+"Prime Video"
+],
+"tt30253473": [
+"Max"
+],
+"tt30274401": [
+"Netflix"
+],
+"tt3040964": [
+"Disney+",
+"Xumo Play"
+],
+"tt3065204": [
+"Max"
+],
+"tt3076658": [
+"Max",
+"Prime Video"
+],
+"tt3079380": [
+"Starz"
+],
+"tt30825738": [
+"Disney+"
+],
+"tt3083016": [
+"Netflix"
+],
+"tt30840798": [
+"Peacock"
+],
+"tt30955489": [
+"Netflix"
+],
+"tt30988739": [
+"Hulu"
+],
+"tt31036941": [
+"Netflix"
+],
+"tt31050594": [
+"Fubo",
+"MGM+",
+"Philo",
+"Prime Video"
+],
+"tt3110958": [
+"Lionsgate+ Amazon Channel",
+"Netflix",
+"Starz"
+],
+"tt3111426": [
+"Netflix"
+],
+"tt31170389": [
+"Max"
+],
+"tt31184028": [
+"Hulu",
+"Kanopy"
+],
+"tt31193180": [
+"Max"
+],
+"tt31227572": [
+"Hulu"
+],
+"tt31434030": [
+"Paramount+"
+],
+"tt31434639": [
+"Max"
+],
+"tt3152592": [
+"Max"
+],
+"tt3152624": [],
+"tt3170832": [
+"Max"
+],
+"tt3183660": [
+"Max",
+"YouTube TV"
+],
+"tt32093575": [
+"Paramount+"
+],
+"tt32141377": [
+"Netflix"
+],
+"tt32246771": [
+"Max"
+],
+"tt32268156": [
+"Netflix"
+],
+"tt3228774": [
+"Disney+"
+],
+"tt32357218": [
+"Prime Video",
+"Starz"
+],
+"tt3235888": [
+"Amazon MX Player",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Philo",
+"Pluto TV",
+"Prime Video",
+"YouTube TV"
+],
+"tt32376165": [
+"Netflix"
+],
+"tt32430579": [
+"Prime Video"
+],
+"tt32565993": [
+"Prime Video"
+],
+"tt32612507": [
+"Max",
+"Prime Video"
+],
+"tt3263904": [],
+"tt32642706": [
+"Netflix"
+],
+"tt32890033": [
+"Peacock"
+],
+"tt32897959": [
+"Max",
+"Prime Video"
+],
+"tt3291150": [
+"MovieSphere+ Amazon Channel"
+],
+"tt32916440": [
+"Max"
+],
+"tt33071426": [
+"Max"
+],
+"tt3315342": [
+"Disney+"
+],
+"tt3322940": [
+"Max"
+],
+"tt33244668": [
+"Netflix"
+],
+"tt3332064": [
+"Max"
+],
+"tt3359350": [
+"Hulu",
+"Prime Video"
+],
+"tt33612209": [
+"Disney+",
+"Hulu"
+],
+"tt3371366": [
+"Fubo",
+"MGM+",
+"Philo",
+"Prime Video"
+],
+"tt33764258": [],
+"tt3385516": [
+"Disney+"
+],
+"tt33978029": [
+"Hulu"
+],
+"tt3397884": [
+"Max"
+],
+"tt3402138": [
+"Fubo",
+"MGM+",
+"Paramount+",
+"Philo",
+"Prime Video"
+],
+"tt3410834": [
+"MovieSphere+ Amazon Channel"
+],
+"tt3420504": [
+"Apple TV",
+"Apple TV Amazon Channel"
+],
+"tt3450958": [
+"Hulu",
+"Max"
+],
+"tt3460252": [
+"MovieSphere+ Amazon Channel"
+],
+"tt3464902": [
+"Max"
+],
+"tt3469046": [
+"Fubo",
+"Netflix"
+],
+"tt3470600": [
+"Netflix",
+"Peacock"
+],
+"tt3480822": [
+"Disney+"
+],
+"tt3488710": [
+"Sony Pictures Core Amazon Channel",
+"Tubi",
+"YouTube (free)"
+],
+"tt34890576": [],
+"tt3498820": [
+"Disney+"
+],
+"tt3501632": [
+"Disney+"
+],
+"tt3521164": [
+"Disney+"
+],
+"tt35538033": [],
+"tt3554046": [
+"Max"
+],
+"tt3566834": [
+"Max",
+"Peacock"
+],
+"tt3581652": [
+"Disney+",
+"FXNow",
+"Fubo",
+"YouTube TV"
+],
+"tt3631112": [
+"Starz"
+],
+"tt3659388": [
+"Hulu",
+"Tubi",
+"YouTube TV"
+],
+"tt3682448": [
+"Paramount+"
+],
+"tt3691740": [
+"Disney+"
+],
+"tt3704428": [
+"VIX",
+"ViX Premium Amazon Channel"
+],
+"tt37287335": [
+"Netflix"
+],
+"tt3731562": [
+"TBS",
+"TNT",
+"Tubi",
+"YouTube TV",
+"tru TV"
+],
+"tt3741834": [
+"Netflix"
+],
+"tt3778644": [
+"Disney+"
+],
+"tt3783958": [],
+"tt3794354": [
+"Fubo",
+"Kanopy",
+"Paramount+",
+"Philo"
+],
+"tt3799694": [
+"Apple TV",
+"Apple TV Amazon Channel"
+],
+"tt3811906": [],
+"tt3890160": [
+"Fubo",
+"Paramount+"
+],
+"tt3896198": [
+"Disney+"
+],
+"tt3915174": [
+"Netflix"
+],
+"tt3949660": [
+"Hoopla",
+"Paramount+"
+],
+"tt4034228": [
+"Amazon MX Player",
+"Prime Video"
+],
+"tt4046784": [],
+"tt4116284": [
+"Max"
+],
+"tt4123432": [
+"Max"
+],
+"tt4154664": [
+"Disney+"
+],
+"tt4154756": [
+"Disney+",
+"FXNow",
+"Fubo"
+],
+"tt4154796": [
+"Disney+",
+"FXNow",
+"Fubo"
+],
+"tt4160708": [
+"Sony Pictures Core Amazon Channel"
+],
+"tt4178092": [
+"Criterion Channel",
+"Darkroom",
+"Fawesome",
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"Lionsgate+ Amazon Channel"
+],
+"tt4196776": [
+"Netflix",
+"YouTube TV"
+],
+"tt4216984": [
+"Hulu"
+],
+"tt4244994": [
+"FXNow",
+"Fubo",
+"Hulu",
+"YouTube TV"
+],
+"tt4425200": [
+"Fubo",
+"Lionsgate+ Amazon Channel",
+"Max",
+"Peacock",
+"Tubi",
+"YouTube TV"
+],
+"tt4438848": [
+"Netflix",
+"Starz"
+],
+"tt4495098": [
+"Fubo",
+"Hulu",
+"Max",
+"YouTube TV"
+],
+"tt4513678": [
+"FXNow",
+"Fubo",
+"Hulu",
+"Starz",
+"YouTube TV"
+],
+"tt4566758": [
+"Disney+"
+],
+"tt4589218": [
+"Peacock",
+"YouTube TV"
+],
+"tt4593060": [
+"Disney+"
+],
+"tt4614584": [
+"Netflix"
+],
+"tt4627382": [
+"Fubo",
+"MGM+",
+"Paramount+",
+"Philo",
+"Prime Video"
+],
+"tt4630562": [
+"Netflix",
+"Peacock",
+"YouTube TV"
+],
+"tt4649466": [
+"Hulu",
+"Max"
+],
+"tt4651520": [
+"Tubi"
+],
+"tt4682266": [
+"Disney+",
+"FXNow",
+"Fubo",
+"YouTube TV"
+],
+"tt4712810": [
+"Prime Video",
+"Starz"
+],
+"tt4772188": [
+"Criterion Channel"
+],
+"tt4823776": [
+"Paramount+"
+],
+"tt4846340": [
+"Max"
+],
+"tt4873118": [
+"Prime Video",
+"The Roku Channel",
+"YouTube (free)"
+],
+"tt4881806": [
+"Max",
+"YouTube TV"
+],
+"tt4900148": [
+"Disney+"
+],
+"tt4916630": [],
+"tt4919268": [
+"Fubo",
+"Hulu",
+"YouTube TV"
+],
+"tt4972582": [
+"Netflix"
+],
+"tt4975722": [
+"Netflix",
+"YouTube (free)"
+],
+"tt4978420": [
+"Fubo",
+"Hulu",
+"Starz",
+"Tubi",
+"YouTube TV"
+],
+"tt4998632": [
+"Peacock"
+],
+"tt5013056": [
+"Fubo",
+"Paramount+"
+],
+"tt5034838": [
+"TBS",
+"TNT",
+"tru TV"
+],
+"tt5040012": [
+"Hulu"
+],
+"tt5052448": [
+"YouTube TV"
+],
+"tt5073642": [
+"AMC+",
+"Hoopla",
+"Philo",
+"Plex",
+"Shudder",
+"The Roku Channel"
+],
+"tt5090568": [
+"Paramount+"
+],
+"tt5108870": [
+"Disney+",
+"FXNow",
+"Fubo",
+"YouTube TV"
+],
+"tt5109280": [
+"Disney+"
+],
+"tt5113044": [
+"Netflix"
+],
+"tt5177120": [
+"Netflix",
+"YouTube TV"
+],
+"tt5433138": [
+"Peacock",
+"YouTube TV"
+],
+"tt5433140": [
+"Fandango at Home Free",
+"Peacock",
+"YouTube TV"
+],
+"tt5462602": [
+"Prime Video"
+],
+"tt5463162": [
+"Disney+",
+"Max"
+],
+"tt5500218": [
+"Amazon MX Player",
+"Prime Video"
+],
+"tt5537002": [
+"Apple TV",
+"Apple TV Amazon Channel"
+],
+"tt5580390": [
+"Max"
+],
+"tt5672290": [
+"Hulu"
+],
+"tt5774060": [
+"FXNow",
+"Fubo",
+"Prime Video",
+"YouTube TV"
+],
+"tt5779228": [
+"Hulu"
+],
+"tt5834426": [
+"MovieSphere+ Amazon Channel"
+],
+"tt5884796": [
+"Fandango at Home Free",
+"Lionsgate+ Amazon Channel",
+"MovieSphere+ Amazon Channel",
+"Peacock",
+"YouTube TV"
+],
+"tt5950044": [
+"Max",
+"Prime Video"
+],
+"tt5971474": [
+"Disney+"
+],
+"tt6105098": [
+"Disney+"
+],
+"tt6111574": [
+"Netflix"
+],
+"tt6139732": [
+"Disney+"
+],
+"tt6146586": [
+"Fubo",
+"Lionsgate+ Amazon Channel",
+"Peacock",
+"YouTube TV"
+],
+"tt6166392": [
+"Max",
+"Prime Video",
+"YouTube TV"
+],
+"tt6208148": [
+"Disney+"
+],
+"tt6246322": [
+"FXNow",
+"Fubo",
+"Hulu",
+"YouTube TV"
+],
+"tt6263850": [
+"Disney+",
+"Fubo"
+],
+"tt6264654": [
+"Disney+",
+"FXNow",
+"Fubo",
+"YouTube TV"
+],
+"tt6320628": [
+"Disney+",
+"FXNow",
+"Fubo",
+"YouTube TV"
+],
+"tt6334354": [
+"Max",
+"YouTube TV"
+],
+"tt6443346": [
+"Max",
+"YouTube TV"
+],
+"tt6467266": [
+"Amazon MX Player",
+"Prime Video"
+],
+"tt6475714": [
+"Fubo",
+"Hulu",
+"YouTube TV"
+],
+"tt6495056": [
+"Fandango at Home Free",
+"Peacock",
+"Prime Video"
+],
+"tt6566576": [
+"Netflix"
+],
+"tt6587640": [],
+"tt6604188": [
+"Disney+"
+],
+"tt6654210": [
+"Hoopla",
+"Prime Video"
+],
+"tt6673612": [
+"Amazon MX Player",
+"Prime Video"
+],
+"tt6710474": [],
+"tt6718170": [
+"Fandango at Home Free",
+"Peacock"
+],
+"tt6723592": [
+"VIX"
+],
+"tt6791350": [
+"Disney+"
+],
+"tt6802400": [
+"Amazon MX Player",
+"Prime Video",
+"TBS",
+"TNT",
+"tru TV"
+],
+"tt6841122": [
+"AMC+",
+"Acorn TV",
+"Kanopy",
+"Philo",
+"Sundance Now"
+],
+"tt6856242": [
+"Peacock",
+"YouTube TV"
+],
+"tt6902676": [
+"Fawesome",
+"Howdy Amazon Channel",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Peacock",
+"Philo",
+"The CW",
+"The Roku Channel"
+],
+"tt6920084": [
+"FXNow",
+"Fubo",
+"Hulu",
+"Starz",
+"YouTube TV"
+],
+"tt6932874": [
+"Paramount+"
+],
+"tt7068946": [
+"Amazon MX Player",
+"Prime Video"
+],
+"tt7069210": [
+"Max"
+],
+"tt7097896": [
+"Disney+",
+"FXNow",
+"Fubo",
+"Starz",
+"YouTube TV"
+],
+"tt7126948": [
+"Max",
+"TBS",
+"TNT",
+"YouTube TV",
+"tru TV"
+],
+"tt7131622": [
+"Fubo",
+"MGM+",
+"Netflix",
+"Philo",
+"Tubi"
+],
+"tt7134096": [
+"Starz"
+],
+"tt7144666": [
+"Netflix"
+],
+"tt7146812": [
+"Disney+"
+],
+"tt7160372": [],
+"tt7181546": [
+"Max",
+"Starz"
+],
+"tt7214954": [
+"Apple TV",
+"Apple TV Amazon Channel"
+],
+"tt7286456": [
+"Max"
+],
+"tt7322224": [
+"Kanopy",
+"Netflix"
+],
+"tt7395114": [
+"Netflix"
+],
+"tt7405458": [
+"Fubo",
+"Hulu",
+"YouTube TV"
+],
+"tt7504726": [
+"Disney+",
+"Fubo"
+],
+"tt7504818": [
+"Disney+",
+"FXNow",
+"Fubo"
+],
+"tt7510222": [
+"Prime Video"
+],
+"tt7526136": [],
+"tt7556122": [
+"Netflix"
+],
+"tt7599146": [
+"Angel Studios",
+"Prime Video"
+],
+"tt7657566": [
+"FXNow",
+"Fubo",
+"YouTube TV"
+],
+"tt7703924": [
+"Prime Video"
+],
+"tt7713068": [
+"Max",
+"TBS",
+"TNT",
+"YouTube TV",
+"tru TV"
+],
+"tt7737786": [
+"Max"
+],
+"tt7740496": [
+"FXNow",
+"Fubo",
+"Hulu",
+"YouTube TV"
+],
+"tt7766378": [
+"Netflix"
+],
+"tt7772582": [
+"Amazon MX Player",
+"Prime Video"
+],
+"tt7846844": [
+"Netflix"
+],
+"tt7888964": [
+"Peacock",
+"YouTube TV"
+],
+"tt7975244": [
+"Hulu",
+"TBS",
+"TNT",
+"YouTube TV",
+"tru TV"
+],
+"tt7979580": [
+"Netflix"
+],
+"tt7985704": [
+"Lionsgate+ Amazon Channel"
+],
+"tt7991608": [
+"Netflix"
+],
+"tt8036976": [
+"Hulu"
+],
+"tt8041270": [
+"Netflix",
+"YouTube TV"
+],
+"tt8093700": [
+"FXNow",
+"Fubo",
+"Hulu",
+"YouTube TV"
+],
+"tt8097030": [
+"Disney+"
+],
+"tt8115900": [
+"Netflix"
+],
+"tt8178634": [
+"Netflix"
+],
+"tt8244784": [
+"Amazon MX Player",
+"Cineverse",
+"Prime Video",
+"The Roku Channel"
+],
+"tt8272064": [
+"Netflix",
+"YouTube TV"
+],
+"tt8332922": [
+"Paramount+"
+],
+"tt8367814": [
+"Netflix"
+],
+"tt8368406": [
+"Hoopla",
+"Howdy Amazon Channel",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"Tubi"
+],
+"tt8385148": [
+"Max"
+],
+"tt8399664": [
+"AMC+",
+"Kanopy",
+"Philo",
+"Sundance Now"
+],
+"tt8430598": [
+"Kanopy",
+"Tubi"
+],
+"tt8579674": [
+"Netflix"
+],
+"tt8589698": [
+"Paramount+"
+],
+"tt8721424": [
+"Netflix"
+],
+"tt8760708": [
+"Netflix",
+"YouTube TV"
+],
+"tt8790086": [
+"Disney+",
+"Fubo"
+],
+"tt8814476": [
+"Max"
+],
+"tt8816194": [
+"Fandango at Home Free",
+"Hoopla",
+"Kanopy",
+"MovieSphere+ Amazon Channel",
+"The CW",
+"The Roku Channel",
+"Tubi"
+],
+"tt8847712": [
+"FXNow",
+"Fubo",
+"YouTube TV"
+],
+"tt8864596": [
+"MGM+",
+"Netflix",
+"Paramount+",
+"Prime Video"
+],
+"tt8912936": [
+"Max"
+],
+"tt8936646": [
+"Netflix"
+],
+"tt8946378": [
+"Lionsgate+ Amazon Channel"
+],
+"tt8949056": [
+"Kanopy",
+"Prime Video",
+"The Roku Channel"
+],
+"tt8999762": [
+"Fandango at Home Free",
+"Hoopla",
+"Kanopy",
+"Max",
+"Plex",
+"The Roku Channel",
+"Tubi",
+"Xumo Play"
+],
+"tt9016016": [
+"Cineverse",
+"Cineverse Amazon Channel",
+"Fandor Amazon Channel",
+"Fawesome",
+"Kanopy"
+],
+"tt9032400": [
+"Disney+"
+],
+"tt9072352": [
+"AMC+",
+"Fubo",
+"IFC Films Unlimited Apple TV channel",
+"Kanopy",
+"Philo",
+"Plex",
+"Shudder",
+"Sundance Now"
+],
+"tt9114286": [
+"Disney+"
+],
+"tt9150192": [
+"Fubo",
+"MGM+",
+"Philo",
+"Prime Video"
+],
+"tt9214772": [
+"Fandango at Home Free",
+"Peacock"
+],
+"tt9214832": [
+"Amazon MX Player",
+"Prime Video"
+],
+"tt9218128": [
+"MGM+",
+"Netflix",
+"Paramount+"
+],
+"tt9224104": [
+"Hulu",
+"Max",
+"TBS",
+"TNT",
+"YouTube TV",
+"tru TV"
+],
+"tt9243804": [
+"Fandango at Home Free",
+"Hoopla",
+"Kanopy",
+"Plex",
+"The Roku Channel",
+"Tubi",
+"Xumo Play"
+],
+"tt9308382": [
+"Amazon MX Player",
+"Prime Video"
+],
+"tt9358120": [
+"Cineverse",
+"Cineverse Amazon Channel",
+"Fandor Amazon Channel",
+"Fawesome",
+"Kanopy",
+"Night Flight Plus",
+"OVID",
+"Plex"
+],
+"tt9362722": [
+"Disney+",
+"FXNow",
+"Fubo",
+"Max",
+"Prime Video"
+],
+"tt9362930": [
+"Max",
+"TBS",
+"TNT",
+"YouTube TV",
+"tru TV"
+],
+"tt9376612": [
+"Disney+"
+],
+"tt9411972": [
+"FXNow",
+"Fubo",
+"Hulu",
+"YouTube TV"
+],
+"tt9419056": [
+"Fubo",
+"Hulu",
+"YouTube TV"
+],
+"tt9419884": [
+"Disney+",
+"YouTube TV"
+],
+"tt9421570": [
+"Netflix"
+],
+"tt9466114": [
+"Paramount+",
+"Prime Video"
+],
+"tt9484998": [
+"Hulu"
+],
+"tt9603208": [
+"Fubo",
+"MGM+",
+"Paramount+",
+"Philo",
+"Prime Video"
+],
+"tt9603212": [
+"Paramount+"
+],
+"tt9619824": [
+"Max"
+],
+"tt9620288": [],
+"tt9620292": [
+"Peacock",
+"YouTube TV"
+],
+"tt9639470": [
+"Peacock",
+"YouTube TV"
+],
+"tt9663764": [
+"Max",
+"YouTube TV"
+],
+"tt9686708": [
+"Amazon MX Player",
+"Prime Video"
+],
+"tt9701940": [
+"Netflix"
+],
+"tt9764362": [
+"FXNow",
+"Fubo",
+"Netflix",
+"YouTube TV"
+],
+"tt9770150": [],
+"tt9777666": [
+"Amazon MX Player",
+"Prime Video"
+],
+"tt9784456": [
+"Netflix"
+],
+"tt9844522": [
+"Sony Pictures Core Amazon Channel",
+"YouTube TV"
+],
+"tt9848626": [
+"Amazon MX Player",
+"Prime Video"
+]
+}
+}

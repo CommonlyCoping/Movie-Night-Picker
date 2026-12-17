@@ -24,6 +24,7 @@
      desc:        string   one- or two-sentence premise, spoiler-light
      popularity:  number   0-1, percentile within the film's own decade
      imdb:        string   IMDb id (tt...)
+     stream:      string[] US services where it's included or free (optional; [] = rent/buy only)
    }
    ========================================================================= */
 (function () {

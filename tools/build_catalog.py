@@ -15,6 +15,9 @@
   tools/cache/tmdb_recent.json      from tools/fetch_tmdb_recent.py (details, needs a TMDB token)
   These films have no audience score (Wikidata doesn't carry it) and no Bechdel
   result (bechdeltest.com closed its API after early 2021): both are null.
+
+Streaming (optional): tools/cache/providers_us.json from tools/fetch_providers.py adds
+each film's US services as `stream` and writes catalog-info.json with the date.
 """
 import csv, html, json, math, re, sys, unicodedata, urllib.request
 from collections import defaultdict
@@ -190,6 +193,20 @@ if wd_path.exists() and tm_path.exists():
     percentile(sorted(pool2020s, key=lambda m: -m["_pop"]))
 else:
     print("no 2021-2026 films: run fetch_wikidata_recent.py and fetch_tmdb_recent.py first", file=sys.stderr)
+
+# ---------------- streaming availability (optional) ----------------
+sys.path.insert(0, str(HERE))
+from services import canon  # noqa: E402
+prov_path = HERE / "cache" / "providers_us.json"
+if prov_path.exists():
+    prov = json.loads(prov_path.read_text())
+    for m in films:
+        m["stream"] = sorted({canon(s) for s in prov["films"].get(m["imdb"], [])})  # [] = rent/buy only
+    (OUT.parent / "catalog-info.json").write_text(json.dumps(
+        {"streamingAsOf": prov["asOf"], "streamingCountry": prov["country"]}) + "\n")
+    print(f"streaming: {sum(1 for m in films if m['stream'])} of {len(films)} films on a service, as of {prov['asOf']}", file=sys.stderr)
+else:
+    print("no streaming data: run fetch_providers.py first", file=sys.stderr)
 
 for m in films:
     m.pop("_pop", None)

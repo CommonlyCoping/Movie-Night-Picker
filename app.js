@@ -21,12 +21,17 @@ const sample = () => [
     minCritics: 70, bechdel: 3, maxRuntime: 140, lean: "crowd" }),
 ];
 
-let movies = [], state, pick = null, shownThisRound = [];
+let movies = [], state, pick = null, shownThisRound = [], info = {}, showAllServices = false;
+// Shown first, in this order: the big subscriptions, then the main free services. The rest sit under "More services".
+const SVC_MAIN = ["Netflix", "Prime Video", "Max", "Disney+", "Hulu", "Peacock", "Paramount+", "Apple TV",
+  "Tubi", "Pluto TV", "The Roku Channel", "YouTube (free)", "Kanopy", "Hoopla", "Plex"];
 
 function loadState(data) {
   const s = readState(data);
   // Drop decades the catalog no longer covers (the 1930s were removed).
   for (const p of s.people) p.decades = (p.decades || []).filter((d) => DECADES.includes(d));
+  // Streaming services are one shared list for the household (added after launch).
+  s.services = Array.isArray(s.services) ? s.services : [];
   return s;
 }
 function readState(data) {
@@ -55,6 +60,7 @@ function limits() {
   return {
     critics: { v: c.minCritics, by: c.name }, audience: { v: a.minAudience, by: a.name }, bechdel: { v: b.bechdel, by: b.name },
     runtime: { v: r.maxRuntime, by: r.name }, rating: rt ? { v: rt.maxRating, by: rt.name } : null, vetoes,
+    services: state.services,
   };
 }
 
@@ -66,6 +72,8 @@ function checks(L) {
     runtime: (m) => L.runtime.v >= RUN_ANY || m.runtime <= L.runtime.v,
     rating: (m) => !L.rating || RANK[m.rating] <= RANK[L.rating.v],
     genres: (m) => !m.genres.some((g) => L.vetoes[g]),
+    // A film must be on at least one ticked service (none ticked = no limit).
+    stream: (m) => !L.services.length || (m.stream || []).some((s) => L.services.includes(s)),
   };
 }
 
@@ -162,6 +170,13 @@ function readyHTML(n) {
     </aside>`;
 }
 
+function streamLine(m) {
+  if (!m.stream) return "";
+  if (!m.stream.length) return `<p class="kicker">Not included with any subscription or free service right now: rent or buy</p>`;
+  const mine = state.services;
+  return `<p class="stream"><span class="kicker">Streaming on</span> ${m.stream.map((s) => mine.includes(s) ? `<b>${esc(s)}</b>` : esc(s)).join(" · ")}</p>`;
+}
+
 function renderShow(anim) {
   const { scored, L, C } = rank();
   const cur = scored.find((x) => x.m.id === pick);
@@ -188,6 +203,7 @@ function renderShow(anim) {
           ${m.desc ? `<p class="desc">${esc(m.desc)}</p>` : ""}
           ${m.cast.length ? `<p class="kicker">With ${esc(m.cast.join(", "))}</p>` : ""}
           <div class="tags">${m.genres.map((g) => `<span class="tag">${esc(g)}</span>`).join("")}</div>
+          ${streamLine(m)}
           <div class="scores">
             ${[["Critics", m.critics], ["Audience", m.audience]].map(([k, v]) => `<div class="score"><span class="kicker">${k}</span>
               <span class="n">${v == null ? "n/a" : v + "%"}</span><span class="bar"><i style="width:${v ?? 0}%"></i></span></div>`).join("")}
@@ -221,7 +237,7 @@ function blocker(L, C) {
   const seen = new Set(state.seen), names = {
     critics: `critics ≥ ${L.critics.v}% (${L.critics.by})`, audience: `audience ≥ ${L.audience.v}% (${L.audience.by})`,
     runtime: `runtime ≤ ${L.runtime.v} min (${L.runtime.by})`,
-    rating: L.rating ? `rated ${L.rating.v} or tamer (${L.rating.by})` : "", genres: "ruled-out genres" };
+    rating: L.rating ? `rated ${L.rating.v} or tamer (${L.rating.by})` : "", genres: "ruled-out genres", stream: "your streaming services" };
   let best = null;
   for (const k of Object.keys(C)) {
     const n = movies.filter((m) => !seen.has(m.id) && Object.entries(C).every(([j, f]) => j === k || f(m))).length;
@@ -239,6 +255,7 @@ function renderPool() {
   if (L.runtime.v < RUN_ANY) rules.push(`≤ ${L.runtime.v} min · ${L.runtime.by}`);
   if (L.rating) rules.push(`${L.rating.v} or tamer · ${L.rating.by}`);
   for (const [g, who] of Object.entries(L.vetoes)) rules.push(`No ${g} · ${who.join(", ")}`);
+  if (L.services.length) rules.push(`On ${L.services.join(" or ")}`);
   const prefs = state.people.filter((p) => p.bechdel).map((p) => `${p.name || "Someone"} prefers Bechdel: ${BECH[p.bechdel].toLowerCase()}`);
   const hint = pool.length < 15 ? blocker(L, C) : "";
   $("pool").innerHTML = `<span class="n">${pool.length}</span><span>of ${movies.filter((m) => !state.seen.includes(m.id)).length} films clear everyone's dealbreakers</span>
@@ -278,6 +295,25 @@ function personHTML(p, i) {
   </div>`;
 }
 
+// Household streaming services: chips for every service in the catalog, biggest first.
+function renderServices() {
+  const host = $("svc");
+  if (!movies.some((m) => m.stream)) { host.hidden = true; return; }
+  const count = {};
+  for (const m of movies) for (const s of m.stream || []) count[s] = (count[s] || 0) + 1;
+  const main = SVC_MAIN.filter((s) => count[s]);
+  const rest = Object.keys(count).filter((s) => !main.includes(s)).sort((a, b) => count[b] - count[a]);
+  // Always show ticked services, even ones that would sit under "More services".
+  const shown = [...main, ...rest.filter((s) => showAllServices || state.services.includes(s))];
+  const asOf = info.streamingAsOf ? new Date(info.streamingAsOf + "T12:00:00").toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" }) : "";
+  host.hidden = false;
+  host.innerHTML = `<div class="sechead2"><h3>Our streaming services</h3>
+      ${state.services.length ? `<button class="linkbtn" id="svcclear">Clear</button>` : ""}</div>
+    <p class="small">Tick what your household has: every pick will be on at least one. Leave all unticked to include every film. Counts films included with the subscription or free with ads${asOf ? `, US, as of ${esc(asOf)}` : ""}.</p>
+    <div class="chips">${shown.map((s) => `<button class="chip" data-svc="${esc(s)}" aria-pressed="${state.services.includes(s)}">${esc(s)} <span class="c">${count[s]}</span></button>`).join("")}
+      ${rest.length ? `<button class="chip more" id="svcmore">${showAllServices ? "Fewer services" : `More services (${rest.length})`}</button>` : ""}</div>`;
+}
+
 function renderPeople() {
   $("people").innerHTML = state.people.map(personHTML).join("") +
     (state.people.length < 6 ? `<button class="addp" id="addp">+ Add a person</button>` : "");
@@ -314,6 +350,14 @@ $("watching").addEventListener("click", (e) => {
   if (!t) return;
   if (t.id === "addp") { state.people.push(blank("Person " + (state.people.length + 1))); return changed(true); }
   if (t.dataset.unseen) { state.seen = state.seen.filter((x) => x !== t.dataset.unseen); return changed(true); }
+  if (t.dataset.svc) {
+    const s = t.dataset.svc;
+    state.services = state.services.includes(s) ? state.services.filter((x) => x !== s) : [...state.services, s];
+    renderServices();
+    return changed(false);
+  }
+  if (t.id === "svcclear") { state.services = []; renderServices(); return changed(false); }
+  if (t.id === "svcmore") { showAllServices = !showAllServices; return renderServices(); }
   const card = t.closest(".person");
   if (!card) return;
   const p = state.people[+card.dataset.i];
@@ -355,10 +399,12 @@ async function start(data) {
   window.claude?.hot?.snapshot?.(() => state);
   try {
     movies = await window.ACTIVE_SOURCE.load((n) => { $("load").textContent = `Loading the catalog… ${Math.round(n / 1024)} KB`; });
+    try { info = await (await fetch("catalog-info.json")).json(); } catch (e) { info = {}; }
   } catch (err) {
     $("load").textContent = "Couldn't load the movie list: " + err.message;
     return;
   }
+  renderServices();
   renderPeople();
   renderPool();
   renderShow(false);

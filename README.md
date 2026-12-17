@@ -15,6 +15,9 @@ from a curated catalog of 3,000 films from the 1940s to 2026.
 - `tools/build_catalog.py`: builds `movies.json` (quotas per decade/year at the top)
 - `tools/fetch_wikidata_recent.py`: 2020–2026 films with Rotten Tomatoes critic scores, from Wikidata
 - `tools/fetch_tmdb_recent.py`: details for those films from TMDB (needs a token)
+- `tools/fetch_providers.py`: US streaming availability for every film (TMDB, data from JustWatch); `tools/services.py`
+  folds TMDB's variant service names together ("Starz Amazon Channel" → Starz)
+- `catalog-info.json`: the date the streaming data is from (written by the build, shown in the app)
 - `tools/cache/`: fetched data (`source/` holds downloaded CSVs and isn't committed)
 
 ## Rebuilding the catalog
@@ -22,7 +25,10 @@ from a curated catalog of 3,000 films from the 1940s to 2026.
 python3 tools/fetch_wikidata_recent.py   # needs query.wikidata.org
 python3 tools/fetch_tmdb_recent.py       # needs api.themoviedb.org + a TMDB token
 python3 tools/build_catalog.py           # downloads its two source CSVs on first run
+python3 tools/fetch_providers.py         # streaming availability for the films just built (~10 min)
+python3 tools/build_catalog.py           # again, to merge the streaming data in
 ```
+To refresh only the streaming data (services add and drop films monthly): run the last two commands.
 `build_catalog.py` adds the 2021–2026 films only when both caches exist; otherwise it builds the 1940s–2020 part alone.
 
 ## Refreshing the newest films
@@ -40,6 +46,8 @@ Wikidata files most animated films as "animated film" rather than "film": the qu
   blocks automated access, and no newer public copy was found, so films after early 2021 are "not rated yet".
   For anyone with a Bechdel preference they count as halfway (step 1.5).
 - Films from Wikidata/TMDB have no audience score; they pass the "Audience ≥" limit.
+- Streaming: US only; a film counts as on a service when included with the subscription or free with ads
+  (rentals/purchases don't). It's a snapshot (date in `catalog-info.json`); the app's "Where to stream" link is live.
 - Genres are RT's own for older films (broad: *It's a Wonderful Life* is tagged Sci-fi & fantasy) and TMDB's for newer ones.
 
 ## Hosting
