@@ -86,7 +86,7 @@ before = len(films)
 films = {k: f for k, f in films.items() if f["year"] >= 2020}
 print(f"dropped {before - len(films)} re-releases of pre-2020 films", file=sys.stderr)
 
-out = sorted(films.values(), key=lambda f: (f["year"], -f["sitelinks"]))
+out = sorted(films.values(), key=lambda f: (f["year"], -f["sitelinks"], f["imdb"]))  # imdb: stable order, small diffs
 for f in out:
     f["scoreDate"] = f.pop("_when")[:10] or None
 OUT.parent.mkdir(parents=True, exist_ok=True)
