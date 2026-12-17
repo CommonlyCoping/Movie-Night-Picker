@@ -148,26 +148,44 @@ function choose(id) {
   renderShow(true);
 }
 
-// Before anyone presses "Find a movie" (or after settings rule out the last pick).
-function readyHTML(n) {
-  const sum = (p) => {
-    const love = Object.keys(p.genres).filter((g) => p.genres[g] === 1), no = Object.keys(p.genres).filter((g) => p.genres[g] === -1);
-    const bits = [];
-    if (love.length) bits.push("Loves " + love.join(", "));
-    if (no.length) bits.push("no " + no.join(", "));
-    if (p.decades.length) bits.push(p.decades.slice().sort().map((d) => String(d).slice(2) + "s").join(", "));
-    return bits.join(" · ") || "No preferences yet";
-  };
-  return `<div>
-      <div class="ticket"><div class="tmain"><span class="kicker">Tonight's pick</span>
-        <p class="title">Ready when you are</p>
-        <p>${n} film${n === 1 ? "" : "s"} fit everyone's dealbreakers. Set each person's tastes below, then find a movie.</p></div>
-        <div class="stub"><div><span class="big">${n}</span><small>films in the running</small></div><div><small>${state.people.length} watching</small></div></div></div>
-      <div class="actions"><button class="btn" id="find">Find a movie</button></div>
-    </div>
-    <aside class="why"><h3>Who's in</h3>
-      ${state.people.map((p) => `<div class="who"><div class="row"><span>${esc(p.name || "Someone")}</span></div><span class="r">${esc(sum(p))}</span></div>`).join("")}
-    </aside>`;
+// ---------- the TV and the card beside it ----------
+// Images are TMDB paths ("/abc.jpg"); TMDB's CDN serves them at fixed widths.
+const IMG = "https://image.tmdb.org/t/p/";
+const LOADED = `onload="this.classList.add('in')" onerror="this.remove()"`;
+const plural = (n, w) => `${n.toLocaleString("en-US")} ${w}${n === 1 ? "" : "s"}`;
+
+function screenImage(m) {
+  if (m.backdrop) return `<img class="bd" alt="" ${LOADED} src="${IMG}w780${esc(m.backdrop)}"
+    srcset="${IMG}w780${esc(m.backdrop)} 780w, ${IMG}w1280${esc(m.backdrop)} 1280w" sizes="(max-width:900px) 92vw, 700px">`;
+  if (m.poster) return `<img class="bd tall" alt="" ${LOADED} src="${IMG}w780${esc(m.poster)}">`;
+  return "";   // the screen's own gradient stands in
+}
+// The soft glow a TV throws on the wall behind it, tinted by what's on screen.
+const ambient = (path) => `<div class="amb" aria-hidden="true"${path ? ` style="background-image:url('${IMG}w300${esc(path)}')"` : ""}></div>`;
+const tv = (screen, glow) => `<div class="tvwrap">${ambient(glow)}<div class="tv">${screen}</div><div class="console" aria-hidden="true"></div></div>`;
+
+function whoSummary(p) {
+  const love = Object.keys(p.genres).filter((g) => p.genres[g] === 1), no = Object.keys(p.genres).filter((g) => p.genres[g] === -1);
+  const bits = [];
+  if (love.length) bits.push("Loves " + love.join(", "));
+  if (no.length) bits.push("no " + no.join(", "));
+  if (p.decades.length) bits.push(p.decades.slice().sort().map((d) => String(d).slice(2) + "s").join(", "));
+  return bits.join(" · ") || "No preferences yet";
+}
+
+// Before anyone presses "Find a movie" (or after settings rule out the last pick):
+// the TV sits on its home screen, a wall of posters from the films still in the running.
+function readyHTML(scored) {
+  const n = scored.length;
+  const wall = scored.filter((x) => x.m.poster).slice(0, 18)
+    .map((x) => `<img alt="" ${LOADED} src="${IMG}w154${esc(x.m.poster)}">`).join("");
+  return tv(`<div class="screen standby"><div class="mosaic" aria-hidden="true">${wall}</div>
+        <div class="osd"><span class="kicker">Tonight's pick</span><h2 class="title">Ready when you are</h2>
+        <p class="sub">${plural(n, "film")} fit everyone's dealbreakers</p></div></div>`, scored[0]?.m.poster) + `
+    <div class="actions"><button class="btn" id="find">Find a movie</button></div>
+    <section class="card"><h3>Who's in</h3>
+      <div class="list">${state.people.map((p) => `<div class="who"><div class="row"><span>${esc(p.name || "Someone")}</span></div><span class="r">${esc(whoSummary(p))}</span></div>`).join("")}</div>
+      <p class="small">Set each person's tastes below, then find a movie.</p></section>`;
 }
 
 function streamLine(m) {
@@ -182,47 +200,55 @@ function renderShow(anim) {
   const cur = scored.find((x) => x.m.id === pick);
   const host = $("show");
   if (!cur) pick = null;
-  if (!cur && scored.length) { host.innerHTML = readyHTML(scored.length); return; }
+  if (!cur && scored.length) { host.innerHTML = readyHTML(scored); return; }
   if (!cur) {
-    host.innerHTML = `<div class="ticket"><div class="tmain empty"><span class="kicker">No film fits</span>
-      <p class="title">Nothing clears every dealbreaker</p><p>${esc(blocker(L, C) || "Loosen a limit below and try again.")}</p></div>
-      <div class="stub"><span class="big">0</span><small>films left</small></div></div>
-      <aside class="why"><h3>Tip</h3><p>Dealbreakers combine strictly, so one tough setting can empty the list. The box under "Who's watching" shows which one.</p></aside>`;
+    host.innerHTML = tv(`<div class="screen standby"><div class="osd"><span class="kicker">No signal</span>
+        <h2 class="title">Nothing clears every dealbreaker</h2></div></div>`) + `
+      <section class="card"><h3>What's blocking it</h3><p>${esc(blocker(L, C) || "Loosen a limit below and try again.")}</p>
+        <p class="small">Dealbreakers combine strictly, so one tough setting can empty the list. The box under "Who's watching" shows which one.</p></section>`;
     return;
   }
   const m = cur.m, b = m.bechdel ?? -1;
   const pct = Math.round(cur.score * 100);
   const nClose = closeMatches(scored).length;
-  host.innerHTML = `
-    <div>
-      <article class="ticket${anim ? " pop" : ""}" aria-live="polite">
-        <div class="tmain">
+  host.innerHTML = tv(`
+      <div class="screen${anim ? " on" : ""}">
+        ${screenImage(m)}
+        <span class="badge"><b>${pct}%</b> group match</span>
+        <div class="osd">
           <span class="kicker">Tonight's pick${m.certified ? " · Certified Fresh" : ""}</span>
-          <h2 class="title">${esc(m.title)}</h2>
-          <div class="meta"><span><b>${m.year}</b></span><span>${m.runtime} min</span><span>${esc(m.rating === "NR" ? "Unrated" : m.rating)}</span><span>Dir. <b>${esc(m.director)}</b></span></div>
-          ${m.desc ? `<p class="desc">${esc(m.desc)}</p>` : ""}
-          ${m.cast.length ? `<p class="kicker">With ${esc(m.cast.join(", "))}</p>` : ""}
+          <h2 class="title" aria-live="polite">${esc(m.title)}</h2>
+          <p class="sub"><span>${m.year}</span><span>${m.runtime} min</span><span>${esc(m.rating === "NR" ? "Unrated" : m.rating)}</span></p>
+        </div>
+      </div>`, m.backdrop || m.poster) + `
+    <div class="actions">
+      <button class="btn" id="again" ${nClose < 2 ? "disabled" : ""}>Pick again</button>
+      <button class="btn ghost" id="seenit">Seen it, pick another</button>
+    </div>
+    <article class="card${anim ? " on" : ""}">
+      <div class="head">
+        <div class="poster">${m.poster ? `<img alt="Poster for ${esc(m.title)}" src="${IMG}w185${esc(m.poster)}" srcset="${IMG}w185${esc(m.poster)} 1x, ${IMG}w342${esc(m.poster)} 2x" onerror="this.remove()">` : ""}</div>
+        <div>
+          <div class="meta"><span>Dir. <b>${esc(m.director)}</b></span></div>
           <div class="tags">${m.genres.map((g) => `<span class="tag">${esc(g)}</span>`).join("")}</div>
           ${streamLine(m)}
-          <div class="scores">
-            ${[["Critics", m.critics], ["Audience", m.audience]].map(([k, v]) => `<div class="score"><span class="kicker">${k}</span>
-              <span class="n">${v == null ? "n/a" : v + "%"}</span><span class="bar"><i style="width:${v ?? 0}%"></i></span></div>`).join("")}
-          </div>
-          <div><span class="kicker">Bechdel test${b < 0 ? ": not rated yet" : ""}</span>
-            <div class="bech">${["Two named women", "Who talk to each other", "About something besides a man"].map((t, i) => `<div class="${b > i ? "ok" : ""}">${t}</div>`).join("")}</div></div>
-          <div class="links">
-            <a href="https://www.justwatch.com/us/search?q=${encodeURIComponent(m.title)}" target="_blank" rel="noopener">Where to stream</a>
-            <a href="${m.id.startsWith("tt") ? "https://www.rottentomatoes.com/search?search=" + encodeURIComponent(m.title) : "https://www.rottentomatoes.com/m/" + encodeURIComponent(m.id)}" target="_blank" rel="noopener">Rotten Tomatoes</a>
-            ${m.bechdelId ? `<a href="https://bechdeltest.com/view/${m.bechdelId}/" target="_blank" rel="noopener">Bechdel details</a>` : `<a href="https://bechdeltest.com/" target="_blank" rel="noopener">Look it up on bechdeltest.com</a>`}
-          </div>
         </div>
-        <div class="stub"><div><span class="big">${pct}</span><small>group match</small></div><div><small>Drawn from ${nClose} close match${nClose === 1 ? "" : "es"}</small></div></div>
-      </article>
-      <div class="actions">
-        <button class="btn" id="again" ${nClose < 2 ? "disabled" : ""}>Pick again</button>
-        <button class="btn ghost" id="seenit">Seen it, pick another</button>
       </div>
-    </div>
+      ${m.desc ? `<p class="desc">${esc(m.desc)}</p>` : ""}
+      ${m.cast.length ? `<p class="kicker">With ${esc(m.cast.join(", "))}</p>` : ""}
+      <div class="scores">
+        ${[["Critics", m.critics], ["Audience", m.audience]].map(([k, v]) => `<div class="score"><span class="kicker">${k}</span>
+          <span class="n">${v == null ? "n/a" : v + "%"}</span><span class="bar"><i style="width:${v ?? 0}%"></i></span></div>`).join("")}
+      </div>
+      <div><span class="kicker">Bechdel test${b < 0 ? ": not rated yet" : ""}</span>
+        <div class="bech">${["Two named women", "Who talk to each other", "About something besides a man"].map((t, i) => `<div class="${b > i ? "ok" : ""}">${t}</div>`).join("")}</div></div>
+      <div class="links">
+        <a href="https://www.justwatch.com/us/search?q=${encodeURIComponent(m.title)}" target="_blank" rel="noopener">Where to stream</a>
+        <a href="${m.id.startsWith("tt") ? "https://www.rottentomatoes.com/search?search=" + encodeURIComponent(m.title) : "https://www.rottentomatoes.com/m/" + encodeURIComponent(m.id)}" target="_blank" rel="noopener">Rotten Tomatoes</a>
+        ${m.bechdelId ? `<a href="https://bechdeltest.com/view/${m.bechdelId}/" target="_blank" rel="noopener">Bechdel details</a>` : `<a href="https://bechdeltest.com/" target="_blank" rel="noopener">Look it up on bechdeltest.com</a>`}
+      </div>
+      <p class="small">Drawn at random from ${nClose} close match${nClose === 1 ? "" : "es"}</p>
+    </article>
     <aside class="why">
       <h3>Why this one</h3>
       ${state.people.map((p, i) => { const r = cur.per[i]; const s = Math.round(r.s * 100);

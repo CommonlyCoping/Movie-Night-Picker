@@ -25,6 +25,8 @@
      popularity:  number   0-1, percentile within the film's own decade
      imdb:        string   IMDb id (tt...)
      stream:      string[] US services where it's included or free (optional; [] = rent/buy only)
+     poster:      string   TMDB image path for the poster, e.g. "/abc.jpg" (optional; served from image.tmdb.org/t/p/<size>)
+     backdrop:    string   TMDB image path for a wide still, shown on the TV (optional)
    }
    ========================================================================= */
 (function () {

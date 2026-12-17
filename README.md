@@ -7,6 +7,7 @@ from a curated catalog of 3,000 films from the 1940s to 2026.
 
 ## Files
 - `index.html`: page and styles
+- `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`: the remote-control tab icon (the PNGs are for browsers and iOS home screens that don't use SVG icons)
 - `app.js`: matching model. Dealbreakers combine strictly; tastes blend half average, half least-happy person;
   the pick is drawn with equal odds from the close matches (within 20 points of the best, or the top 20; at most 100)
 - `sources.js`: data-source layer. The app only sees `window.ACTIVE_SOURCE.load()`, which returns Movie records
@@ -15,7 +16,7 @@ from a curated catalog of 3,000 films from the 1940s to 2026.
 - `tools/build_catalog.py`: builds `movies.json` (quotas per decade/year at the top)
 - `tools/fetch_wikidata_recent.py`: 2020–2026 films with Rotten Tomatoes critic scores, from Wikidata
 - `tools/fetch_tmdb_recent.py`: details for those films from TMDB (needs a token)
-- `tools/fetch_providers.py`: US streaming availability for every film (TMDB, data from JustWatch); `tools/services.py`
+- `tools/fetch_providers.py`: US streaming availability and poster/backdrop image paths for every film (TMDB, streaming data from JustWatch); `tools/services.py`
   folds TMDB's variant service names together ("Starz Amazon Channel" → Starz)
 - `catalog-info.json`: the date the streaming data is from (written by the build, shown in the app)
 - `tools/cache/`: fetched data (`source/` holds downloaded CSVs and isn't committed)
@@ -25,7 +26,7 @@ from a curated catalog of 3,000 films from the 1940s to 2026.
 python3 tools/fetch_wikidata_recent.py   # needs query.wikidata.org
 python3 tools/fetch_tmdb_recent.py       # needs api.themoviedb.org + a TMDB token
 python3 tools/build_catalog.py           # downloads its two source CSVs on first run
-python3 tools/fetch_providers.py         # streaming availability for the films just built (~10 min)
+python3 tools/fetch_providers.py         # streaming availability + image paths for the films just built (~10 min)
 python3 tools/build_catalog.py           # again, to merge the streaming data in
 ```
 To refresh only the streaming data (services add and drop films monthly): run the last two commands.

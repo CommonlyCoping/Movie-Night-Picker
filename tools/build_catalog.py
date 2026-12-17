@@ -17,7 +17,8 @@
   result (bechdeltest.com closed its API after early 2021): both are null.
 
 Streaming (optional): tools/cache/providers_us.json from tools/fetch_providers.py adds
-each film's US services as `stream` and writes catalog-info.json with the date.
+each film's US services as `stream`, its TMDB poster/backdrop image paths, and writes
+catalog-info.json with the date.
 """
 import csv, html, json, math, re, sys, unicodedata, urllib.request
 from collections import defaultdict
@@ -202,6 +203,9 @@ if prov_path.exists():
     prov = json.loads(prov_path.read_text())
     for m in films:
         m["stream"] = sorted({canon(s) for s in prov["films"].get(m["imdb"], [])})  # [] = rent/buy only
+        img = prov.get("images", {}).get(m["imdb"]) or {}
+        if img.get("poster"): m["poster"] = img["poster"]        # TMDB path, e.g. "/abc.jpg"
+        if img.get("backdrop"): m["backdrop"] = img["backdrop"]
     (OUT.parent / "catalog-info.json").write_text(json.dumps(
         {"streamingAsOf": prov["asOf"], "streamingCountry": prov["country"]}) + "\n")
     print(f"streaming: {sum(1 for m in films if m['stream'])} of {len(films)} films on a service, as of {prov['asOf']}", file=sys.stderr)

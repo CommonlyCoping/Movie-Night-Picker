@@ -3,90 +3,147 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Movie night picker</title>
-<meta name="claude:search" content="A movie night picker for groups: each person sets favorite and ruled-out genres, decades, minimum Rotten Tomatoes scores, a Bechdel test preference, runtime, age rating and a crowd-pleaser or hidden-gem lean, and the app picks one film from a 3,000-film catalog spanning the 1940s to 2026 that the whole group can agree on. Results show as a cinema ticket on a red curtain, with a short description and each person's match. Like a movie roulette or what-to-watch decider.">
+<title>Movie Night Picker</title>
+<meta name="claude:search" content="A movie night picker for groups: each person sets favorite and ruled-out genres, decades, minimum Rotten Tomatoes scores, a Bechdel test preference, runtime, age rating, streaming services and a crowd-pleaser or hidden-gem lean, and the app picks one film from a 3,000-film catalog spanning the 1940s to 2026 that the whole group can agree on. The pick appears on a TV in an evening living room, with the film's backdrop and poster, a short description and each person's match. Like a movie roulette or what-to-watch decider.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#123f45">
+<link rel="preconnect" href="https://image.tmdb.org">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
-  --bg:light-dark(#ffffff,#170709);--ink:light-dark(#1d0a0e,#f6ece9);--mute:light-dark(#6b5257,#b9a2a6);
-  --line:light-dark(#ecdfe0,#3a1d23);--panel:light-dark(#fbf5f5,#22100f);
-  --curtain:light-dark(#8e1527,#4d0a15);--curtain2:light-dark(#6f0e1d,#3a0710);
-  --paper:light-dark(#fffaf2,#2a1416);--gold:#ffbf1f;--goldink:#3b2500;
-  --love:light-dark(#b3122e,#ff6b84);--never:light-dark(#4a4a4a,#9a9a9a)}
+  --bg:light-dark(#ffffff,#0d1a1c);--ink:light-dark(#132022,#e9f2f1);--mute:light-dark(#52646a,#9db1b4);
+  --line:light-dark(#dfe8e8,#22383c);--panel:light-dark(#f3f7f6,#122427);
+  --accent:light-dark(#c2452d,#ff8a6b);--love:var(--accent);--never:light-dark(#4a4a4a,#9a9a9a);
+  --card:light-dark(#ffffff,#13292d);--soft:light-dark(#ebf2f1,#1d3438);
+  --coral:#ff7a59;--coralink:#2a0e06;--lamp:#ffd28a;
+  --wall:light-dark(#1c5960,#0f3439);--wall2:light-dark(#123f45,#0a2427);--onwall:#e9f4f3;--onwall2:#b4d0cf}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.title{font-family:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;font-weight:800;line-height:1.05;margin:0}
-h1{font-size:clamp(34px,5vw,52px)}
-h2{font-size:clamp(30px,3.6vw,40px)}
-h3{font-size:22px}
+h1,h2,h3,.title{font-family:Outfit,"Instrument Sans",system-ui,sans-serif;font-weight:700;line-height:1.08;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(28px,3.6vw,40px)}
+h2{font-size:clamp(28px,3.2vw,36px)}
+h3{font-size:20px}
 p{margin:0}
 a{color:inherit}
 button,input,select{font:inherit;color:inherit}
 button{cursor:pointer}
-:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin:0 auto}
 
-/* ---------- curtain band ---------- */
-.stage{color:#fff;background:
-  repeating-linear-gradient(90deg,rgba(0,0,0,.22) 0 6px,rgba(255,255,255,.04) 26px,rgba(0,0,0,.18) 52px,rgba(0,0,0,.28) 64px),
-  linear-gradient(180deg,var(--curtain),var(--curtain2));position:relative;padding-top:0}
-.bulbs{height:22px;margin:0 calc(-1*max(5vw,16px));background:radial-gradient(circle at 11px 11px,#fff6c9 0 4px,var(--gold) 5px,transparent 7px) 0 0/28px 22px,#2a0309;box-shadow:0 6px 18px rgba(0,0,0,.35)}
-.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 32px;padding:clamp(22px,3vw,40px) 0 clamp(18px,2.4vw,28px)}
-.head p{max-width:52ch;color:#f6d9dd}
-.show{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(18px,2.5vw,32px);align-items:start}
-@media(max-width:900px){.show{grid-template-columns:minmax(0,1fr)}}
-
-/* ticket */
-.ticket{display:grid;grid-template-columns:minmax(0,1fr) 150px;background:var(--paper);color:var(--ink);border-radius:14px;
-  box-shadow:0 22px 40px -18px rgba(0,0,0,.6),0 2px 0 rgba(255,255,255,.35) inset;
-  -webkit-mask:radial-gradient(circle at calc(100% - 150px) 0,#0000 13px,#000 14px) top/100% 51% no-repeat,radial-gradient(circle at calc(100% - 150px) 100%,#0000 13px,#000 14px) bottom/100% 51% no-repeat;
-          mask:radial-gradient(circle at calc(100% - 150px) 0,#0000 13px,#000 14px) top/100% 51% no-repeat,radial-gradient(circle at calc(100% - 150px) 100%,#0000 13px,#000 14px) bottom/100% 51% no-repeat}
-.tmain{padding:clamp(18px,2.6vw,30px);display:grid;gap:14px;align-content:start}
-.stub{border-left:3px dashed light-dark(#e2cfc9,#4a2a2c);padding:22px 14px;display:grid;align-content:space-between;gap:16px;text-align:center;background:var(--gold);color:var(--goldink)}
-.stub .big{font:900 54px/0.9 "Big Shoulders Display",Impact,sans-serif}
-.stub small{display:block;font-size:13px;font-weight:600;line-height:1.3}
-@media(max-width:560px){.ticket{grid-template-columns:minmax(0,1fr);-webkit-mask:none;mask:none}.stub{border-left:0;border-top:3px dashed rgba(0,0,0,.25);grid-auto-flow:column;align-items:center;text-align:start}.stub .big{font-size:40px}}
-.kicker{font-size:14px;font-weight:600;color:var(--mute)}
-.title{font-size:clamp(38px,5.4vw,64px);font-weight:900;overflow-wrap:break-word}
-.meta{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--mute);font-size:15px}
-.meta b{color:var(--ink);font-weight:600}
-.desc{font-size:17px;line-height:1.5;max-width:62ch}
-.tags{display:flex;flex-wrap:wrap;gap:6px}
-.tag{font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:light-dark(#f3e4e4,#3a1d20)}
-.scores{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.score{display:grid;gap:4px}
-.score .n{font:800 30px/1 "Big Shoulders Display",Impact,sans-serif}
-.score .bar,.mbar{height:8px;border-radius:9px;background:light-dark(#efe2e2,#3a1d20);overflow:hidden}
-.score .bar i,.mbar i{display:block;height:100%;border-radius:9px;background:var(--curtain)}
-:root[data-theme=dark] .score .bar i,:root[data-theme=dark] .mbar i{background:var(--love)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .score .bar i,:root:not([data-theme=light]) .mbar i{background:var(--love)}}
-.bech{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
-.bech div{font-size:13px;line-height:1.3;padding:8px 10px;border-radius:8px;border:1.5px solid var(--line);color:var(--mute)}
-.bech div.ok{border-color:transparent;background:light-dark(#fde9b0,#4a3a10);color:var(--ink)}
-.bech div::before{content:"✕ ";font-weight:700}
-.bech div.ok::before{content:"✓ "}
-.links{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;font-weight:600}
-.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.btn{min-height:44px;padding:10px 20px;border-radius:99px;border:2px solid transparent;font-weight:700;background:var(--gold);color:var(--goldink)}
-.btn.ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+/* ---------- the living room ---------- */
+.room{position:relative;overflow:hidden;color:var(--onwall);padding-bottom:0;
+  background:
+    radial-gradient(60% 70% at 4% 0%,rgba(255,210,138,.30),transparent 70%),
+    radial-gradient(40% 50% at 100% 100%,rgba(255,122,89,.12),transparent 70%),
+    linear-gradient(180deg,var(--wall),var(--wall2))}
+.room :focus-visible{outline-color:var(--lamp)}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 32px;margin-bottom:clamp(22px,3vw,40px)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand svg{width:44px;height:44px;flex:none}
+.top p{max-width:48ch;color:var(--onwall2)}
+.show{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);grid-template-areas:"tv card" "act card" "why card";
+  grid-template-rows:auto auto 1fr;gap:clamp(16px,2.2vw,28px) clamp(20px,3vw,44px);align-items:start;position:relative;z-index:1}
+@media(max-width:900px){.show{grid-template-columns:minmax(0,1fr);grid-template-areas:"tv" "act" "card" "why";grid-template-rows:none}}
+.tvwrap{grid-area:tv;position:relative;padding-bottom:22px}
+.amb{position:absolute;inset:4% 2% 18%;background:center/cover no-repeat;filter:blur(42px) saturate(1.5);opacity:.6;border-radius:40px;pointer-events:none}
+.tv{position:relative;background:#070b0c;border-radius:14px;padding:clamp(6px,.8vw,10px);
+  box-shadow:0 30px 60px -24px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.07) inset}
+.screen{position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;color:#fff;
+  background:radial-gradient(120% 90% at 30% 20%,#2c6870,#0e2a2e 60%,#06090a)}
+.screen img.bd{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s}
+.screen img.bd.tall{object-position:50% 22%}
+.screen img.in{opacity:1}
+.screen::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(0deg,rgba(0,0,0,.88),rgba(0,0,0,.35) 45%,transparent 70%),linear-gradient(90deg,rgba(0,0,0,.35),transparent 55%)}
+.osd{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:clamp(14px,2.4vw,28px);display:grid;gap:6px;text-shadow:0 1px 12px rgba(0,0,0,.5)}
+.osd .kicker{color:rgba(255,255,255,.8)}
+.osd .title{font-size:clamp(26px,4.2vw,52px);font-weight:800;overflow-wrap:break-word}
+.osd .sub{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:15px;color:rgba(255,255,255,.85)}
+.badge{position:absolute;z-index:1;top:clamp(10px,1.6vw,18px);right:clamp(10px,1.6vw,18px);padding:6px 12px;border-radius:99px;
+  background:rgba(8,14,15,.62);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:14px;font-weight:700;color:#fff}
+.badge b{color:var(--lamp)}
+.mosaic{position:absolute;inset:-8% -4%;display:grid;grid-template-columns:repeat(6,1fr);gap:8px;transform:rotate(-6deg) scale(1.08);opacity:.32}
+.mosaic img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:6px;opacity:0;transition:opacity .5s}
+.mosaic img.in{opacity:1}
+.standby .osd{top:0;align-content:center;justify-items:start}
+.console{position:absolute;left:12%;right:12%;bottom:0;height:12px;border-radius:6px 6px 3px 3px;background:light-dark(#0b2427,#051315);box-shadow:0 10px 24px -8px rgba(0,0,0,.6)}
+.console::before{content:"";position:absolute;left:50%;top:-16px;width:16%;height:16px;transform:translateX(-50%);background:linear-gradient(#0a0e0f,#111a1c);clip-path:polygon(30% 0,70% 0,100% 100%,0 100%)}
+.actions{grid-area:act;display:flex;flex-wrap:wrap;gap:10px}
+.btn{min-height:44px;padding:10px 22px;border-radius:99px;border:2px solid transparent;font-weight:700;background:var(--coral);color:var(--coralink)}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.5);color:#fff}
 .btn.plain{background:transparent;border-color:var(--line);color:var(--ink)}
 .btn:hover{filter:brightness(1.06)}
 .btn:disabled{opacity:.5;cursor:not-allowed}
+.btn svg{width:16px;height:16px;vertical-align:-2px;margin-right:6px}
 
-/* why panel */
-.why{background:rgba(20,0,4,.34);border-radius:14px;padding:clamp(16px,2vw,24px);display:grid;gap:18px}
+.card{grid-area:card;background:var(--card);color:var(--ink);border-radius:18px;padding:clamp(18px,2.2vw,26px);display:grid;gap:14px;align-content:start;
+  box-shadow:0 24px 50px -28px rgba(0,0,0,.65)}
+.card .head{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:start}
+.poster{width:96px;aspect-ratio:2/3;border-radius:8px;overflow:hidden;background:linear-gradient(160deg,var(--soft),var(--line));box-shadow:0 8px 18px -8px rgba(0,0,0,.45)}
+.poster img{display:block;width:100%;height:100%;object-fit:cover}
+.card .head > div{display:grid;gap:8px}
+.kicker{font-size:14px;font-weight:600;color:var(--mute)}
+.meta{display:flex;flex-wrap:wrap;gap:4px 16px;color:var(--mute);font-size:15px}
+.meta b{color:var(--ink);font-weight:600}
+.desc{font-size:17px;line-height:1.5;max-width:62ch}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--soft)}
+.scores{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.score{display:grid;gap:4px}
+.score .n{font:700 28px/1 Outfit,system-ui,sans-serif}
+.score .bar,.mbar{height:8px;border-radius:9px;background:var(--soft);overflow:hidden}
+.score .bar i,.mbar i{display:block;height:100%;border-radius:9px;background:var(--accent)}
+.bech{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.bech div{font-size:13px;line-height:1.3;padding:8px 10px;border-radius:8px;border:1.5px solid var(--line);color:var(--mute)}
+.bech div.ok{border-color:transparent;background:light-dark(#ffe6d2,#40291f);color:var(--ink)}
+.bech div::before{content:"✕ ";font-weight:700}
+.bech div.ok::before{content:"✓ "}
+.links{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;font-weight:600}
+.card .list{display:grid;gap:12px}
+.card .who .r{color:var(--mute)}
+
+.why{grid-area:why;background:rgba(0,0,0,.2);border-radius:18px;padding:clamp(16px,2vw,22px);display:grid;gap:16px}
 .why h3{color:#fff}
 .who{display:grid;gap:6px}
 .who .row{display:flex;justify-content:space-between;gap:10px;font-weight:600}
-.who .mbar{background:rgba(255,255,255,.16)}
-.who .mbar i{background:var(--gold)!important}
-.who .r{font-size:14px;color:#f3cdd3}
-.empty{padding:28px;display:grid;gap:12px}
+.why .mbar{background:rgba(255,255,255,.14)}
+.why .mbar i{background:var(--coral)}
+.who .r{font-size:14px;color:var(--onwall2)}
+.load{padding:40px 0 80px;color:var(--onwall2);font-size:18px}
+
+/* the back of the sofa, in front of everything, with a lamp and a plant either side */
+.couch{position:relative;width:min(860px,82%);height:clamp(44px,5.4vw,68px);margin:clamp(40px,5vw,64px) auto 0;
+  --sofa:light-dark(#7d5148,#5a3a34);--sofa2:light-dark(#6a433b,#4a2f2a);--dark:light-dark(#0c2a2e,#061518)}
+.couch i,.couch div{position:absolute;display:block}
+.couch .back{inset:0 5%;border-radius:26px 26px 0 0;box-shadow:inset 0 3px 0 rgba(255,255,255,.1);
+  background:linear-gradient(90deg,transparent calc(33.3% - 1px),rgba(0,0,0,.22) 0 calc(33.3% + 1px),transparent 0 calc(66.6% - 1px),rgba(0,0,0,.22) 0 calc(66.6% + 1px),transparent 0),var(--sofa)}
+.couch .arm{bottom:0;width:8%;height:70%;border-radius:22px 22px 0 0;background:var(--sofa2)}
+.couch .l{left:0}.couch .r{right:0}
+.couch .pillow{width:clamp(34px,4.4vw,58px);aspect-ratio:1;border-radius:34%;top:-36%}
+.couch .p1{left:13%;background:var(--lamp);transform:rotate(-12deg)}
+.couch .p2{right:15%;background:light-dark(#8fd3c9,#6fbab0);transform:rotate(9deg)}
+.couch .side{right:calc(100% + 14px);bottom:0;width:62px;height:118px}
+.couch .side::before{content:"";position:absolute;left:50%;bottom:52px;width:240px;height:240px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(255,210,138,.38),transparent);pointer-events:none}
+.couch .table{left:6px;right:6px;bottom:0;height:64px;border-radius:6px 6px 0 0;background:var(--dark)}
+.couch .base{left:50%;bottom:64px;width:8px;height:24px;transform:translateX(-50%);background:var(--dark)}
+.couch .shade{left:50%;bottom:86px;width:48px;height:30px;transform:translateX(-50%);background:var(--lamp);clip-path:polygon(22% 0,78% 0,100% 100%,0 100%)}
+.couch .plant{left:calc(100% + 18px);bottom:0;width:60px;height:112px}
+.couch .leaf{bottom:26px;left:21px;width:18px;height:64px;border-radius:50%;background:light-dark(#2f8064,#256650);transform-origin:50% 100%}
+.couch .leaf:nth-child(1){transform:rotate(-28deg)}.couch .leaf:nth-child(3){transform:rotate(26deg);height:56px}
+.couch .pot{bottom:0;left:13px;width:34px;height:32px;border-radius:3px 3px 9px 9px;background:light-dark(#b4583a,#8f4630)}
+@media(max-width:700px){.couch{width:88%}.couch .side,.couch .plant{display:none}}
+@media (prefers-reduced-motion:no-preference){
+  .screen.on{animation:tvon .5s cubic-bezier(.2,.8,.2,1)}
+  @keyframes tvon{0%{clip-path:inset(49.6% 0 49.6% 0);filter:brightness(3)}45%{clip-path:inset(0 0 0 0);filter:brightness(1.6)}100%{filter:none}}
+  .card.on{animation:rise .45s ease-out}
+  @keyframes rise{from{transform:translateY(10px);opacity:.3}}}
 
 /* ---------- people ---------- */
 .sechead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px;margin-bottom:18px}
@@ -98,15 +155,13 @@ button{cursor:pointer}
 .stream{font-size:15px}
 .stream b{font-weight:700;color:var(--love)}
 .pool{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:14px 18px;border-radius:12px;background:var(--panel);margin-bottom:22px}
-.pool .n{font:900 34px/1 "Big Shoulders Display",Impact,sans-serif;color:var(--curtain)}
-:root[data-theme=dark] .pool .n{color:var(--gold)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .pool .n{color:var(--gold)}}
+.pool .n{font:700 34px/1 Outfit,system-ui,sans-serif;color:var(--accent)}
 .rules{display:flex;flex-wrap:wrap;gap:6px}
 .hint{font-size:14px;color:var(--mute);width:100%}
 .people{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
 .person{border:1.5px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:16px;align-content:start;background:var(--bg)}
 .ph{display:flex;gap:8px;align-items:center}
-.ph input{flex:1;font:800 26px/1.1 "Big Shoulders Display",Impact,sans-serif;border:0;border-bottom:2px solid var(--line);background:transparent;padding:4px 2px;min-height:44px}
+.ph input{flex:1;font:600 24px/1.1 Outfit,system-ui,sans-serif;border:0;border-bottom:2px solid var(--line);background:transparent;padding:4px 2px;min-height:44px}
 .x{min-width:44px;min-height:44px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--mute);font-size:14px}
 fieldset{border:0;margin:0;padding:0;display:grid;gap:8px}
 legend,.lab{font-size:14px;font-weight:700;padding:0;margin-bottom:6px}
@@ -114,7 +169,7 @@ legend,.lab{font-size:14px;font-weight:700;padding:0;margin-bottom:6px}
 .lab output{font-weight:600;color:var(--mute)}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{min-height:36px;padding:6px 12px;border-radius:99px;border:1.5px solid var(--line);background:transparent;font-size:14px;font-weight:600}
-.chip[data-s="1"]{background:var(--love);border-color:var(--love);color:#fff}
+.chip[data-s="1"]{background:var(--love);border-color:var(--love);color:light-dark(#fff,#2a0e06)}
 .chip[data-s="-1"]{border-style:dashed;color:var(--never);text-decoration:line-through}
 .chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .chip[data-s="1"]::before{content:"+ "}
@@ -122,7 +177,7 @@ legend,.lab{font-size:14px;font-weight:700;padding:0;margin-bottom:6px}
 .seg button{min-height:44px;border:0;background:transparent;font-size:14px;font-weight:600;padding:6px 4px;line-height:1.2}
 .seg button+button{border-left:1.5px solid var(--line)}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-input[type=range]{width:100%;accent-color:var(--curtain);min-height:32px}
+input[type=range]{width:100%;accent-color:var(--accent);min-height:32px}
 select{min-height:44px;font-size:16px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);padding:6px 10px;width:100%}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .small{font-size:13px;color:var(--mute)}
@@ -134,26 +189,34 @@ select{min-height:44px;font-size:16px;border-radius:10px;border:1.5px solid var(
 .how{background:var(--panel)}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:22px}
 .step{background:var(--bg);border-radius:14px;padding:20px;display:grid;gap:10px;align-content:start}
-.step .k{font:900 20px/1 "Big Shoulders Display",Impact,sans-serif;color:var(--curtain)}
-:root[data-theme=dark] .step .k{color:var(--gold)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .step .k{color:var(--gold)}}
+.step .k{font:700 19px/1.15 Outfit,system-ui,sans-serif;color:var(--accent)}
 .mix{display:flex;height:14px;border-radius:8px;overflow:hidden;font-size:13px;font-weight:700;color:#fff}
 .mix span{display:flex;align-items:center;padding:0 8px;white-space:nowrap;overflow:hidden}
 .src{margin-top:28px;display:grid;gap:8px;font-size:15px;color:var(--mute);max-width:80ch}
 .src b{color:var(--ink)}
-.load{padding:40px 0;color:#f6d9dd;font-size:18px}
-@media (prefers-reduced-motion:no-preference){.ticket.pop{animation:pop .35s ease-out}@keyframes pop{from{transform:translateY(10px) rotate(-.6deg);opacity:.4}}}
 </style>
 </head>
 <body>
-<header class="band stage">
+<header class="band room">
   <div class="wrap">
-    <div class="bulbs" aria-hidden="true"></div>
-    <div class="head">
-      <h1>Movie night picker</h1>
+    <div class="top">
+      <div class="brand"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <g transform="rotate(-28 32 32)">
+    <rect x="19" y="2" width="26" height="60" rx="11" fill="#1b2b2f" stroke="#e9f2f1" stroke-width="3"/>
+    <circle cx="32" cy="14" r="5" fill="#ff7a59"/>
+    <circle cx="32" cy="32" r="8" fill="none" stroke="#e9f2f1" stroke-width="3.5"/>
+    <circle cx="26" cy="49" r="2.8" fill="#e9f2f1"/>
+    <circle cx="38" cy="49" r="2.8" fill="#e9f2f1"/>
+  </g>
+</svg><h1>Movie Night Picker</h1></div>
       <p>Everyone sets their own tastes and dealbreakers. The picker finds a film the whole couch can live with.</p>
     </div>
     <div id="show" class="show"><p class="load" id="load">Loading the catalog…</p></div>
+  </div>
+  <div class="couch" aria-hidden="true">
+    <div class="side"><i class="shade"></i><i class="base"></i><i class="table"></i></div>
+    <i class="pillow p1"></i><i class="pillow p2"></i><i class="back"></i><i class="arm l"></i><i class="arm r"></i>
+    <div class="plant"><i class="leaf"></i><i class="leaf"></i><i class="leaf"></i><i class="pot"></i></div>
   </div>
 </header>
 
@@ -179,7 +242,7 @@ select{min-height:44px;font-size:16px;border-radius:10px;border:1.5px solid var(
           <p>Minimum scores, runtime, age rating and ruled-out genres are hard limits. The group gets the toughest setting anyone chose, so nobody sits through something they said no to.</p></div>
         <div class="step"><span class="k">Tastes: blended, with a fairness floor</span>
           <p>Each person scores every surviving film on what they love: genre, decade, crowd-pleaser or hidden gem, and how far it clears their score bar.</p>
-          <div class="mix" aria-hidden="true"><span style="width:45%;background:#8e1527"></span><span style="width:30%;background:#c0392b"></span><span style="width:15%;background:#d9822b"></span><span style="width:10%;background:#b8860b"></span></div>
+          <div class="mix" aria-hidden="true"><span style="width:45%;background:#c2452d"></span><span style="width:30%;background:#e26d4f"></span><span style="width:15%;background:#f29b6b"></span><span style="width:10%;background:#2f8a91"></span></div>
           <p class="small">Genre 45% · decade 30% · quality 15% · lean 10%</p>
           <p>The Bechdel setting is a strong preference: each step a film falls short of someone's bar cuts their score by a quarter. Films that miss still appear, but only when little else fits.</p>
           <p>The group score is half the average and half the least-happy person's score. Pure averaging lets two enthusiasts outvote one miserable viewer; the floor stops that.</p></div>
@@ -187,7 +250,7 @@ select{min-height:44px;font-size:16px;border-radius:10px;border:1.5px solid var(
           <p>The picker gathers every film within 20 points of the best match, plus the top 20 whatever their score, and picks one with equal odds. If more than 100 films fall within those 20 points, only the best 100 are in the draw. "Pick again" works through them without repeats, so you get something new each time without straying far from what the group wants. Films you've seen are gone for good.</p></div>
       </div>
       <div class="src">
-        <p><b>Where the data comes from.</b> Critic and audience scores, genres, ratings, runtimes and cast come from a Rotten Tomatoes snapshot taken in October 2020 (Kaggle, public domain), so films after September 2020 are missing and some scores have moved since. Bechdel results come from bechdeltest.com via TidyTuesday (2021). The 2,550 films from the 1940s to 2020 are the most-rated in each decade that appear in both sets.</p>
+        <p><b>Where the data comes from.</b> Critic and audience scores, genres, ratings, runtimes and cast come from a Rotten Tomatoes snapshot taken in October 2020 (Kaggle, public domain), so films after September 2020 are missing and some scores have moved since. Bechdel results come from bechdeltest.com via TidyTuesday (2021). Posters and backdrops come from TMDB. The 2,550 films from the 1940s to 2020 are the most-rated in each decade that appear in both sets.</p>
         <p><b>Films from late 2020 to 2026</b> (450 of them, the best known each year) get their Rotten Tomatoes critic scores from Wikidata (public domain) and their descriptions, genres, runtimes, ratings and cast from TMDB. They have no audience score, so they pass any audience limit, and no Bechdel result: bechdeltest.com stopped sharing its data after early 2021. This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
         <p><b>Bechdel test.</b> 1: at least two named women. 2: they talk to each other. 3: about something other than a man. Passing says nothing about whether a film is good or feminist. It's a quick check on whether women get scenes of their own. A film without a result counts as halfway (step 1.5) for anyone with a Bechdel preference.</p>
         <p><b>Descriptions</b> are the first sentence or two of each film's synopsis (Rotten Tomatoes for older films, TMDB for newer ones), trimmed to stop before later plot turns.</p>
