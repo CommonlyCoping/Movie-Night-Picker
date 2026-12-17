@@ -10,7 +10,7 @@ services refresh automatically each month; films are only ever added.
 - `index.html`: page and styles
 - `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`: the remote-control tab icon (the PNGs are for browsers and iOS home screens that don't use SVG icons)
 - `app.js`: matching model. Dealbreakers combine strictly; tastes blend half average, half least-happy person;
-  the pick is drawn with equal odds from the close matches (within 20 points of the best, or the top 20; at most 100)
+  the pick is drawn with equal odds from a shortlist (the top 20, plus any film within 20 points of the best; at most 100)
 - `sources.js`: data-source layer. The app only sees `window.ACTIVE_SOURCE.load()`, which returns Movie records
   (schema at the top of the file)
 - `movies.json`: the catalog, built by the scripts in `tools/`

@@ -143,7 +143,7 @@ function choose(id) {
   const next = found || (scored.length ? draw(scored, shownThisRound) : null);
   pick = next ? next.m.id : null;
   if (pick && !shownThisRound.includes(pick)) shownThisRound.push(pick);
-  // Once every close match has been shown, start the cycle again.
+  // Once every shortlisted film has been shown, start the cycle again.
   if (shownThisRound.length >= closeMatches(scored).length) shownThisRound = pick ? [pick] : [];
   renderShow(true);
 }
@@ -247,7 +247,7 @@ function renderShow(anim) {
         <a href="${m.id.startsWith("tt") ? "https://www.rottentomatoes.com/search?search=" + encodeURIComponent(m.title) : "https://www.rottentomatoes.com/m/" + encodeURIComponent(m.id)}" target="_blank" rel="noopener">Rotten Tomatoes</a>
         ${m.bechdelId ? `<a href="https://bechdeltest.com/view/${m.bechdelId}/" target="_blank" rel="noopener">Bechdel details</a>` : `<a href="https://bechdeltest.com/" target="_blank" rel="noopener">Look it up on bechdeltest.com</a>`}
       </div>
-      <p class="small">Drawn at random from ${nClose} close match${nClose === 1 ? "" : "es"}</p>
+      <p class="small">Drawn at random from a shortlist of ${nClose} film${nClose === 1 ? "" : "s"}</p>
     </article>
     <aside class="why">
       <h3>Why this one</h3>
