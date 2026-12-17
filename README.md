@@ -3,7 +3,7 @@
 Live site: https://commonlycoping.github.io/Movie-Night-Picker/
 
 Each person sets their tastes and dealbreakers; the app picks one film that the whole group can live with,
-from a curated catalog (2,550 films from the 1940s to 2020 now; 3,000 once the 2021–2026 step below runs).
+from a curated catalog of 3,000 films from the 1940s to 2026.
 
 ## Files
 - `index.html`: page and styles
@@ -25,19 +25,13 @@ python3 tools/build_catalog.py           # downloads its two source CSVs on firs
 ```
 `build_catalog.py` adds the 2021–2026 films only when both caches exist; otherwise it builds the 1940s–2020 part alone.
 
-## Next step: films through 2026 (needs a TMDB token)
-Status: the Wikidata cache is fetched and committed (2,988 candidates, 2020–2026). The TMDB step has not run yet,
-and `fetch_tmdb_recent.py` is untested against the real API.
-1. Get a TMDB "API Read Access Token" (themoviedb.org → Settings → API; the long token starting `eyJ`).
-2. In Claude Code on the web, add it to the `movie-night-picker` cloud environment as a network secret for host
-   `api.themoviedb.org`, header `Authorization`, prefix `Bearer`. Elsewhere: `export TMDB_TOKEN=...`.
-3. Start a new session on that environment and run the three commands above, then check:
-   the per-year counts printed by the build (quotas in `RECENT_QUOTA`), that the picks look like well-known films
-   (`RECENT_MIN_VOTES` filters obscure ones), and spot-check descriptions.
-4. Update the page copy in `index.html`: the film count in the `claude:search` meta and the
-   "Where the data comes from" paragraph, which should then say films from late 2020 on come from Wikidata
-   (critic scores, CC0) and TMDB, with the attribution "This product uses the TMDB API but is not endorsed or
-   certified by TMDB", and that they have no audience score or Bechdel result.
+## Refreshing the newest films
+The TMDB token lives in the `movie-night-picker` cloud environment as a network secret for `api.themoviedb.org`
+(header `Authorization`, prefix `Bearer`); elsewhere use `export TMDB_TOKEN=...`. To pick up films released since
+the last build, rerun the three commands above (TMDB lookups are cached, so only new films are fetched), check the
+per-year counts the build prints (`RECENT_QUOTA`), and update the counts in `index.html` if they change.
+Wikidata files most animated films as "animated film" rather than "film": the query includes both.
+`tools/cache/tmdb_recent.json` isn't committed (raw TMDB data isn't republished in bulk), so a fresh checkout refetches it, which takes about 7 minutes.
 
 ## Data caveats
 - Rotten Tomatoes snapshot from October 2020 (Kaggle, Stefano Leone, CC0): nothing after Sept 2020 from it,

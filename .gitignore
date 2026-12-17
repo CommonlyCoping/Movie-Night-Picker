@@ -2,3 +2,5 @@ dist/
 __pycache__/
 *.zip
 tools/cache/source/
+# Raw TMDB lookups: refetched when needed rather than republished in bulk
+tools/cache/tmdb_recent.json

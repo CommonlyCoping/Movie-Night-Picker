@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Movie night picker</title>
-<meta name="claude:search" content="A movie night picker for groups: each person sets favorite and ruled-out genres, decades, minimum Rotten Tomatoes scores, a Bechdel test preference, runtime, age rating and a crowd-pleaser or hidden-gem lean, and the app picks one film from a 2,550-film catalog that the whole group can agree on. Results show as a cinema ticket on a red curtain, with a short description and each person's match. Like a movie roulette or what-to-watch decider.">
+<meta name="claude:search" content="A movie night picker for groups: each person sets favorite and ruled-out genres, decades, minimum Rotten Tomatoes scores, a Bechdel test preference, runtime, age rating and a crowd-pleaser or hidden-gem lean, and the app picks one film from a 3,000-film catalog spanning the 1940s to 2026 that the whole group can agree on. Results show as a cinema ticket on a red curtain, with a short description and each person's match. Like a movie roulette or what-to-watch decider.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -179,9 +179,10 @@ select{min-height:44px;font-size:16px;border-radius:10px;border:1.5px solid var(
           <p>The picker gathers every film within 20 points of the best match, plus the top 20 whatever their score, and picks one with equal odds. If more than 100 films fall within those 20 points, only the best 100 are in the draw. "Pick again" works through them without repeats, so you get something new each time without straying far from what the group wants. Films you've seen are gone for good.</p></div>
       </div>
       <div class="src">
-        <p><b>Where the data comes from.</b> Critic and audience scores, genres, ratings, runtimes and cast come from a Rotten Tomatoes snapshot taken in October 2020 (Kaggle, public domain), so films after September 2020 are missing and some scores have moved since. Bechdel results come from bechdeltest.com via TidyTuesday (2021). The 2,550 films are the most-rated in each decade from the 1940s to 2020 that appear in both sets.</p>
+        <p><b>Where the data comes from.</b> Critic and audience scores, genres, ratings, runtimes and cast come from a Rotten Tomatoes snapshot taken in October 2020 (Kaggle, public domain), so films after September 2020 are missing and some scores have moved since. Bechdel results come from bechdeltest.com via TidyTuesday (2021). The 2,550 films from the 1940s to 2020 are the most-rated in each decade that appear in both sets.</p>
+        <p><b>Films from late 2020 to 2026</b> (450 of them, the best known each year) get their Rotten Tomatoes critic scores from Wikidata (public domain) and their descriptions, genres, runtimes, ratings and cast from TMDB. They have no audience score, so they pass any audience limit, and no Bechdel result: bechdeltest.com stopped sharing its data after early 2021. This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
         <p><b>Bechdel test.</b> 1: at least two named women. 2: they talk to each other. 3: about something other than a man. Passing says nothing about whether a film is good or feminist. It's a quick check on whether women get scenes of their own. A film without a result counts as halfway (step 1.5) for anyone with a Bechdel preference.</p>
-        <p><b>Descriptions</b> are the first sentence or two of each film's Rotten Tomatoes synopsis, from the same dataset, trimmed to stop before later plot turns.</p>
+        <p><b>Descriptions</b> are the first sentence or two of each film's synopsis (Rotten Tomatoes for older films, TMDB for newer ones), trimmed to stop before later plot turns.</p>
         <p><b>Unrated films</b> (mostly older classics) count as R for the age-rating limit.</p>
       </div>
     </div>

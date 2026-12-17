@@ -86,7 +86,7 @@ def short(text, soft=110, hard=260, cap=400):
         if w in ABBR or re.fullmatch(r"([a-z]\.)*[a-z]", w):  # abbreviations and initials like "J.J."
             continue
         sent = text[start:mt.end()].strip()
-        if out and len(out) + len(sent) + 1 > hard:
+        if out and len(out) >= 60 and len(out) + len(sent) + 1 > hard:  # a very short opener ("New York, 1961.") always gets its next sentence
             break
         out = (out + " " + sent).strip()
         start = mt.end()

@@ -18,7 +18,10 @@ TOMATOMETER = "http://www.wikidata.org/entity/Q108403393"
 
 QUERY = """
 SELECT ?film ?imdb ?label ?date ?score ?method ?when ?links WHERE {
-  ?film wdt:P31 wd:Q11424; wdt:P577 ?date.
+  # "film", "animated film", "live-action/animated film", "feature film", "3D film":
+  # Wikidata files most Pixar/Disney/DreamWorks films as animated film, not film.
+  VALUES ?kind { wd:Q11424 wd:Q202866 wd:Q25110269 wd:Q24869 wd:Q229390 }
+  ?film wdt:P31 ?kind; wdt:P577 ?date.
   FILTER(?date >= "%d-01-01T00:00:00Z"^^xsd:dateTime && ?date < "%d-01-01T00:00:00Z"^^xsd:dateTime)
   ?film wdt:P345 ?imdb; wikibase:sitelinks ?links; p:P444 ?st.
   ?st ps:P444 ?score; pq:P447 wd:Q105584.

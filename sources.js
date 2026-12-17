@@ -27,7 +27,7 @@
    }
    ========================================================================= */
 (function () {
-  /* Curated catalog: 2,550 films (3,000 once the 2021-2026 step runs) in movies.json, built by tools/build_catalog.py */
+  /* Curated catalog: 3,000 films, 1940s-2026 in movies.json, built by tools/build_catalog.py */
   const catalog = {
     label: "Curated catalog",
     async load(onProgress) {
