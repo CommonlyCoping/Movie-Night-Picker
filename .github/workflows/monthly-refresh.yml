@@ -1,0 +1,77 @@
+# Once a month: add newly released films, refresh critic scores, streaming services and
+# images, then commit the result so GitHub Pages republishes the site.
+# Needs a repository secret named TMDB_TOKEN (TMDB's "API Read Access Token").
+# Run it by hand from the Actions tab: Monthly refresh > Run workflow.
+name: Monthly refresh
+
+on:
+  schedule:
+    - cron: "23 10 3 * *"   # 10:23 UTC on the 3rd of each month (early morning in the US)
+  workflow_dispatch:
+
+permissions:
+  contents: write   # commit the refreshed data
+  pages: write      # ask GitHub Pages to republish
+
+concurrency: monthly-refresh
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      TMDB_TOKEN: ${{ secrets.TMDB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check the TMDB token is set
+        run: |
+          if [ -z "$TMDB_TOKEN" ]; then
+            echo "::error::Add a repository secret named TMDB_TOKEN (Settings > Secrets and variables > Actions)."
+            exit 1
+          fi
+
+      # TMDB lookups and the 2020 snapshot files aren't committed; keeping them between
+      # runs means each month only fetches what's new.
+      - name: Restore cached downloads
+        uses: actions/cache@v6
+        with:
+          path: |
+            tools/cache/tmdb_recent.json
+            tools/cache/source
+          key: refresh-${{ github.run_id }}
+          restore-keys: refresh-
+
+      - name: Find new films (Wikidata, then TMDB)
+        run: |
+          python3 tools/fetch_wikidata_recent.py
+          python3 tools/fetch_tmdb_recent.py
+          python3 tools/build_catalog.py
+
+      - name: Refresh streaming services and images
+        run: |
+          python3 tools/fetch_providers.py
+          python3 tools/build_catalog.py
+
+      - name: Check the new catalog before publishing
+        run: python3 tools/check_catalog.py
+
+      - name: Commit
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add movies.json catalog-info.json tools/cache/wikidata_recent.json tools/cache/providers_us.json tools/cache/tmdb_ids.json
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          films=$(python3 -c 'import json; print(json.load(open("catalog-info.json"))["films"])')
+          git commit -m "Monthly refresh $(date -u +%Y-%m-%d): $films films"
+          git push
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      # Pushes made by a workflow don't always start a Pages build on their own.
+      - name: Republish the site
+        if: steps.commit.outputs.pushed == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"

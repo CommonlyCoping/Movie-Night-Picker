@@ -1,6 +1,9 @@
-"""Build movies.json: a curated 3,000-film catalog.
+"""Build movies.json: a curated catalog that only grows (3,000 films at the end of 2026).
 
     python3 tools/build_catalog.py
+
+Films already in movies.json stay in: a rebuild only adds. If the new list would be
+smaller than the old one, the build stops without writing (set ALLOW_SHRINK=1 to override).
 
 1940s-2020 (from two snapshots; downloaded into tools/cache/source/ if missing):
   rt.csv           Rotten Tomatoes movies, Kaggle "Rotten Tomatoes movies and critic
@@ -10,7 +13,7 @@
   Films must be in both; picked per decade by popularity (rating counts) so older
   decades aren't crowded out by recent blockbusters.
 
-2020-2026 (optional; added when both caches exist):
+2020 to the current year (optional; added when both caches exist):
   tools/cache/wikidata_recent.json  from tools/fetch_wikidata_recent.py (RT critic scores)
   tools/cache/tmdb_recent.json      from tools/fetch_tmdb_recent.py (details, needs a TMDB token)
   These films have no audience score (Wikidata doesn't carry it) and no Bechdel
@@ -20,7 +23,7 @@ Streaming (optional): tools/cache/providers_us.json from tools/fetch_providers.p
 each film's US services as `stream`, its TMDB poster/backdrop image paths, and writes
 catalog-info.json with the date.
 """
-import csv, html, json, math, re, sys, unicodedata, urllib.request
+import csv, datetime, html, json, math, os, re, sys, unicodedata, urllib.request
 from collections import defaultdict
 from pathlib import Path
 
@@ -36,7 +39,12 @@ csv.field_size_limit(10**9)
 # Films per decade from the 2020 snapshots. 2020 holds only films released Jan-Sep 2020.
 QUOTA = {1940: 57, 1950: 84, 1960: 99, 1970: 148, 1980: 281, 1990: 557, 2000: 645, 2010: 645, 2020: 999}
 # Extra films per release year from Wikidata + TMDB (2020 here is on top of the snapshot's 2020 films).
-RECENT_QUOTA = {2020: 30, 2021: 75, 2022: 75, 2023: 75, 2024: 75, 2025: 75, 2026: 45}
+# A finished year gets 75; the current year grows by 1/12 of that each month, so a monthly
+# rebuild brings in new releases as they gather votes.
+TODAY = datetime.date.today()
+PER_YEAR_FILMS = 75
+RECENT_QUOTA = {2020: 30, **{y: PER_YEAR_FILMS for y in range(2021, TODAY.year)},
+                TODAY.year: round(PER_YEAR_FILMS * (TODAY.month - 1) / 12)}
 RECENT_MIN_VOTES = 200   # TMDB vote count: keeps out films few people have heard of
 RECENT_MIN_RUNTIME = 60  # minutes: keeps out shorts
 
@@ -163,7 +171,10 @@ for dec, q in QUOTA.items():
     films += pool[:q]
     print(f"{dec}s: {len(pool[:q])}/{q} from {len(pool)} candidates", file=sys.stderr)
 
-# ---------------- 2020-2026: Wikidata + TMDB ----------------
+# ---------------- 2020 onward: Wikidata + TMDB ----------------
+# Films from this pipeline have IMDb ids ("tt..."); the snapshot's have Rotten Tomatoes ids.
+before = json.loads(OUT.read_text()) if OUT.exists() else []
+kept = {m["id"]: m for m in before if m["id"].startswith("tt")}
 wd_path, tm_path = HERE / "cache" / "wikidata_recent.json", HERE / "cache" / "tmdb_recent.json"
 if wd_path.exists() and tm_path.exists():
     have = {m["imdb"] for m in films}
@@ -188,12 +199,21 @@ if wd_path.exists() and tm_path.exists():
     pool2020s = []
     for y, q in RECENT_QUOTA.items():
         pool = sorted(recent[y], key=lambda m: -m["_pop"])
-        films += pool[:q]
+        stay = [m for m in pool if m["id"] in kept]            # already in: never dropped
+        new = [m for m in pool if m["id"] not in kept][:max(q - len(stay), 0)]
+        films += stay + new
         pool2020s += pool
-        print(f"{y} (Wikidata+TMDB): {len(pool[:q])}/{q} from {len(pool)} candidates", file=sys.stderr)
+        print(f"{y} (Wikidata+TMDB): {len(stay)} kept + {len(new)} new, quota {q}, {len(pool)} candidates", file=sys.stderr)
     percentile(sorted(pool2020s, key=lambda m: -m["_pop"]))
 else:
-    print("no 2021-2026 films: run fetch_wikidata_recent.py and fetch_tmdb_recent.py first", file=sys.stderr)
+    print("no Wikidata/TMDB caches: keeping the 2020-onward films already in movies.json", file=sys.stderr)
+# A film already in the catalog that no longer qualifies (votes dipped, a score was removed
+# from Wikidata, or a cache is missing) carries over as it was.
+placed = {m["id"] for m in films}
+carried = [m for i, m in kept.items() if i not in placed]
+films += carried
+if carried:
+    print(f"carried over {len(carried)} films not picked from this build's sources", file=sys.stderr)
 
 # ---------------- streaming availability (optional) ----------------
 sys.path.insert(0, str(HERE))
@@ -206,14 +226,23 @@ if prov_path.exists():
         img = prov.get("images", {}).get(m["imdb"]) or {}
         if img.get("poster"): m["poster"] = img["poster"]        # TMDB path, e.g. "/abc.jpg"
         if img.get("backdrop"): m["backdrop"] = img["backdrop"]
-    (OUT.parent / "catalog-info.json").write_text(json.dumps(
-        {"streamingAsOf": prov["asOf"], "streamingCountry": prov["country"]}) + "\n")
     print(f"streaming: {sum(1 for m in films if m['stream'])} of {len(films)} films on a service, as of {prov['asOf']}", file=sys.stderr)
 else:
     print("no streaming data: run fetch_providers.py first", file=sys.stderr)
 
 for m in films:
     m.pop("_pop", None)
+if len(films) < len(before) and os.environ.get("ALLOW_SHRINK") != "1":
+    raise SystemExit(f"refusing to write: {len(films)} films is fewer than the {len(before)} already in {OUT.name}")
+# What the page says about the catalog. Kept from the last build when a source is missing.
+info_path = OUT.parent / "catalog-info.json"
+info = json.loads(info_path.read_text()) if info_path.exists() else {}
+if prov_path.exists():
+    info.update(streamingAsOf=prov["asOf"], streamingCountry=prov["country"])
+info.update(films=len(films), filmsAsOf=TODAY.isoformat(), newestYear=max(m["year"] for m in films),
+            recentFilms=sum(1 for m in films if m["id"].startswith("tt")),
+            snapshotFilms=sum(1 for m in films if not m["id"].startswith("tt")))
+info_path.write_text(json.dumps(info, indent=1) + "\n")
 films.sort(key=lambda m: (m["year"], m["title"]))
 OUT.parent.mkdir(parents=True, exist_ok=True)
 OUT.write_text("[\n" + ",\n".join(json.dumps(m, ensure_ascii=False) for m in films) + "\n]\n")

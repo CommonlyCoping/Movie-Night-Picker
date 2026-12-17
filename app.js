@@ -426,6 +426,12 @@ async function start(data) {
   try {
     movies = await window.ACTIVE_SOURCE.load((n) => { $("load").textContent = `Loading the catalog… ${Math.round(n / 1024)} KB`; });
     try { info = await (await fetch("catalog-info.json")).json(); } catch (e) { info = {}; }
+    // Counts and dates in the data notes follow the monthly refresh.
+    document.querySelectorAll("[data-info]").forEach((el) => {
+      const v = info[el.dataset.info];
+      if (typeof v === "number") el.textContent = el.dataset.info === "newestYear" ? v : v.toLocaleString("en-US");
+      else if (typeof v === "string") el.textContent = new Date(v + "T12:00:00").toLocaleDateString(undefined, { month: "long", day: "numeric", year: "numeric" });
+    });
   } catch (err) {
     $("load").textContent = "Couldn't load the movie list: " + err.message;
     return;

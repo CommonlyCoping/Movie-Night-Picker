@@ -1,4 +1,4 @@
-"""Fetch TMDB details for the 2020-2026 films found by fetch_wikidata_recent.py.
+"""Fetch TMDB details for the 2020-and-later films found by fetch_wikidata_recent.py.
 
     python3 tools/fetch_tmdb_recent.py
 
@@ -13,13 +13,18 @@ the proxy adds to each request. Anywhere else, set TMDB_TOKEN.
 
 Data from TMDB: "This product uses the TMDB API but is not endorsed or certified by TMDB."
 """
-import json, os, sys, time, urllib.error, urllib.request
+import datetime, json, os, sys, time, urllib.error, urllib.request
 from collections import defaultdict
 from pathlib import Path
 
 HERE = Path(__file__).parent
 WD, OUT = HERE / "cache" / "wikidata_recent.json", HERE / "cache" / "tmdb_recent.json"
-PER_YEAR = {2020: 120, 2021: 220, 2022: 220, 2023: 220, 2024: 220, 2025: 220, 2026: 150}
+THIS_YEAR = datetime.date.today().year
+# Candidates looked up per release year (the best known on Wikidata first); the build keeps fewer.
+PER_YEAR = {2020: 120, **{y: 220 for y in range(2021, THIS_YEAR + 1)}}
+# Vote counts climb for a year or two after release, and the build only takes films with
+# enough votes, so films from this year and last are looked up again on every run.
+REFRESH_FROM = THIS_YEAR - 1
 API = "https://api.themoviedb.org/3"
 HEADERS = {"Accept": "application/json", "User-Agent": "movie-night-picker-build/1.0"}
 if os.environ.get("TMDB_TOKEN"):
@@ -47,7 +52,7 @@ by_year = defaultdict(list)
 for w in json.loads(WD.read_text()):
     by_year[w["year"]].append(w)
 todo = [w for y, n in PER_YEAR.items() for w in sorted(by_year[y], key=lambda w: -w["sitelinks"])[:n]
-        if w["imdb"] not in done]
+        if w["imdb"] not in done or y >= REFRESH_FROM]
 print(f"{len(done)} cached, {len(todo)} to fetch", file=sys.stderr)
 
 for i, w in enumerate(todo, 1):

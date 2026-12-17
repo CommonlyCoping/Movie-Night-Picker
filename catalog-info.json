@@ -1,1 +1,9 @@
-{"streamingAsOf": "2026-12-17", "streamingCountry": "US"}
+{
+ "streamingAsOf": "2026-12-17",
+ "streamingCountry": "US",
+ "films": 3024,
+ "filmsAsOf": "2026-12-17",
+ "newestYear": 2026,
+ "recentFilms": 474,
+ "snapshotFilms": 2550
+}

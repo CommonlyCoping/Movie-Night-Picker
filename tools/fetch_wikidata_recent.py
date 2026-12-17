@@ -1,4 +1,4 @@
-"""Fetch 2020-2026 films that have a Rotten Tomatoes Tomatometer score on Wikidata.
+"""Fetch films from 2020 to the current year that have a Rotten Tomatoes Tomatometer score on Wikidata.
 
 Writes tools/cache/wikidata_recent.json: one record per film with its IMDb id,
 English title, release year, latest Tomatometer score and Wikidata sitelink
@@ -9,7 +9,7 @@ Wikidata has no RT audience score, so films from this source have audience=None.
 Bechdel results are not available for films after early 2021 (bechdeltest.com
 closed its API), so these films are "not rated yet" in the app.
 """
-import csv, io, json, sys, time, urllib.parse, urllib.request
+import csv, datetime, io, json, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 
 OUT = Path(__file__).parent / "cache" / "wikidata_recent.json"
@@ -45,7 +45,7 @@ def run(q):
 
 
 films = {}
-for year in range(2020, 2027):
+for year in range(2020, datetime.date.today().year + 1):  # through the current year
     rows = run(QUERY % (year, year + 1))
     print(f"{year}: {len(rows)} rows", file=sys.stderr)
     for r in rows:
